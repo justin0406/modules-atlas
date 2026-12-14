@@ -230,9 +230,15 @@ const hintEl = document.getElementById('hint');
 const hdr = document.getElementById('hdr');
 
 function isFk(r){ return r[5] === 'f'; }
+function stemFor(r, c){
+  if(isFk(r) || !r[7]) return r[3];
+  // r[7] 形如 "L=CSDN|Q=CSDN|S=csdn|E=csdn"
+  const hit = r[7].split('|').find(x => x[0] === (c === 'loon' ? 'L' : c === 'qx' ? 'Q' : c === 'surge' ? 'S' : 'E'));
+  return hit ? hit.slice(2) : r[3];
+}
 function rawURL(r, c){
   if(isFk(r)) return FK + 'lpx/' + r[3] + '.lpx';
-  return REPO + DIR[c] + r[2] + '/' + r[3] + EXT[c];
+  return REPO + DIR[c] + r[2] + '/' + stemFor(r, c) + EXT[c];
 }
 function installURL(r, c){
   const raw = rawURL(r, c);

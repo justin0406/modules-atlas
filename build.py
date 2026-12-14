@@ -22,11 +22,34 @@ for r in rows:
         parts.append(p)
 
 FLAG = {"Loon": "L", "QuanX": "Q", "Surge": "S", "Egern": "E"}
+
+
+URL_FIX = {}
+_p = os.path.join(BASE, "rules-urls.json")
+if os.path.exists(_p):
+    URL_FIX = json.load(open(_p, encoding="utf-8"))
+
+
+def stems(r):
+    """各端真实文件名（stem）；上游存在大小写不一致，用实测结果覆盖。"""
+    got = {}
+    fix = URL_FIX.get(str(r["id"]), {})
+    for c in ("Loon", "QuanX", "Surge", "Egern"):
+        u = r[c]["raw"]
+        if u:
+            got[c] = fix.get(c[0]) or u.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    return got
+
+
 out = []
 for r in rows:
-    stem = r["file"].rsplit(".", 1)[0]
+    st = stems(r)
+    primary = st.get("Loon") or st.get("Surge") or (list(st.values())[0] if st else r["file"].rsplit(".", 1)[0])
     av = "".join(FLAG[c] for c in ["Loon", "QuanX", "Surge", "Egern"] if r[c]["raw"])
-    out.append([r["id"], r["name"], r.get("part", ""), stem, av, "w", ""])
+    # 第七位放各端文件名映射，仅在不同端不一致时写入
+    uniq = set(st.values())
+    per = "" if len(uniq) <= 1 else "|".join(f"{k[:1]}={v}" for k, v in st.items())
+    out.append([r["id"], r["name"], r.get("part", ""), primary, av, "w", "", per])
 for r in fk_rows:
     out.append([r["id"], r["name"], r["section"], r["file"].rsplit(".", 1)[0], "L", "f", r["note"]])
 

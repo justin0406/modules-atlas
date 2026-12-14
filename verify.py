@@ -14,6 +14,9 @@ def main():
     wool = load("rules.json")
     fk = load("rules-fk.json")
     packs = load("packs.json")
+    urls_fix = {}
+    if os.path.exists(os.path.join(BASE, "rules-urls.json")):
+        urls_fix = load("rules-urls.json")
 
     errors = []
     if len(wool) < 600:
@@ -44,7 +47,7 @@ def main():
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / packs {len(packs)}")
+    print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / packs {len(packs)} / 链接修正 {len(urls_fix)}")
     return 0
 
 
