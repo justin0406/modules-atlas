@@ -8,10 +8,10 @@
 
 | 来源 | 条数 | 支持的客户端 |
 |---|---:|---|
-| [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 733 | Loon / QuanX / Surge / Egern |
+| [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 735 | Loon / QuanX / Surge / Egern |
 | [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | 275 | Loon |
 
-合计 1008 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
+合计 1010 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
 
 ## 功能
 
@@ -21,7 +21,7 @@
 - **⇄ 多端转换**：通过 Script-Hub 转成 Surge / Egern / Loon / Stash / Shadowrocket
 - **整包页**：合集、前置依赖、转换器模块
 
-> 转换依赖 Script-Hub：目标 App 需先安装对应模块（页面「整包 / 合集」页有入口）。`script.hub` 是本地拦截的假域名，普通浏览器打不开属于正常现象。QuanX 只能作为转换来源，不能作为目标。加密私有 `.lpx`（没有可读 `#!` 头）无法转换；本库 275 条 ikeLee 插件已逐条校验，全部为明文。
+> 转换依赖 Script-Hub：目标 App 需先安装对应模块（页面「整包 / 合集」页有入口）。`script.hub` 是本地拦截的假域名，普通浏览器打不开属于正常现象。QuanX 只能作为转换来源，不能作为目标。加密私有 `.lpx`（没有可读 `#!` 头）无法转换；本库 ikeLee 的 275 条插件已逐条校验，全部为明文。
 
 ## 自动同步
 

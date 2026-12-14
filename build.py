@@ -5,7 +5,8 @@ import json, os, html, urllib.parse
 BASE = os.path.dirname(os.path.abspath(__file__))
 REPO = "https://github.com/fmz200/wool_scripts/raw/main/"
 FK = "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/"
-DATE = "2026-12-04"
+import datetime
+DATE = datetime.date.today().isoformat()
 
 rows = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
 fk_rows = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
@@ -100,7 +101,11 @@ for _p in SH_PACKS:
     _p["src"] = "sh"
 packs += SH_PACKS
 
-HELP = open(os.path.join(BASE, "help.html"), encoding="utf-8").read().replace("%DATE%", DATE)
+HELP = (open(os.path.join(BASE, "help.html"), encoding="utf-8").read()
+        .replace("%DATE%", DATE)
+        .replace("%NW%", str(len(rows)))
+        .replace("%NF%", str(len(fk_rows)))
+        .replace("%NQ%", str(sum(1 for r in rows if not r["Surge"]["raw"]))))
 
 data = {
     "meta": {"count": len(rows), "countFk": len(fk_rows), "date": DATE,
