@@ -17,6 +17,8 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      TZ: Asia/Shanghai
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
@@ -53,5 +55,5 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          git commit -m "chore: 同步上游规则 $(date -u +%F)"
+          git commit -m "chore: 同步上游规则 $(date +%F)"
           git push

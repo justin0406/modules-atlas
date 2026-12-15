@@ -5,7 +5,7 @@
   "section": "DNS",
   "file": "Prevent_DNS_Leaks.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Prevent_DNS_Leaks.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Prevent_DNS_Leaks.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPrevent_DNS_Leaks.lpx",
   "note": "专为小白设计的DNS防泄露"
  },
  {
@@ -14,7 +14,7 @@
   "section": "功能增强",
   "file": "AppleWeatherEnhancer.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AppleWeatherEnhancer.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AppleWeatherEnhancer.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAppleWeatherEnhancer.lpx",
   "note": "解锁Apple天气的全部功能、替换空气质量数据源、添加下一小时降水数据、添加天气数据。"
  },
  {
@@ -23,7 +23,7 @@
   "section": "功能增强",
   "file": "Fileball_mount.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Fileball_mount.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Fileball_mount.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFileball_mount.lpx",
   "note": "支持挂载阿里云盘、夸克网盘和PikPak网盘，点击下方署名查看使用方法。"
  },
  {
@@ -32,7 +32,7 @@
   "section": "功能增强",
   "file": "IPATool.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/IPATool.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/IPATool.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FIPATool.lpx",
   "note": "这是IPA工具箱的辅助插件，用于下载IPA包和应用降级。IPA工具箱是运行在Scripting应用中的脚本，需要购买S…"
  },
  {
@@ -41,7 +41,7 @@
   "section": "功能增强",
   "file": "Spotify_lyrics_translation.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Spotify_lyrics_translation.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Spotify_lyrics_translation.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSpotify_lyrics_translation.lpx",
   "note": "将Spotify的外语歌词翻译为简体中文，并提供双语翻译支持。"
  },
  {
@@ -50,7 +50,7 @@
   "section": "功能增强",
   "file": "TestFlightRegionUnlock.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TestFlightRegionUnlock.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TestFlightRegionUnlock.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTestFlightRegionUnlock.lpx",
   "note": "解除TestFlight的区域限制，支持tvOS。"
  },
  {
@@ -59,7 +59,7 @@
   "section": "功能增强",
   "file": "VVebo_repair.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/VVebo_repair.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/VVebo_repair.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FVVebo_repair.lpx",
   "note": "修复失效的用户时间线和我的页面。使用此插件前需要禁用微博去广告插件，避免插件冲突导致失效。"
  },
  {
@@ -68,7 +68,7 @@
   "section": "功能增强",
   "file": "YouTubeSubtitlesTranslation.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YouTubeSubtitlesTranslation.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YouTubeSubtitlesTranslation.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYouTubeSubtitlesTranslation.lpx",
   "note": "字幕增强及双语翻译，支持Youtube Music歌词翻译。此插件需要置于YouTube去广告插件之下，且和YouTu…"
  },
  {
@@ -77,7 +77,7 @@
   "section": "功能增强",
   "file": "JD_Price.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JD_Price.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JD_Price.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJD_Price.lpx",
   "note": "首次使用需安装慢慢买应用，之后点击进入[我的]页面以捕获Cookie，捕获成功后方可在商品详情页面查看比价内容。"
  },
  {
@@ -86,7 +86,7 @@
   "section": "功能增强",
   "file": "Weixin_external_links_unlock.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weixin_external_links_unlock.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weixin_external_links_unlock.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeixin_external_links_unlock.lpx",
   "note": "解锁微信外部链接访问限制，跳过中间界面。支付宝链接、被封禁链接进行通知弹窗跳转，在微信中用快照显示被封禁的链接（可选）…"
  },
  {
@@ -95,7 +95,7 @@
   "section": "去广告",
   "file": "Block_HTTPDNS.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Block_HTTPDNS.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Block_HTTPDNS.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBlock_HTTPDNS.lpx",
   "note": "此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。"
  },
  {
@@ -104,7 +104,7 @@
   "section": "去广告",
   "file": "BlockAdvertisers.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BlockAdvertisers.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BlockAdvertisers.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBlockAdvertisers.lpx",
   "note": "此插件是所有去广告插件的依赖，只针对广告平台处理。你依然需要安装其他去广告插件来搭配使用，并确保此插件始终排序在顶部。…"
  },
  {
@@ -113,7 +113,7 @@
   "section": "去广告",
   "file": "5EPlay_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/5EPlay_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/5EPlay_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F5EPlay_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、活动角标、商城。"
  },
  {
@@ -122,7 +122,7 @@
   "section": "去广告",
   "file": "36Kr_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/36Kr_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/36Kr_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F36Kr_remove_ads.lpx",
   "note": "移除开屏广告、首页右上角运营位、信息流广告、文末广告，移除相关文章推荐、大家都在看及皮肤配置，精简搜索页面、我的页面及…"
  },
  {
@@ -131,7 +131,7 @@
   "section": "去广告",
   "file": "123NetWorkDisk_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/123NetWorkDisk_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/123NetWorkDisk_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F123NetWorkDisk_remove_ads.lpx",
   "note": "移除开屏广告、应用内横幅广告。"
  },
  {
@@ -140,7 +140,7 @@
   "section": "去广告",
   "file": "360SmartCamera_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/360SmartCamera_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/360SmartCamera_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F360SmartCamera_remove_ads.lpx",
   "note": "移除开屏广告、首页推广、底栏商城入口及我的页面推广。"
  },
  {
@@ -149,7 +149,7 @@
   "section": "去广告",
   "file": "SafetyHome_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SafetyHome_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SafetyHome_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSafetyHome_remove_ads.lpx",
   "note": "移除开屏广告、首页推广横幅、商城入口及我的页面推广。"
  },
  {
@@ -158,7 +158,7 @@
   "section": "去广告",
   "file": "555DY_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/555DY_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/555DY_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F555DY_remove_ads.lpx",
   "note": "移除开屏广告和各类横幅广告，支持iPadOS。"
  },
  {
@@ -167,7 +167,7 @@
   "section": "去广告",
   "file": "12306_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/12306_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/12306_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F12306_remove_ads.lpx",
   "note": "过滤12306应用内广告及开屏广告"
  },
  {
@@ -176,7 +176,7 @@
   "section": "去广告",
   "file": "SnowCamera_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SnowCamera_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SnowCamera_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSnowCamera_remove_ads.lpx",
   "note": "移除开屏广告、弹窗及拍摄页面底部横幅广告。"
  },
  {
@@ -185,7 +185,7 @@
   "section": "去广告",
   "file": "CCLive_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CCLive_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CCLive_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCCLive_remove_ads.lpx",
   "note": "移除信息流推广和横幅，精简顶部标签。"
  },
  {
@@ -194,7 +194,7 @@
   "section": "去广告",
   "file": "DjDuoDuo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DjDuoDuo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DjDuoDuo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDjDuoDuo_remove_ads.lpx",
   "note": "移除开屏广告及歌单广告"
  },
  {
@@ -203,7 +203,7 @@
   "section": "去广告",
   "file": "Dlabel_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Dlabel_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Dlabel_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDlabel_remove_ads.lpx",
   "note": "移除开屏广告及首页横幅。"
  },
  {
@@ -212,7 +212,7 @@
   "section": "去广告",
   "file": "DREAME_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DREAME_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DREAME_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDREAME_remove_ads.lpx",
   "note": "移除开屏广告、首页大图推广、横幅推广，精简底栏，阻止桌面图标替换。仅支持2.5.1版。"
  },
  {
@@ -221,7 +221,7 @@
   "section": "去广告",
   "file": "EcovacsHome_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EcovacsHome_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EcovacsHome_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FEcovacsHome_remove_ads.lpx",
   "note": "移除横幅推广，精简底栏。"
  },
  {
@@ -230,7 +230,7 @@
   "section": "去广告",
   "file": "EasyCharge_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EasyCharge_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EasyCharge_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FEasyCharge_remove_ads.lpx",
   "note": "移除开屏广告、活动及发现页面，精简我的页面。"
  },
  {
@@ -239,7 +239,7 @@
   "section": "去广告",
   "file": "Foodie_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Foodie_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Foodie_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFoodie_remove_ads.lpx",
   "note": "移除开屏广告和弹窗广告"
  },
  {
@@ -248,7 +248,7 @@
   "section": "去广告",
   "file": "Google.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Google.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Google.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FGoogle.lpx",
   "note": "将Google搜索重定向至.com域名，如遇频繁跳转请禁用本插件。"
  },
  {
@@ -257,7 +257,7 @@
   "section": "去广告",
   "file": "HongKongToolbar_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HongKongToolbar_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HongKongToolbar_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHongKongToolbar_remove_ads.lpx",
   "note": "移除开屏互动广告、直播前贴片广告及视频广告"
  },
  {
@@ -266,7 +266,7 @@
   "section": "去广告",
   "file": "IThome_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/IThome_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/IThome_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FIThome_remove_ads.lpx",
   "note": "过滤IT之家信息流广告和文末广告，自定义移除置顶和轮播图，自定义移除项需在插件配置。"
  },
  {
@@ -275,7 +275,7 @@
   "section": "去广告",
   "file": "Jump_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Jump_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Jump_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJump_remove_ads.lpx",
   "note": "移除Jump开屏广告"
  },
  {
@@ -284,7 +284,7 @@
   "section": "去广告",
   "file": "Keep_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Keep_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Keep_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKeep_remove_ads.lpx",
   "note": "移除开屏广告、搜索推荐和弹窗广告，精简底栏和首页标签。移除关注推荐、文章相关推荐和信息流中的课程推广。"
  },
  {
@@ -293,7 +293,7 @@
   "section": "去广告",
   "file": "KOOK_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KOOK_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KOOK_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKOOK_remove_ads.lpx",
   "note": "移除开屏广告、房间横幅推广、促销活动、精简发现页面频道及我的页面，移除底栏商城入口。"
  },
  {
@@ -302,7 +302,7 @@
   "section": "去广告",
   "file": "Line_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Line_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Line_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FLine_remove_ads.lpx",
   "note": "移除Line各类广告"
  },
  {
@@ -311,7 +311,7 @@
   "section": "去广告",
   "file": "OKOK_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/OKOK_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/OKOK_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FOKOK_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告，精简首页，拦截优惠购页面。"
  },
  {
@@ -320,7 +320,7 @@
   "section": "去广告",
   "file": "PICOOC_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PICOOC_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PICOOC_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPICOOC_remove_ads.lpx",
   "note": "移除开屏广告、悬浮广告，拦截发现页，精简我的页面。"
  },
  {
@@ -329,7 +329,7 @@
   "section": "去广告",
   "file": "Pinterest_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Pinterest_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Pinterest_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPinterest_remove_ads.lpx",
   "note": "移除瀑布流、更多探索内容中的广告"
  },
  {
@@ -338,7 +338,7 @@
   "section": "去广告",
   "file": "QQ_Redirect.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QQ_Redirect.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QQ_Redirect.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQQ_Redirect.lpx",
   "note": "解除QQ内访问非白名单之外的地址提示停止访问该页面的限制，并移除跟踪参数，使用前需要清除QQ的缓存数据。"
  },
  {
@@ -347,7 +347,7 @@
   "section": "去广告",
   "file": "QQMusic_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QQMusic_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QQMusic_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQQMusic_remove_ads.lpx",
   "note": "过滤QQ音乐广告"
  },
  {
@@ -356,7 +356,7 @@
   "section": "去广告",
   "file": "Reddit_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Reddit_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Reddit_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FReddit_remove_ads.lpx",
   "note": "过滤应用内推广，阻止NSFW提示。"
  },
  {
@@ -365,7 +365,7 @@
   "section": "去广告",
   "file": "ReelShort_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ReelShort_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ReelShort_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FReelShort_remove_ads.lpx",
   "note": "移除开屏广告、为你推荐及各类弹窗，移除搜索栏填充词。"
  },
  {
@@ -374,7 +374,7 @@
   "section": "去广告",
   "file": "Roborock_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Roborock_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Roborock_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FRoborock_remove_ads.lpx",
   "note": "移除横幅、活动推广、机器人图标，精简服务中心。"
  },
  {
@@ -383,7 +383,7 @@
   "section": "去广告",
   "file": "RQrun_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RQrun_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RQrun_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FRQrun_remove_ads.lpx",
   "note": "移除开屏广告"
  },
  {
@@ -392,7 +392,7 @@
   "section": "去广告",
   "file": "Sofascore_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Sofascore_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Sofascore_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSofascore_remove_ads.lpx",
   "note": "移除横幅及信息流广告"
  },
  {
@@ -401,7 +401,7 @@
   "section": "去广告",
   "file": "Soul_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Soul_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Soul_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSoul_remove_ads.lpx",
   "note": "移除开屏广告、移除话题页面热Soul话题、移除评论区礼物榜、移除更新提示、移除青少年弹窗、移除我的页面推广、移除悬浮部…"
  },
  {
@@ -410,7 +410,7 @@
   "section": "去广告",
   "file": "Spotify_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Spotify_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Spotify_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSpotify_remove_ads.lpx",
   "note": "移除播放广告，恢复歌手和专辑列表的正常展示。修改插件自定义配置项需要重新登陆方可生效。"
  },
  {
@@ -419,7 +419,7 @@
   "section": "去广告",
   "file": "TelegramRedirect.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TelegramRedirect.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TelegramRedirect.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTelegramRedirect.lpx",
   "note": "适用于安装了多个不同Telegram客户端的用户，用于在指定客户端中打开公开或私有群组及频道的Telegram短链。"
  },
  {
@@ -428,7 +428,7 @@
   "section": "去广告",
   "file": "TeraBox_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TeraBox_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TeraBox_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTeraBox_remove_ads.lpx",
   "note": "移除开屏广告、应用内悬浮窗、弹窗广告及横幅广告。"
  },
  {
@@ -437,7 +437,7 @@
   "section": "去广告",
   "file": "TubeMax_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TubeMax_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TubeMax_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTubeMax_remove_ads.lpx",
   "note": "过滤TubeMax广告"
  },
  {
@@ -446,7 +446,7 @@
   "section": "去广告",
   "file": "Tumblr_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Tumblr_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Tumblr_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTumblr_remove_ads.lpx",
   "note": "移除信息流广告"
  },
  {
@@ -455,7 +455,7 @@
   "section": "去广告",
   "file": "Uki_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Uki_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Uki_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FUki_remove_ads.lpx",
   "note": "移除开屏广告、应用内悬浮窗，各类横幅、信息流广告、搜索填充词、我的页面广告。"
  },
  {
@@ -464,7 +464,7 @@
   "section": "去广告",
   "file": "WakeupSchedule_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WakeupSchedule_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WakeupSchedule_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWakeupSchedule_remove_ads.lpx",
   "note": "移除横幅广告、弹窗广告，精简我的页面。"
  },
  {
@@ -473,7 +473,7 @@
   "section": "去广告",
   "file": "YouTube_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YouTube_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YouTube_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYouTube_remove_ads.lpx",
   "note": "移除YouTube视频、瀑布流、搜索和Shorts中的广告，移除底栏的Shorts按钮和上传按钮，增加画中画及字幕翻译…"
  },
  {
@@ -482,7 +482,7 @@
   "section": "去广告",
   "file": "YY_Voice_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YY_Voice_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YY_Voice_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYY_Voice_remove_ads.lpx",
   "note": "移除开屏广告、应用内弹窗，精简底栏和我的页面。"
  },
  {
@@ -491,7 +491,7 @@
   "section": "去广告",
   "file": "YYVoiceTool_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YYVoiceTool_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YYVoiceTool_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYYVoiceTool_remove_ads.lpx",
   "note": "移除开屏广告、应用内弹窗、任务推广、频道横幅推广，精简广场顶部标签。"
  },
  {
@@ -500,7 +500,7 @@
   "section": "去广告",
   "file": "ZAKER_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZAKER_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZAKER_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZAKER_remove_ads.lpx",
   "note": "移除开屏广告、置顶轮播图广告和文末广告。"
  },
  {
@@ -509,7 +509,7 @@
   "section": "去广告",
   "file": "Aiinquiry_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Aiinquiry_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Aiinquiry_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAiinquiry_remove_ads.lpx",
   "note": "移除开屏广告、应用内弹窗、首页轮播图、悬浮部件、信息流和搜索填充词。"
  },
  {
@@ -518,7 +518,7 @@
   "section": "去广告",
   "file": "iQiYi_Video_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iQiYi_Video_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iQiYi_Video_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FiQiYi_Video_remove_ads.lpx",
   "note": "移除开屏广告、焦点图广告、瀑布流广告、搜索页面广告、移除青少年弹窗，精简底栏和我的页面。"
  },
  {
@@ -527,7 +527,7 @@
   "section": "去广告",
   "file": "AliYunDrive_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AliYunDrive_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AliYunDrive_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAliYunDrive_remove_ads.lpx",
   "note": "移除首页广告横幅、弹窗和顶部奖励。"
  },
  {
@@ -536,7 +536,7 @@
   "section": "去广告",
   "file": "BaiduMap_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduMap_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduMap_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaiduMap_remove_ads.lpx",
   "note": "移除开屏广告、出行页面推广、周边页面推广、打车页面推广，精简我的页面。此插件需要IPA签名方可使用，App Store…"
  },
  {
@@ -545,7 +545,7 @@
   "section": "去广告",
   "file": "BaiduTranslate_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduTranslate_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduTranslate_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaiduTranslate_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告，精简我的页面。"
  },
  {
@@ -554,7 +554,7 @@
   "section": "去广告",
   "file": "Baidu_input_method_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Baidu_input_method_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Baidu_input_method_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaidu_input_method_remove_ads.lpx",
   "note": "过滤百度输入法广告，替换个人主页随机图。"
  },
  {
@@ -563,7 +563,7 @@
   "section": "去广告",
   "file": "Tieba_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Tieba_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Tieba_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTieba_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告和帖内广告，精简侧拉抽屉及我的页面。"
  },
  {
@@ -572,7 +572,7 @@
   "section": "去广告",
   "file": "BaiduNetDisk_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduNetDisk_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduNetDisk_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaiduNetDisk_remove_ads.lpx",
   "note": "移除开屏广告、首页卡片广告、传输页面广告、各类弹窗，精简侧拉抽屉和我的页面。"
  },
  {
@@ -581,7 +581,7 @@
   "section": "去广告",
   "file": "BaiduSearchWebpage_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduSearchWebpage_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduSearchWebpage_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaiduSearchWebpage_remove_ads.lpx",
   "note": "移除百度搜索移动端网页的首页广告信息流"
  },
  {
@@ -590,7 +590,7 @@
   "section": "去广告",
   "file": "BaiduWenku_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduWenku_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduWenku_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaiduWenku_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、弹窗广告、信息流推广、搜索发现、热门搜索、资料库搜索推荐，精简我的页面。"
  },
  {
@@ -599,7 +599,7 @@
   "section": "去广告",
   "file": "BabyTree_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BabyTree_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BabyTree_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBabyTree_remove_ads.lpx",
   "note": "过滤宝宝树孕育广告"
  },
  {
@@ -608,7 +608,7 @@
   "section": "去广告",
   "file": "Beike_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Beike_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Beike_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBeike_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、悬浮广告、信息流推广、我家页面的装修推荐。移除我的页面的专属推荐、游戏入口、钱包入口。"
  },
  {
@@ -617,7 +617,7 @@
   "section": "去广告",
   "file": "BiliComic_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BiliComic_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BiliComic_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBiliComic_remove_ads.lpx",
   "note": "移除开屏广告、应用内悬浮窗、各类横幅广告、你可能喜欢、小说推荐、首页弹窗，精简首页标签、底栏活动按钮和我的页面。"
  },
  {
@@ -626,7 +626,7 @@
   "section": "去广告",
   "file": "Bilibili_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Bilibili_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Bilibili_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBilibili_remove_ads.lpx",
   "note": "过滤哔哩哔哩广告、移除青少年模式弹窗和交互式弹幕、移除无用功能和链接跟踪参数，增加空降助手以便跳过视频中插入的广告。此…"
  },
  {
@@ -635,7 +635,7 @@
   "section": "去广告",
   "file": "BitqiuPan_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BitqiuPan_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BitqiuPan_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBitqiuPan_remove_ads.lpx",
   "note": "移除开屏广告和各类横幅推广。"
  },
  {
@@ -644,7 +644,7 @@
   "section": "去广告",
   "file": "Bixin_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Bixin_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Bixin_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBixin_remove_ads.lpx",
   "note": "移除弹窗广告、悬浮广告、横幅广告、轮播图广告，精简搜索页及我的页面。"
  },
  {
@@ -653,7 +653,7 @@
   "section": "去广告",
   "file": "BodianMusic_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BodianMusic_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BodianMusic_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBodianMusic_remove_ads.lpx",
   "note": "精简应用配置，禁用P2P传输。移除开屏广告、横幅推广、悬浮广告、歌曲广告、商城入口、搜索推广、评论区推广、试听语音提醒。"
  },
  {
@@ -662,7 +662,7 @@
   "section": "去广告",
   "file": "BooHee_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BooHee_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BooHee_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBooHee_remove_ads.lpx",
   "note": "移除记录页大家都在看、移除各类弹窗，移除广场横幅推广，精简代谢中心页面。"
  },
  {
@@ -671,7 +671,7 @@
   "section": "去广告",
   "file": "Cainiao_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Cainiao_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Cainiao_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCainiao_remove_ads.lpx",
   "note": "过滤菜鸟广告"
  },
  {
@@ -680,7 +680,7 @@
   "section": "去广告",
   "file": "CaixinMedia_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CaixinMedia_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CaixinMedia_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCaixinMedia_remove_ads.lpx",
   "note": "过滤财新广告"
  },
  {
@@ -689,7 +689,7 @@
   "section": "去广告",
   "file": "ColorfulClouds_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ColorfulClouds_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ColorfulClouds_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FColorfulClouds_remove_ads.lpx",
   "note": "移除首页推广、弹窗、悬浮窗、底栏天气助手和工具箱入口，移除我的页面广告横幅。"
  },
  {
@@ -698,7 +698,7 @@
   "section": "去广告",
   "file": "Cece_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Cece_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Cece_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCece_remove_ads.lpx",
   "note": "移除开屏广告、活动皮肤、各类弹窗及横幅、金刚位红点文字，精简首页标签及搜索页面。"
  },
  {
@@ -707,7 +707,7 @@
   "section": "去广告",
   "file": "MyFriday_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MyFriday_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MyFriday_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMyFriday_remove_ads.lpx",
   "note": "移除开屏广告、首页头图、悬浮挂件。"
  },
  {
@@ -716,7 +716,7 @@
   "section": "去广告",
   "file": "Chelaile_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Chelaile_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Chelaile_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FChelaile_remove_ads.lpx",
   "note": "清洗配置，移除开屏广告、首页金刚位、文章推荐，精简我的页面。"
  },
  {
@@ -725,7 +725,7 @@
   "section": "去广告",
   "file": "ChengFenMiao_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ChengFenMiao_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ChengFenMiao_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FChengFenMiao_remove_ads.lpx",
   "note": "移除首页推广活动、广告组件请求、移除被查商品购买链接、搜索发现。"
  },
  {
@@ -734,7 +734,7 @@
   "section": "去广告",
   "file": "SkyworthDigitalPicamera_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SkyworthDigitalPicamera_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SkyworthDigitalPicamera_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSkyworthDigitalPicamera_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告。"
  },
  {
@@ -743,7 +743,7 @@
   "section": "去广告",
   "file": "Chuzhan_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Chuzhan_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Chuzhan_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FChuzhan_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、各页面横幅推广，移除首页悬浮挂件。"
  },
  {
@@ -752,7 +752,7 @@
   "section": "去广告",
   "file": "XFuse_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XFuse_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XFuse_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXFuse_remove_ads.lpx",
   "note": "移除开屏广告、弹窗和文件列表广告。"
  },
  {
@@ -761,7 +761,7 @@
   "section": "去广告",
   "file": "Damai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Damai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Damai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDamai_remove_ads.lpx",
   "note": "移除开屏广告、轮播图广告和弹窗广告，移除搜索填充词和专属推荐。"
  },
  {
@@ -770,7 +770,7 @@
   "section": "去广告",
   "file": "Dayima_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Dayima_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Dayima_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDayima_remove_ads.lpx",
   "note": "移除信息流广告，精简首页金刚位及我的页面。"
  },
  {
@@ -779,7 +779,7 @@
   "section": "去广告",
   "file": "iReaderDejian_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iReaderDejian_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iReaderDejian_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FiReaderDejian_remove_ads.lpx",
   "note": "移除开屏广告、章末广告，移除扉页广告提示、听书界面广告提示、搜索栏填充词。"
  },
  {
@@ -788,7 +788,7 @@
   "section": "去广告",
   "file": "Dewu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Dewu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Dewu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDewu_remove_ads.lpx",
   "note": "移除开屏广告、弹窗、搜索词填充、热搜榜、猜你想搜、推荐关注、推荐信息流，精简消息中心和我的页面。"
  },
  {
@@ -797,7 +797,7 @@
   "section": "去广告",
   "file": "DidaPincheTaxi_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DidaPincheTaxi_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DidaPincheTaxi_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDidaPincheTaxi_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅广告，精简底栏和我的页面。"
  },
  {
@@ -806,7 +806,7 @@
   "section": "去广告",
   "file": "DiDi_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DiDi_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DiDi_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDiDi_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅推广，精简我的页面。"
  },
  {
@@ -815,7 +815,7 @@
   "section": "去广告",
   "file": "DingdongMaicai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DingdongMaicai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DingdongMaicai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDingdongMaicai_remove_ads.lpx",
   "note": "移除开屏广告、弹窗推广、搜索推荐、信息流广告、悬浮广告、各页面购物推荐、精简我的页面，移除底栏和各页面AI入口。"
  },
  {
@@ -824,7 +824,7 @@
   "section": "去广告",
   "file": "DouBan_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DouBan_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DouBan_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDouBan_remove_ads.lpx",
   "note": "移除开屏广告、各页面信息流广告、首页横幅、搜索填充词。此插件需要IPA签名方可使用，App Store用户请勿使用此插…"
  },
  {
@@ -833,7 +833,7 @@
   "section": "去广告",
   "file": "DoubanRead_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DoubanRead_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DoubanRead_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDoubanRead_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、热门搜索、热搜榜。"
  },
  {
@@ -842,7 +842,7 @@
   "section": "去广告",
   "file": "Douyu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Douyu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Douyu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDouyu_remove_ads.lpx",
   "note": "移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。"
  },
  {
@@ -851,7 +851,7 @@
   "section": "去广告",
   "file": "DuiTang_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DuiTang_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DuiTang_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDuiTang_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、热搜排行榜广告、我的页面横幅广告，移除关注推荐，精简底部导航栏。"
  },
  {
@@ -860,7 +860,7 @@
   "section": "去广告",
   "file": "TCLnScreen_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TCLnScreen_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TCLnScreen_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTCLnScreen_remove_ads.lpx",
   "note": "移除开屏广告、横幅推广、搜索填充词，移除广告下发。"
  },
  {
@@ -869,7 +869,7 @@
   "section": "去广告",
   "file": "DragonRead_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DragonRead_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DragonRead_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDragonRead_remove_ads.lpx",
   "note": "移除番茄小说开屏广告、移除文章底部和章末广告、移除听书页面广告、移除悬浮部件和底栏多余的福利标签。"
  },
  {
@@ -878,7 +878,7 @@
   "section": "去广告",
   "file": "KebidaDushu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KebidaDushu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KebidaDushu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKebidaDushu_remove_ads.lpx",
   "note": "移除弹窗和会员任务，精简首页、听书页面、课程菜单和我的页面。"
  },
  {
@@ -887,7 +887,7 @@
   "section": "去广告",
   "file": "FlyerTea_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FlyerTea_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FlyerTea_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFlyerTea_remove_ads.lpx",
   "note": "移除开屏广告、首页广告、板块广告、帖内广告和我的页面广告。"
  },
  {
@@ -896,7 +896,7 @@
   "section": "去广告",
   "file": "TaobaoTravel_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TaobaoTravel_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TaobaoTravel_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTaobaoTravel_remove_ads.lpx",
   "note": "移除开屏广告、精简我的页面。"
  },
  {
@@ -905,7 +905,7 @@
   "section": "去广告",
   "file": "FenBi_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FenBi_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FenBi_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFenBi_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、悬浮广告、热门搜索，移除底栏皮肤，精简我的页面。"
  },
  {
@@ -914,7 +914,7 @@
   "section": "去广告",
   "file": "FC_Box_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FC_Box_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FC_Box_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFC_Box_remove_ads.lpx",
   "note": "移除弹窗，精简首页和生活服务。此插件需要IPA签名方可使用，App Store用户请勿使用此插件，务必点击下方主页链接…"
  },
  {
@@ -923,7 +923,7 @@
   "section": "去广告",
   "file": "ifengNews_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ifengNews_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ifengNews_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FifengNews_remove_ads.lpx",
   "note": "移除皮肤、开屏广告、信息流广告、文末广告、视频流广告、评论区广告，移除信息流订阅号文章、文末推荐阅读，精简我的页面。"
  },
  {
@@ -932,7 +932,7 @@
   "section": "去广告",
   "file": "RiskBird_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RiskBird_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RiskBird_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FRiskBird_remove_ads.lpx",
   "note": "移除首页信息流和轮播图"
  },
  {
@@ -941,7 +941,7 @@
   "section": "去广告",
   "file": "LiveLab_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LiveLab_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LiveLab_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FLiveLab_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、信息横幅推广、票夹页面横幅广告。"
  },
  {
@@ -950,7 +950,7 @@
   "section": "去广告",
   "file": "GuideRank_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/GuideRank_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/GuideRank_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FGuideRank_remove_ads.lpx",
   "note": "精简首页、移除分类横幅推广、单单返猜你喜欢和编辑精选，移除我的页面推广。"
  },
  {
@@ -959,7 +959,7 @@
   "section": "去广告",
   "file": "Amap_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Amap_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Amap_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAmap_remove_ads.lpx",
   "note": "移除开屏广告、首页推荐、搜索推荐、打车广告、地点推荐及广告，精简我的页面。"
  },
  {
@@ -968,7 +968,7 @@
   "section": "去广告",
   "file": "GaoDing_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/GaoDing_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/GaoDing_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FGaoDing_remove_ads.lpx",
   "note": "移除稿定设计开屏广告、首页轮播图和弹窗，移除功能入口角标。"
  },
  {
@@ -977,7 +977,7 @@
   "section": "去广告",
   "file": "AlcidaeVideo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AlcidaeVideo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AlcidaeVideo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAlcidaeVideo_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、弹窗广告，拦截商城和资讯页面。"
  },
  {
@@ -986,7 +986,7 @@
   "section": "去广告",
   "file": "EasyBike_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EasyBike_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EasyBike_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FEasyBike_remove_ads.lpx",
   "note": "移除开屏广告及歌单广告"
  },
  {
@@ -995,7 +995,7 @@
   "section": "去广告",
   "file": "Umetrip_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Umetrip_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Umetrip_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FUmetrip_remove_ads.lpx",
   "note": "过滤航旅纵横广告"
  },
  {
@@ -1004,7 +1004,7 @@
   "section": "去广告",
   "file": "YunmaiScale_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YunmaiScale_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YunmaiScale_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYunmaiScale_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅推广、商品推广，精简我的页面。"
  },
  {
@@ -1013,7 +1013,7 @@
   "section": "去广告",
   "file": "MrHema_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MrHema_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MrHema_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMrHema_remove_ads.lpx",
   "note": "移除开屏广告、首页信息流广告及推广、弹窗广告、悬浮挂件、商品及购物车推荐，精简底栏及我的页面。"
  },
  {
@@ -1022,7 +1022,7 @@
   "section": "去广告",
   "file": "FinanceNews_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FinanceNews_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FinanceNews_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFinanceNews_remove_ads.lpx",
   "note": "移除开屏广告、文末广告、信息流广告，精简底栏。"
  },
  {
@@ -1031,7 +1031,7 @@
   "section": "去广告",
   "file": "HantingHotels_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HantingHotels_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HantingHotels_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHantingHotels_remove_ads.lpx",
   "note": "移除弹窗、横幅，精简首页。"
  },
  {
@@ -1040,7 +1040,7 @@
   "section": "去广告",
   "file": "SmartLife_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SmartLife_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SmartLife_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSmartLife_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告，精简底栏。"
  },
  {
@@ -1049,7 +1049,7 @@
   "section": "去广告",
   "file": "HUPU_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HUPU_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HUPU_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHUPU_remove_ads.lpx",
   "note": "移除虎扑开屏广告、首页顶部推广、我的页面多余模块及各类横幅推广。"
  },
  {
@@ -1058,7 +1058,7 @@
   "section": "去广告",
   "file": "Huxiu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Huxiu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Huxiu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHuxiu_remove_ads.lpx",
   "note": "移除广告配置、信息流直播预约横幅、相关文章推荐、48小时热文推荐，精简搜索页面。"
  },
  {
@@ -1067,7 +1067,7 @@
   "section": "去广告",
   "file": "JiaKaoBaoDian_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JiaKaoBaoDian_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JiaKaoBaoDian_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJiaKaoBaoDian_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、悬浮窗广告、社区帖子广告，精简我的页面。"
  },
  {
@@ -1076,7 +1076,7 @@
   "section": "去广告",
   "file": "91160_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/91160_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/91160_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F91160_remove_ads.lpx",
   "note": "移除开屏广告、应用内悬浮窗、弹窗广告、横幅广告，精简我的页面。"
  },
  {
@@ -1085,7 +1085,7 @@
   "section": "去广告",
   "file": "SeasunJX3_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SeasunJX3_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SeasunJX3_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSeasunJX3_remove_ads.lpx",
   "note": "移除热门推送活动，并解决无法在Loon运行时更新和登录的问题。"
  },
  {
@@ -1094,7 +1094,7 @@
   "section": "去广告",
   "file": "JiaXiaoDrive_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JiaXiaoDrive_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JiaXiaoDrive_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJiaXiaoDrive_remove_ads.lpx",
   "note": "移除开屏广告、各页面广告横幅、弹窗广告，移除社区广告。"
  },
  {
@@ -1103,7 +1103,7 @@
   "section": "去广告",
   "file": "JD_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JD_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JD_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJD_remove_ads.lpx",
   "note": "移除京东开屏广告，精简我的页面产品推广。"
  },
  {
@@ -1112,7 +1112,7 @@
   "section": "去广告",
   "file": "JDWaimai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JDWaimai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/JDWaimai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJDWaimai_remove_ads.lpx",
   "note": "移除首页推广、点评页面非美食内容、购物车及我的页面推荐、搜索发现、搜索榜单，精简我的页面。"
  },
  {
@@ -1121,7 +1121,7 @@
   "section": "去广告",
   "file": "WPS_Documents_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WPS_Documents_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WPS_Documents_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWPS_Documents_remove_ads.lpx",
   "note": "移除首页横幅推广、表单收集页面推广和我的页面推广。"
  },
  {
@@ -1130,7 +1130,7 @@
   "section": "去广告",
   "file": "Jin10Data_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Jin10Data_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Jin10Data_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FJin10Data_remove_ads.lpx",
   "note": "移除开屏广告、侧滑页面广告、消息广告、浮窗广告、横幅广告、信息流广告、弹窗广告。"
  },
  {
@@ -1139,7 +1139,7 @@
   "section": "去广告",
   "file": "ChatCam_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ChatCam_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ChatCam_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FChatCam_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告。"
  },
  {
@@ -1148,7 +1148,7 @@
   "section": "去广告",
   "file": "Remove_ads_by_keli.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Remove_ads_by_keli.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Remove_ads_by_keli.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FRemove_ads_by_keli.lpx",
   "note": "可莉自用的广告过滤器"
  },
  {
@@ -1157,7 +1157,7 @@
   "section": "去广告",
   "file": "ShoujiDesk_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShoujiDesk_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShoujiDesk_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FShoujiDesk_remove_ads.lpx",
   "note": "移除悬浮广告，精简我的页面。"
  },
  {
@@ -1166,7 +1166,7 @@
   "section": "去广告",
   "file": "KuaiDi100_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiDi100_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiDi100_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuaiDi100_remove_ads.lpx",
   "note": "移除横幅广告、弹窗广告，精简首页。"
  },
  {
@@ -1175,7 +1175,7 @@
   "section": "去广告",
   "file": "KuaiDuiZuoYe_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiDuiZuoYe_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiDuiZuoYe_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuaiDuiZuoYe_remove_ads.lpx",
   "note": "移除开屏广告、横幅推广，精简我的页面。"
  },
  {
@@ -1184,7 +1184,7 @@
   "section": "去广告",
   "file": "QuickSearch.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QuickSearch.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QuickSearch.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQuickSearch.lpx",
   "note": "为Safari提供快速切换搜索引擎的能力，在插件列表中点击此插件上的链接查看使用方法。"
  },
  {
@@ -1193,7 +1193,7 @@
   "section": "去广告",
   "file": "KuaiKanComic_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiKanComic_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiKanComic_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuaiKanComic_remove_ads.lpx",
   "note": "移除开屏广告、悬浮窗、漫画广告、社区广告、各类弹窗，精简顶部标签、我的页面。"
  },
  {
@@ -1202,7 +1202,7 @@
   "section": "去广告",
   "file": "KuaiShou_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiShou_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuaiShou_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuaiShou_remove_ads.lpx",
   "note": "移除开屏广告、视频流广告、底栏皮肤、右下角悬浮推广，精简我的页面。"
  },
  {
@@ -1211,7 +1211,7 @@
   "section": "去广告",
   "file": "KwaiVideoeditor_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KwaiVideoeditor_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KwaiVideoeditor_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKwaiVideoeditor_remove_ads.lpx",
   "note": "移除开屏广告、信息流推广、横幅推广，移除悬浮部件。"
  },
  {
@@ -1220,7 +1220,7 @@
   "section": "去广告",
   "file": "QuarkBrowser_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QuarkBrowser_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QuarkBrowser_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQuarkBrowser_remove_ads.lpx",
   "note": "移除阅读广告、各页面弹窗及横幅，精简我的页面。"
  },
  {
@@ -1229,7 +1229,7 @@
   "section": "去广告",
   "file": "QuarkScanking_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QuarkScanking_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QuarkScanking_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQuarkScanking_remove_ads.lpx",
   "note": "移除弹窗广告、横幅广告，精简我的页面。"
  },
  {
@@ -1238,7 +1238,7 @@
   "section": "去广告",
   "file": "CoolApk_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CoolApk_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CoolApk_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCoolApk_remove_ads.lpx",
   "note": "过滤酷安广告"
  },
  {
@@ -1247,7 +1247,7 @@
   "section": "去广告",
   "file": "KuGouYouth_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuGouYouth_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuGouYouth_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuGouYouth_remove_ads.lpx",
   "note": "移除广告服务模块、播放器广告，精简乐库及搜索页面。"
  },
  {
@@ -1256,7 +1256,7 @@
   "section": "去广告",
   "file": "KGRing_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KGRing_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KGRing_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKGRing_remove_ads.lpx",
   "note": "移除开屏广告，移除歌曲列表、播放器、搜索界面广告，移除悬浮广告和弹窗广告。"
  },
  {
@@ -1265,7 +1265,7 @@
   "section": "去广告",
   "file": "KuGou_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuGou_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuGou_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuGou_remove_ads.lpx",
   "note": "移除开屏广告、应用各类弹窗、各类横幅广告、评论区广告和播放器界面广告。"
  },
  {
@@ -1274,7 +1274,7 @@
   "section": "去广告",
   "file": "KuroBBS_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuroBBS_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KuroBBS_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuroBBS_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、搜索页面的热搜及话题热榜。"
  },
  {
@@ -1283,7 +1283,7 @@
   "section": "去广告",
   "file": "Kuwo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Kuwo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Kuwo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKuwo_remove_ads.lpx",
   "note": "移除开屏广告、各类弹窗、悬浮窗、各类横幅广告、信息流广告、歌词评论区广告和播放器界面广告，精简侧边栏。"
  },
  {
@@ -1292,7 +1292,7 @@
   "section": "去广告",
   "file": "TV_Assistant_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TV_Assistant_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TV_Assistant_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTV_Assistant_remove_ads.lpx",
   "note": "移除开屏广告、首页横幅推广、全网全网热投榜，移除我的页面横幅推广。"
  },
  {
@@ -1301,7 +1301,7 @@
   "section": "去广告",
   "file": "2bulu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/2bulu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/2bulu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F2bulu_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告，精简我的页面。"
  },
  {
@@ -1310,7 +1310,7 @@
   "section": "去广告",
   "file": "LZMH_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LZMH_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LZMH_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FLZMH_remove_ads.lpx",
   "note": "移除开屏广告、弹窗，移除首页、服务和发现页面无用内容。"
  },
  {
@@ -1319,7 +1319,7 @@
   "section": "去广告",
   "file": "RoboTaxi_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RoboTaxi_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RoboTaxi_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FRoboTaxi_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅广告、新用户活动皮肤，保留优惠活动。"
  },
  {
@@ -1328,7 +1328,7 @@
   "section": "去广告",
   "file": "MaFengWo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MaFengWo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MaFengWo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMaFengWo_remove_ads.lpx",
   "note": "移除首页信息流广告、商城横幅推广、我的页面弹窗。"
  },
  {
@@ -1337,7 +1337,7 @@
   "section": "去广告",
   "file": "marki_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/marki_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/marki_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2Fmarki_remove_ads.lpx",
   "note": "移除开屏广告，拍摄首页悬浮挂件，侧边栏横幅广告。"
  },
  {
@@ -1346,7 +1346,7 @@
   "section": "去广告",
   "file": "MangoTV_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MangoTV_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MangoTV_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMangoTV_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、播放页广告，精简我的页面。"
  },
  {
@@ -1355,7 +1355,7 @@
   "section": "去广告",
   "file": "MKZ_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MKZ_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MKZ_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMKZ_remove_ads.lpx",
   "note": "移除开屏广告、漫画广告、小说章末广告，精简我的页面。"
  },
  {
@@ -1364,7 +1364,7 @@
   "section": "去广告",
   "file": "CatEarFM_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CatEarFM_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CatEarFM_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCatEarFM_remove_ads.lpx",
   "note": "移除开屏广告、青少年模式弹窗、首页顶部入口，替换底栏的直播入口为发现入口。"
  },
  {
@@ -1373,7 +1373,7 @@
   "section": "去广告",
   "file": "Meizhixiuxing_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Meizhixiuxing_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Meizhixiuxing_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMeizhixiuxing_remove_ads.lpx",
   "note": "移除开屏广告、首页广告、发现页广告、美修盒页面广告、下拉广告、弹窗广告、搜索推广、版本更新弹窗及我的页面广告。"
  },
  {
@@ -1382,7 +1382,7 @@
   "section": "去广告",
   "file": "MeiRiSaiChe_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeiRiSaiChe_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeiRiSaiChe_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMeiRiSaiChe_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告。"
  },
  {
@@ -1391,7 +1391,7 @@
   "section": "去广告",
   "file": "MeiShiJie_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeiShiJie_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeiShiJie_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMeiShiJie_remove_ads.lpx",
   "note": "移除开屏广告和信息流广告。"
  },
  {
@@ -1400,7 +1400,7 @@
   "section": "去广告",
   "file": "MeiTu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeiTu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeiTu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMeiTu_remove_ads.lpx",
   "note": "移除开屏广告、横幅推广，精简我的页面。"
  },
  {
@@ -1409,7 +1409,7 @@
   "section": "去广告",
   "file": "MeituMYXJ_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeituMYXJ_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeituMYXJ_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMeituMYXJ_remove_ads.lpx",
   "note": "移除开屏广告、应用内弹窗，精简首页和我的页面。"
  },
  {
@@ -1418,7 +1418,7 @@
   "section": "去广告",
   "file": "MeetYou_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeetYou_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MeetYou_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMeetYou_remove_ads.lpx",
   "note": "移除开屏广告、弹窗推广和信息流推广，移除青少年模式弹窗和我的页面推广。"
  },
  {
@@ -1427,7 +1427,7 @@
   "section": "去广告",
   "file": "MoeGirlWiki_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MoeGirlWiki_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MoeGirlWiki_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMoeGirlWiki_remove_ads.lpx",
   "note": "移除开屏广告、弹窗、首页横幅。"
  },
  {
@@ -1436,7 +1436,7 @@
   "section": "去广告",
   "file": "miHoYoBBS_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/miHoYoBBS_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/miHoYoBBS_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FmiHoYoBBS_remove_ads.lpx",
   "note": "移除开屏广告、搜索栏热搜及资讯、青少年模式弹窗。"
  },
  {
@@ -1445,7 +1445,7 @@
   "section": "去广告",
   "file": "MojiWeather_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MojiWeather_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MojiWeather_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMojiWeather_remove_ads.lpx",
   "note": "移除天气页面横幅、工具栏，移除时景关注页面推荐，精简我的页面。"
  },
  {
@@ -1454,7 +1454,7 @@
   "section": "去广告",
   "file": "MaiMai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MaiMai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MaiMai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMaiMai_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、横幅推广、相关帖子推荐。"
  },
  {
@@ -1463,7 +1463,7 @@
   "section": "去广告",
   "file": "FerrisWheel_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FerrisWheel_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FerrisWheel_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFerrisWheel_remove_ads.lpx",
   "note": "移除开屏广告、弹窗，精简底栏。"
  },
  {
@@ -1472,7 +1472,7 @@
   "section": "去广告",
   "file": "MotorFans_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MotorFans_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MotorFans_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMotorFans_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅广告、文末广告及相关文章推荐、广告下发，移除我的页面商品推荐，精简搜索页面。"
  },
  {
@@ -1481,7 +1481,7 @@
   "section": "去广告",
   "file": "CSG_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CSG_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CSG_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCSG_remove_ads.lpx",
   "note": "移除首页推广，精简搜索页和我的页面。"
  },
  {
@@ -1490,7 +1490,7 @@
   "section": "去广告",
   "file": "AxWorkSchedule_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AxWorkSchedule_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AxWorkSchedule_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAxWorkSchedule_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告。"
  },
  {
@@ -1499,7 +1499,7 @@
   "section": "去广告",
   "file": "PangguaiLife_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PangguaiLife_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PangguaiLife_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPangguaiLife_remove_ads.lpx",
   "note": "移除开屏广告、横幅轮播图、网格广告、信息流广告、浮窗广告，精简我的页面。"
  },
  {
@@ -1508,7 +1508,7 @@
   "section": "去广告",
   "file": "DubbingShow_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DubbingShow_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DubbingShow_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDubbingShow_remove_ads.lpx",
   "note": "移除开屏广告、弹窗、横幅、各类关注推荐。"
  },
  {
@@ -1517,7 +1517,7 @@
   "section": "去广告",
   "file": "PinDuoDuo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PinDuoDuo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PinDuoDuo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPinDuoDuo_remove_ads.lpx",
   "note": "移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。"
  },
  {
@@ -1526,7 +1526,7 @@
   "section": "去广告",
   "file": "PiPiXia_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PiPiXia_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PiPiXia_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPiPiXia_remove_ads.lpx",
   "note": "移除开屏广告、评论区广告、视频流广告，精简我的页面。"
  },
  {
@@ -1535,7 +1535,7 @@
   "section": "去广告",
   "file": "PuPuMall_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PuPuMall_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PuPuMall_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPuPuMall_remove_ads.lpx",
   "note": "移除超市去开屏广告，移除首页顶部轮播图和图标广告、启动小弹图广告、首页右下角悬浮动画、搜索热搜榜、搜索建议词、搜索发现…"
  },
  {
@@ -1544,7 +1544,7 @@
   "section": "去广告",
   "file": "51Job_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/51Job_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/51Job_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F51Job_remove_ads.lpx",
   "note": "移除开屏广告、弹窗、信息流推广、职位页面推广和各类横幅推广。"
  },
  {
@@ -1553,7 +1553,7 @@
   "section": "去广告",
   "file": "AutoHome_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AutoHome_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/AutoHome_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAutoHome_remove_ads.lpx",
   "note": "移除开屏广告、各类广告横幅、各类信息流广告、各类弹窗推广、各类浮窗、我的页面广告。"
  },
  {
@@ -1562,7 +1562,7 @@
   "section": "去广告",
   "file": "QiDian_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QiDian_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QiDian_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQiDian_remove_ads.lpx",
   "note": "移除起点读书开屏广告、每日导读、各类弹窗、文末广告、搜索填充词，精简我的页面。"
  },
  {
@@ -1571,7 +1571,7 @@
   "section": "去广告",
   "file": "SevenCat_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SevenCat_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SevenCat_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSevenCat_remove_ads.lpx",
   "note": "移除大部分七猫小说广告，但受限于七猫小说自身对MitM和VPN状态的检测，部分页面广告无法移除。"
  },
  {
@@ -1580,7 +1580,7 @@
   "section": "去广告",
   "file": "Qbb_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Qbb_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Qbb_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQbb_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、广告下发、用户行为上报，精简搜索页、育儿页和我的页面，拦截商城页面。"
  },
  {
@@ -1589,7 +1589,7 @@
   "section": "去广告",
   "file": "QtingFM_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QtingFM_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QtingFM_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQtingFM_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、各类相关内容推荐，精简我的页面。"
  },
  {
@@ -1598,7 +1598,7 @@
   "section": "去广告",
   "file": "SodaMusic_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SodaMusic_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SodaMusic_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSodaMusic_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、播放器推广、歌曲详情界面视频推广、播放页面的歌曲视频，精简首页和我的页面。"
  },
  {
@@ -1607,7 +1607,7 @@
   "section": "去广告",
   "file": "QiXinBao_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QiXinBao_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QiXinBao_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQiXinBao_remove_ads.lpx",
   "note": "移除开屏广告、应用内弹窗、首页轮播图、悬浮部件和个性化推荐信息流。"
  },
  {
@@ -1616,7 +1616,7 @@
   "section": "去广告",
   "file": "QQKSong_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QQKSong_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/QQKSong_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FQQKSong_remove_ads.lpx",
   "note": "移除开屏广告、歌房页面弹窗广告、消息页广告和我的页面广告。"
  },
  {
@@ -1625,7 +1625,7 @@
   "section": "去广告",
   "file": "LuckinCoffee_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LuckinCoffee_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LuckinCoffee_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FLuckinCoffee_remove_ads.lpx",
   "note": "移除开屏广告、弹窗和各类横幅推广。"
  },
  {
@@ -1634,7 +1634,7 @@
   "section": "去广告",
   "file": "ShandongSchool_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShandongSchool_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShandongSchool_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FShandongSchool_remove_ads.lpx",
   "note": "精简首页和底部导航"
  },
  {
@@ -1643,7 +1643,7 @@
   "section": "去广告",
   "file": "YueDanBa_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YueDanBa_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YueDanBa_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYueDanBa_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、商品推荐，精简我的页面。"
  },
  {
@@ -1652,7 +1652,7 @@
   "section": "去广告",
   "file": "smzdm_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/smzdm_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/smzdm_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2Fsmzdm_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、各类横幅广告、搜索页广告、文章内广告，移除活动皮肤、精简我的页面。"
  },
  {
@@ -1661,7 +1661,7 @@
   "section": "去广告",
   "file": "ShouYinTongMerchant_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShouYinTongMerchant_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShouYinTongMerchant_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FShouYinTongMerchant_remove_ads.lpx",
   "note": "移除开屏广告和首页推广"
  },
  {
@@ -1670,7 +1670,7 @@
   "section": "去广告",
   "file": "SF-Express_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SF-Express_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SF-Express_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSF-Express_remove_ads.lpx",
   "note": "移除开屏广告、首页下拉抽屉、首页推广、应用内悬浮窗、横幅广告，移除主题，精简我的页面。"
  },
  {
@@ -1679,7 +1679,7 @@
   "section": "去广告",
   "file": "ShuQiCenterReader_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShuQiCenterReader_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShuQiCenterReader_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FShuQiCenterReader_remove_ads.lpx",
   "note": "移除书城横幅广告、听书广告、阅读广告、章末推荐、福利入口、悬浮窗、推荐搜索词，精简我的页面。"
  },
  {
@@ -1688,7 +1688,7 @@
   "section": "去广告",
   "file": "DigitalHeartbeat_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DigitalHeartbeat_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/DigitalHeartbeat_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDigitalHeartbeat_remove_ads.lpx",
   "note": "移除开屏广告、首页顶部标签、轮播图、悬浮挂件、热门搜索、信息流广告。"
  },
  {
@@ -1697,7 +1697,7 @@
   "section": "去广告",
   "file": "KingdeeMyMoney_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KingdeeMyMoney_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/KingdeeMyMoney_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FKingdeeMyMoney_remove_ads.lpx",
   "note": "移除开屏广告、神象云账本内部广告、我的页面广告，移除社区入口。"
  },
  {
@@ -1706,7 +1706,7 @@
   "section": "去广告",
   "file": "Taobao_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Taobao_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Taobao_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTaobao_remove_ads.lpx",
   "note": "过滤淘宝开屏广告"
  },
  {
@@ -1715,7 +1715,7 @@
   "section": "去广告",
   "file": "Taopiaopiao_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Taopiaopiao_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Taopiaopiao_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTaopiaopiao_remove_ads.lpx",
   "note": "移除开屏广告、悬浮广告、轮播图广告和弹窗广告，移除搜索填充词和为你推荐。"
  },
  {
@@ -1724,7 +1724,7 @@
   "section": "去广告",
   "file": "Taqu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Taqu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Taqu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTaqu_remove_ads.lpx",
   "note": "移除各类弹窗、横幅，精简我的页面。"
  },
  {
@@ -1733,7 +1733,7 @@
   "section": "去广告",
   "file": "Tencent_Video_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Tencent_Video_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Tencent_Video_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTencent_Video_remove_ads.lpx",
   "note": "过滤腾讯视频客户端广告，如遇失效，则需要重新安装腾讯视频客户端。由于此插件不再维护，客户端版本高于8.9.40可能会导…"
  },
  {
@@ -1742,7 +1742,7 @@
   "section": "去广告",
   "file": "TXDocs_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TXDocs_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TXDocs_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTXDocs_remove_ads.lpx",
   "note": "移除开屏广告、首页横幅推广。"
  },
  {
@@ -1751,7 +1751,7 @@
   "section": "去广告",
   "file": "TmallCampus_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TmallCampus_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TmallCampus_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTmallCampus_remove_ads.lpx",
   "note": "移除广告配置、开屏广告、弹窗广告、AI助手、促销模块，精简我的页面。"
  },
  {
@@ -1760,7 +1760,7 @@
   "section": "去广告",
   "file": "TianQiTong_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TianQiTong_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TianQiTong_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTianQiTong_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、弹窗广告，精简底栏及我的页面。"
  },
  {
@@ -1769,7 +1769,7 @@
   "section": "去广告",
   "file": "iReaderCityWeather_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iReaderCityWeather_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iReaderCityWeather_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FiReaderCityWeather_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅广告、悬浮挂件，精简我的页面。"
  },
  {
@@ -1778,7 +1778,7 @@
   "section": "去广告",
   "file": "CrazyRope_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CrazyRope_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CrazyRope_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCrazyRope_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、弹窗广告、活动推广，精简首页标签和搜索页面。"
  },
  {
@@ -1787,7 +1787,7 @@
   "section": "去广告",
   "file": "TuGuaiShou_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TuGuaiShou_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/TuGuaiShou_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FTuGuaiShou_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、各页面横幅推广。"
  },
  {
@@ -1796,7 +1796,7 @@
   "section": "去广告",
   "file": "Daily_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Daily_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Daily_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FDaily_remove_ads.lpx",
   "note": "过滤推栏广告"
  },
  {
@@ -1805,7 +1805,7 @@
   "section": "去广告",
   "file": "WaCaiJiZhang_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WaCaiJiZhang_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WaCaiJiZhang_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWaCaiJiZhang_remove_ads.lpx",
   "note": "移除弹窗广告、推广语横幅和右下角悬浮广告。"
  },
  {
@@ -1814,7 +1814,7 @@
   "section": "去广告",
   "file": "Wacai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Wacai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Wacai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWacai_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告，顶部推广、活动配置。"
  },
  {
@@ -1823,7 +1823,7 @@
   "section": "去广告",
   "file": "NetEaseGodlike_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NetEaseGodlike_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NetEaseGodlike_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FNetEaseGodlike_remove_ads.lpx",
   "note": "移除开屏广告，精简大量冗余的配置文件，精简我的页面。"
  },
  {
@@ -1832,7 +1832,7 @@
   "section": "去广告",
   "file": "NeteaseNews_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NeteaseNews_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NeteaseNews_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FNeteaseNews_remove_ads.lpx",
   "note": "移除开屏广告、置顶新闻、热搜列表和搜索栏填充词。"
  },
  {
@@ -1841,7 +1841,7 @@
   "section": "去广告",
   "file": "YoudaoDict_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YoudaoDict_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YoudaoDict_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYoudaoDict_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、右上角推广。"
  },
  {
@@ -1850,7 +1850,7 @@
   "section": "去广告",
   "file": "MailMaster_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MailMaster_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MailMaster_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMailMaster_remove_ads.lpx",
   "note": "移除网易邮箱大师开屏广告、签到任务提醒，精简侧拉抽屉和我的页面。"
  },
  {
@@ -1859,7 +1859,7 @@
   "section": "去广告",
   "file": "NeteaseCloudMusic_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NeteaseCloudMusic_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NeteaseCloudMusic_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FNeteaseCloudMusic_remove_ads.lpx",
   "note": "过滤网易云音乐广告，并允许自定义界面。"
  },
  {
@@ -1868,7 +1868,7 @@
   "section": "去广告",
   "file": "PerfectWorldEsport_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PerfectWorldEsport_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PerfectWorldEsport_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPerfectWorldEsport_remove_ads.lpx",
   "note": "移除开屏广告，精简搜索页。"
  },
  {
@@ -1877,7 +1877,7 @@
   "section": "去广告",
   "file": "Weibo_intl_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weibo_intl_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weibo_intl_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeibo_intl_remove_ads.lpx",
   "note": "移除开屏广告、时间线广告及评论区广告，移除发现页面横幅推广、最常访问、主页访客及热门视频，移除搜索填充词。"
  },
  {
@@ -1886,7 +1886,7 @@
   "section": "去广告",
   "file": "Weibo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weibo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weibo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeibo_remove_ads.lpx",
   "note": "过滤微博广告及去除各部分推广模块"
  },
  {
@@ -1895,7 +1895,7 @@
   "section": "去广告",
   "file": "Weidian_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weidian_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weidian_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeidian_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、猜你喜欢、猜你想搜、关注推荐，精简搜索页和我的页面。"
  },
  {
@@ -1904,7 +1904,7 @@
   "section": "去广告",
   "file": "WPForum_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WPForum_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WPForum_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWPForum_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、文末广告、首页轮播图推广。"
  },
  {
@@ -1913,7 +1913,7 @@
   "section": "去广告",
   "file": "Weimai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weimai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weimai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeimai_remove_ads.lpx",
   "note": "移除开屏广告、聊天页横幅提示及发现页面的横幅广告。"
  },
  {
@@ -1922,7 +1922,7 @@
   "section": "去广告",
   "file": "Weixin_Official_Accounts_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weixin_Official_Accounts_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Weixin_Official_Accounts_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeixin_Official_Accounts_remove_ads.lpx",
   "note": "过滤微信公众号广告"
  },
  {
@@ -1931,7 +1931,7 @@
   "section": "去广告",
   "file": "WexinMiniPrograms_Remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WexinMiniPrograms_Remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WexinMiniPrograms_Remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWexinMiniPrograms_Remove_ads.lpx",
   "note": "收录常用小程序的去广告，作者署名在插件内。"
  },
  {
@@ -1940,7 +1940,7 @@
   "section": "去广告",
   "file": "Walmart_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Walmart_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Walmart_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWalmart_remove_ads.lpx",
   "note": "移除操作引导、商品详情页用户调研、搜索填充词和搜索发现，精简我的页面。"
  },
  {
@@ -1949,7 +1949,7 @@
   "section": "去广告",
   "file": "SnailSleep_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SnailSleep_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SnailSleep_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSnailSleep_remove_ads.lpx",
   "note": "移除音乐页面横幅、日报告解决方案商品推广，移除我的页面服务推广。"
  },
  {
@@ -1958,7 +1958,7 @@
   "section": "去广告",
   "file": "WutaCamera_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WutaCamera_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WutaCamera_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWutaCamera_remove_ads.lpx",
   "note": "移除开屏广告、拍摄页面广告、右小角广告，精简底栏。"
  },
  {
@@ -1967,7 +1967,7 @@
   "section": "去广告",
   "file": "XiaChuFang_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaChuFang_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaChuFang_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXiaChuFang_remove_ads.lpx",
   "note": "移除开屏广告、页面推广及横幅，精简首页标签。"
  },
  {
@@ -1976,7 +1976,7 @@
   "section": "去广告",
   "file": "HKDouYin_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HKDouYin_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HKDouYin_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHKDouYin_remove_ads.lpx",
   "note": "精简左右侧边栏、移除底栏切换，其余内容后续再完善。"
  },
  {
@@ -1985,7 +1985,7 @@
   "section": "去广告",
   "file": "OraySunlogin_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/OraySunlogin_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/OraySunlogin_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FOraySunlogin_remove_ads.lpx",
   "note": "移除开屏广告、广告横幅。"
  },
  {
@@ -1994,7 +1994,7 @@
   "section": "去广告",
   "file": "FleaMarket_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FleaMarket_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FleaMarket_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFleaMarket_remove_ads.lpx",
   "note": "移除开屏广告、商品信息流广告、关注推荐、搜索栏填充词、首页签到入口及悬浮广告，精简我的页面。"
  },
  {
@@ -2003,7 +2003,7 @@
   "section": "去广告",
   "file": "XiaobaiPrint_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaobaiPrint_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaobaiPrint_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXiaobaiPrint_remove_ads.lpx",
   "note": "移除开屏广告、首页推广金刚位、热门内容推荐、横幅广告、搜索填充词、搜索发现，精简我的页面。账户页面错误是已知问题，无需…"
  },
  {
@@ -2012,7 +2012,7 @@
   "section": "去广告",
   "file": "XiaoCan_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaoCan_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaoCan_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXiaoCan_remove_ads.lpx",
   "note": "移除开屏广告、首页横幅推广、红包推广、更新弹窗。"
  },
  {
@@ -2021,7 +2021,7 @@
   "section": "去广告",
   "file": "ShopKeeperAdmin_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShopKeeperAdmin_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ShopKeeperAdmin_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FShopKeeperAdmin_remove_ads.lpx",
   "note": "移除开屏广告、活动推广和页面跳转。"
  },
  {
@@ -2030,7 +2030,7 @@
   "section": "去广告",
   "file": "XiaoHeiHe_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaoHeiHe_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaoHeiHe_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXiaoHeiHe_remove_ads.lpx",
   "note": "移除开屏广告和热点板块信息流广告"
  },
  {
@@ -2039,7 +2039,7 @@
   "section": "去广告",
   "file": "RedPaper_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RedPaper_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/RedPaper_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FRedPaper_remove_ads.lpx",
   "note": "过滤信息流推广，移除图片及视频水印，如有异常，请先清除缓存再尝试。"
  },
  {
@@ -2048,7 +2048,7 @@
   "section": "去广告",
   "file": "XiaojukejiCharge_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaojukejiCharge_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaojukejiCharge_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXiaojukejiCharge_remove_ads.lpx",
   "note": "移除横幅广告、弹窗广告，精简我的页面。"
  },
  {
@@ -2057,7 +2057,7 @@
   "section": "去广告",
   "file": "MiaoRead_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MiaoRead_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/MiaoRead_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FMiaoRead_remove_ads.lpx",
   "note": "移除小喵看书章末广告"
  },
  {
@@ -2066,7 +2066,7 @@
   "section": "去广告",
   "file": "XiaomiSpeaker_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaomiSpeaker_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XiaomiSpeaker_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXiaomiSpeaker_remove_ads.lpx",
   "note": "移除开屏广告、应用内横幅广告及弹窗广告。"
  },
  {
@@ -2075,7 +2075,7 @@
   "section": "去广告",
   "file": "HeartideBrainWave_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HeartideBrainWave_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/HeartideBrainWave_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHeartideBrainWave_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告、弹窗广告、轮播图广告、侧边栏横幅广告，精简搜索页面。"
  },
  {
@@ -2084,7 +2084,7 @@
   "section": "去广告",
   "file": "iMaiCai_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iMaiCai_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iMaiCai_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FiMaiCai_remove_ads.lpx",
   "note": "移除开屏广告、应用内弹窗、猜你想买、横幅推广和悬浮窗。"
  },
  {
@@ -2093,7 +2093,7 @@
   "section": "去广告",
   "file": "CosmosPodcast_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CosmosPodcast_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CosmosPodcast_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FCosmosPodcast_remove_ads.lpx",
   "note": "移除开屏广告、搜索框推荐词和AI总结。"
  },
  {
@@ -2102,7 +2102,7 @@
   "section": "去广告",
   "file": "Himalaya_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Himalaya_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Himalaya_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FHimalaya_remove_ads.lpx",
   "note": "移除开屏广告、播放器广告、各类推荐内容，精简频道和我的页面。"
  },
  {
@@ -2111,7 +2111,7 @@
   "section": "去广告",
   "file": "OnTheWay_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/OnTheWay_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/OnTheWay_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FOnTheWay_remove_ads.lpx",
   "note": "移除弹窗广告、发现页面横幅推广的推广金刚位，移除我的页面横幅推广。"
  },
  {
@@ -2120,7 +2120,7 @@
   "section": "去广告",
   "file": "SinaStock_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SinaStock_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SinaStock_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSinaStock_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅广告、信息流广告，精简我的页面。"
  },
  {
@@ -2129,7 +2129,7 @@
   "section": "去广告",
   "file": "Snowball_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Snowball_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Snowball_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSnowball_remove_ads.lpx",
   "note": "移除开屏广告、各类横幅广告、信息流广告、帖内广告、新用户定向广告、各类弹窗、股票精选推荐、基金精选推荐、聪明的投资者推…"
  },
  {
@@ -2138,7 +2138,7 @@
   "section": "去广告",
   "file": "ChaoXingStudy_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ChaoXingStudy_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ChaoXingStudy_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FChaoXingStudy_remove_ads.lpx",
   "note": "移除开屏广告、横幅推广，精简校园补给站频道。"
  },
  {
@@ -2147,7 +2147,7 @@
   "section": "去广告",
   "file": "XunLei_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XunLei_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/XunLei_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FXunLei_remove_ads.lpx",
   "note": "移除开屏广告、首页横幅广告、左上角广告入口，精简我的页面。"
  },
  {
@@ -2156,7 +2156,7 @@
   "section": "去广告",
   "file": "YiKaoBang_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YiKaoBang_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YiKaoBang_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYiKaoBang_remove_ads.lpx",
   "note": "移除横幅推广、弹窗、首页悬浮挂件。"
  },
  {
@@ -2165,7 +2165,7 @@
   "section": "去广告",
   "file": "BaiduPhoto_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduPhoto_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BaiduPhoto_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBaiduPhoto_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告和弹窗推广。"
  },
  {
@@ -2174,7 +2174,7 @@
   "section": "去广告",
   "file": "VideoGo_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/VideoGo_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/VideoGo_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FVideoGo_remove_ads.lpx",
   "note": "移除开屏广告、首页推广、我的页面推广。"
  },
  {
@@ -2183,7 +2183,7 @@
   "section": "去广告",
   "file": "Yitian_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Yitian_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Yitian_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYitian_remove_ads.lpx",
   "note": "移除开屏广告、悬浮广告及图片选择器横幅广告。"
  },
  {
@@ -2192,7 +2192,7 @@
   "section": "去广告",
   "file": "YiSchool_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YiSchool_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YiSchool_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYiSchool_remove_ads.lpx",
   "note": "移除开屏广告、横幅广告、弹窗广告、悬浮广告、文末广告、消息广告、校园头条，精简首页金刚位和我的页面。"
  },
  {
@@ -2201,7 +2201,7 @@
   "section": "去广告",
   "file": "YoudaoTrans_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YoudaoTrans_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YoudaoTrans_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYoudaoTrans_remove_ads.lpx",
   "note": "移除开屏广告、横幅推广，精简首页。"
  },
  {
@@ -2210,7 +2210,7 @@
   "section": "去广告",
   "file": "YoudaoNote_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YoudaoNote_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YoudaoNote_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYoudaoNote_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告及横幅广告。"
  },
  {
@@ -2219,7 +2219,7 @@
   "section": "去广告",
   "file": "YouKu_Video_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YouKu_Video_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/YouKu_Video_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYouKu_Video_remove_ads.lpx",
   "note": "移除开屏广告、视频广告、信息流广告。其余广告由于请求已加密，故无法移除。"
  },
  {
@@ -2228,7 +2228,7 @@
   "section": "去广告",
   "file": "Yueyou_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Yueyou_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Yueyou_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FYueyou_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告和阅读页面广告，移除底栏福利按钮。"
  },
  {
@@ -2237,7 +2237,7 @@
   "section": "去广告",
   "file": "NarwelRobots_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NarwelRobots_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NarwelRobots_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FNarwelRobots_remove_ads.lpx",
   "note": "移除开屏广告、横幅推广，禁用商城。"
  },
  {
@@ -2246,7 +2246,7 @@
   "section": "去广告",
   "file": "ValorantBible_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ValorantBible_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ValorantBible_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FValorantBible_remove_ads.lpx",
   "note": "移除开屏广告、弹窗推广、搜索热搜、搜索热榜。"
  },
  {
@@ -2255,7 +2255,7 @@
   "section": "去广告",
   "file": "LOL_Bible_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LOL_Bible_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/LOL_Bible_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FLOL_Bible_remove_ads.lpx",
   "note": "移除开屏广告、弹窗推广、搜索热搜、搜索热榜、底栏推广图标。"
  },
  {
@@ -2264,7 +2264,7 @@
   "section": "去广告",
   "file": "iReader_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iReader_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iReader_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FiReader_remove_ads.lpx",
   "note": "移除开屏广告、悬浮广告、弹窗广告、朗读音色广告及我的页面广告，移除各页面的横幅轮播图。"
  },
  {
@@ -2273,7 +2273,7 @@
   "section": "去广告",
   "file": "Zhibo8_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Zhibo8_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Zhibo8_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZhibo8_remove_ads.lpx",
   "note": "移除信息流广告、横幅广告、弹窗广告、皮肤配置、悬浮挂件、热门搜索，移除青少年模式，精简我的页面。"
  },
  {
@@ -2282,7 +2282,7 @@
   "section": "去广告",
   "file": "SuZhouCitizenCard_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SuZhouCitizenCard_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/SuZhouCitizenCard_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSuZhouCitizenCard_remove_ads.lpx",
   "note": "移除开屏广告、横幅，移除信息流推广。"
  },
  {
@@ -2291,7 +2291,7 @@
   "section": "去广告",
   "file": "Zhihu_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Zhihu_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Zhihu_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZhihu_remove_ads.lpx",
   "note": "移除HTTPDNS和QUIC传输配置，移除开屏广告、信息流广告、回答页广告，移除回答页下的相关回答、专栏卡片及圈子卡片…"
  },
  {
@@ -2300,7 +2300,7 @@
   "section": "去广告",
   "file": "ZhiLianZhaoPin_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZhiLianZhaoPin_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZhiLianZhaoPin_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZhiLianZhaoPin_remove_ads.lpx",
   "note": "移除开屏广告、弹窗、职位页面推广和各类横幅推广。此插件需要IPA签名方可使用，App Store用户请勿使用此插件，务…"
  },
  {
@@ -2309,7 +2309,7 @@
   "section": "去广告",
   "file": "PICC_Insurance_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PICC_Insurance_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/PICC_Insurance_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FPICC_Insurance_remove_ads.lpx",
   "note": "移除中国人保开屏广告和应用内广告"
  },
  {
@@ -2318,7 +2318,7 @@
   "section": "去广告",
   "file": "WeatherChina_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WeatherChina_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WeatherChina_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWeatherChina_remove_ads.lpx",
   "note": "移除开屏广告、弹窗广告、横幅广告，移除焦点视频、精简我的页面。"
  },
  {
@@ -2327,7 +2327,7 @@
   "section": "去广告",
   "file": "mobileClouds_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/mobileClouds_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/mobileClouds_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FmobileClouds_remove_ads.lpx",
   "note": "移除中国移动云盘开屏广告及应用内广告，首页的多余卡片可滑到最底部自定义隐藏掉，插件对此不做处理。"
  },
  {
@@ -2336,7 +2336,7 @@
   "section": "去广告",
   "file": "EtouchEcalendar_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EtouchEcalendar_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/EtouchEcalendar_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FEtouchEcalendar_remove_ads.lpx",
   "note": "移除开屏广告、弹窗、信息流推广，精简我的页面。"
  },
  {
@@ -2345,7 +2345,7 @@
   "section": "去广告",
   "file": "ZhuanZhuan_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZhuanZhuan_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZhuanZhuan_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZhuanZhuan_remove_ads.lpx",
   "note": "移除开屏广告、应用内悬浮窗、信息流推广、商品推荐、首页弹窗，精简我的页面。"
  },
  {
@@ -2354,7 +2354,7 @@
   "section": "去广告",
   "file": "ZongHeng_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZongHeng_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZongHeng_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZongHeng_remove_ads.lpx",
   "note": "移除纵横小说开屏广告和弹窗"
  },
  {
@@ -2363,7 +2363,7 @@
   "section": "去广告",
   "file": "iWallBiZhi_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iWallBiZhi_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/iWallBiZhi_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FiWallBiZhi_remove_ads.lpx",
   "note": "移除悬浮广告、横幅广告、轮播图广告，精简我的页面。"
  },
  {
@@ -2372,7 +2372,7 @@
   "section": "去广告",
   "file": "ZuiYou_remove_ads.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZuiYou_remove_ads.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/ZuiYou_remove_ads.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FZuiYou_remove_ads.lpx",
   "note": "移除开屏广告、信息流广告和广告轮播图。"
  },
  {
@@ -2381,7 +2381,7 @@
   "section": "定时任务",
   "file": "Auto_Join_TF.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Auto_Join_TF.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Auto_Join_TF.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FAuto_Join_TF.lpx",
   "note": "自动监控TestFlight名额，一旦有新的名额即刻加入。"
  },
  {
@@ -2390,7 +2390,7 @@
   "section": "数据管理",
   "file": "BoxJs.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BoxJs.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/BoxJs.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FBoxJs.lpx",
   "note": "JavaScript数据管理器，用于管理脚本储存的数据。使用前请在本插件的详情页面为[PROXY]项分配代理策略。"
  },
  {
@@ -2399,7 +2399,7 @@
   "section": "签到",
   "file": "FollowRSS_checkin.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FollowRSS_checkin.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FollowRSS_checkin.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FFollowRSS_checkin.lpx",
   "note": "Follow每日签到，需要进入此插件的主页链接，阅读使用说明操作。"
  },
  {
@@ -2408,7 +2408,7 @@
   "section": "签到",
   "file": "WPS_checkin.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WPS_checkin.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WPS_checkin.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWPS_checkin.lpx",
   "note": "WPS每日签到并兑换会员，需要进入此插件的主页链接，阅读使用说明操作。"
  },
  {
@@ -2417,7 +2417,7 @@
   "section": "节点检测",
   "file": "WARP_Node_Query.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WARP_Node_Query.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/WARP_Node_Query.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FWARP_Node_Query.lpx",
   "note": "显示WARP节点的详细信息，请在所有节点页面选择一个节点长按，出现菜单后进行测试。"
  },
  {
@@ -2426,7 +2426,7 @@
   "section": "节点检测",
   "file": "NodeLinkCheck.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NodeLinkCheck.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/NodeLinkCheck.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FNodeLinkCheck.lpx",
   "note": "查看目标节点的代理走向，在插件列表中点击此插件上的链接查看使用方法。"
  },
  {
@@ -2435,7 +2435,7 @@
   "section": "节点检测",
   "file": "Node_detection_tool.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Node_detection_tool.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Node_detection_tool.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FNode_detection_tool.lpx",
   "note": "适用于Loon的节点检测工具，可进行地理位置、节点解锁、入口落地等查询。请在所有节点页面选择一个节点长按，出现菜单后进…"
  },
  {
@@ -2444,7 +2444,7 @@
   "section": "订阅管理",
   "file": "Sub-Store.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Sub-Store.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Sub-Store.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FSub-Store.lpx",
   "note": "高级订阅管理工具，定时任务默认为每天23点55分，可在插件设置中自定义。使用前请在本插件的详情页面为[PROXY]项分…"
  },
  {
@@ -2453,7 +2453,7 @@
   "section": "资源转换",
   "file": "Script-Hub.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Script-Hub.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/Script-Hub.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FScript-Hub.lpx",
   "note": "将其他工具的Rewrite、Rule和JavaScript资源转换为Loon能识别的格式，使用前请在本插件的详情页面为…"
  },
  {
@@ -2462,7 +2462,7 @@
   "section": "配置管理",
   "file": "1.1.1.1.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/1.1.1.1.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/1.1.1.1.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2F1.1.1.1.lpx",
   "note": "提取1.1.1.1应用的配置并生成Loon可用的节点配置，点击下面署名前往配置1.1.1.1的BoxJs配置。"
  },
  {
@@ -2471,7 +2471,7 @@
   "section": "其他",
   "file": "UnnooQuan_remove_watermark.lpx",
   "raw": "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/UnnooQuan_remove_watermark.lpx",
-  "install": "https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/UnnooQuan_remove_watermark.lpx",
+  "install": "https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffkingikelee%2Ffkikelee%2Fmain%2Flpx%2FUnnooQuan_remove_watermark.lpx",
   "note": "移除内容的水印编号"
  }
 ]

@@ -13,7 +13,13 @@
   wool -i F19 --convert --target surge   只输出指定目标
   wool --list                  分类统计
 """
-import json, os, sys, signal, urllib.parse
+import json, os, sys, signal
+
+from common import (LABEL, ORDER, REPO_W, TGT,
+                    apply_url_fix, fk_raw_url, load_url_fix, wool_raw_url,
+                    install_url as _install_url,
+                    sh_url as _sh_url, sh_install as _sh_install,
+                    src_type as _src_type)
 
 try:
     signal.signal(signal.SIGPIPE, signal.SIG_DFL)
@@ -21,18 +27,7 @@ except (AttributeError, ValueError):
     pass
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-REPO_W = "https://github.com/fmz200/wool_scripts/raw/main/"
-REPO_F = "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/"
-DIR = {"loon": "Loon/plugin/split/", "qx": "QuantumultX/rewrite/split/",
-       "surge": "Surge/module/split/", "egern": "Surge/module/split/"}
-EXT = {"loon": ".lpx", "qx": ".snippet", "surge": ".sgmodule", "egern": ".sgmodule"}
-LABEL = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}
-ORDER = ["surge", "loon", "egern", "qx"]
-FLAG = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}
-TGT = {"surge": ("surge-module", ".sgmodule"), "egern": ("surge-module", ".sgmodule"),
-       "loon": ("loon-plugin", ".plugin"), "stash": ("stash-stoverride", ".stoverride"),
-       "rocket": ("shadowrocket-module", ".sgmodule")}
-SH = "https://script.hub/file/_start_/"
+URL_FIX = load_url_fix(BASE)
 
 
 def load():
@@ -52,26 +47,23 @@ def load():
 
 def raw_url(r, c):
     if r["src"] == "f":
-        return REPO_F + "lpx/" + r["stem"] + ".lpx"
-    return REPO_W + DIR[c] + r["group"] + "/" + r["stem"] + EXT[c]
+        return fk_raw_url(r["stem"])
+    field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
+    path = (r["w"].get("path") or {}).get(field)
+    if path:
+        path = apply_url_fix(path, URL_FIX.get(str(r["w"]["id"])), c)
+        return REPO_W + path
+    return wool_raw_url(r["group"], r["stem"], c)
 
 
 def install_url(r, c):
-    raw = raw_url(r, c)
-    if r["src"] == "f" or c == "loon":
-        return "https://www.nsloon.com/openloon/import?plugin=" + urllib.parse.quote(raw, safe="")
-    if c in ("surge", "egern"):
-        return "https://api.boxjs.app/%s/install-module?url=" % c + urllib.parse.quote(raw, safe="")
-    item = (raw + ", tag=%s@奶思, update-interval=172800, "
-                  "opt-parser=false, inserted-resource=false, enabled=true" % r["name"])
-    body = json.dumps({"rewrite_remote": [item]}, ensure_ascii=False, separators=(",", ":"))
-    return "https://quantumult.app/x/open-app/add-resource?remote-resource=" + urllib.parse.quote(body, safe="")
+    return _install_url(raw_url(r, c), c, r["name"])
 
 
 def pick_src(r):
     if r["src"] == "f":
         return "loon"
-    for c in ("surge", "loon", "egern", "qx"):
+    for c in ORDER:
         if avail(r, c):
             return c
     return "surge"
@@ -79,33 +71,23 @@ def pick_src(r):
 
 def src_type(r, c):
     if r["src"] == "f":
-        return "loon-plugin"
-    return "qx-rewrite" if c == "qx" else "loon-plugin" if c == "loon" else "surge-module"
+        c = "loon"
+    return _src_type(c)
 
 
 def sh_url(r, c, target):
-    t, ext = TGT[target]
-    raw = raw_url(r, "loon" if r["src"] == "f" else c)
-    return SH + raw + "/_end_/" + urllib.parse.quote(r["stem"]) + ext + "?type=" + src_type(r, c) + "&target=" + t
+    return _sh_url(raw_url(r, c), r["stem"], src_type(r, c), target)
 
 
 def sh_install(target, link):
-    e = urllib.parse.quote(link, safe="")
-    if target == "surge":
-        return "https://api.boxjs.app/surge/install-module?url=" + e
-    if target == "egern":
-        return "https://api.boxjs.app/egern/install-module?url=" + e
-    if target == "loon":
-        return "https://www.nsloon.com/openloon/import?plugin=" + e
-    if target == "stash":
-        return "stash://install-override?url=" + e
-    return "https://api.boxjs.app/shadowrocket/install?module=" + e
+    return _sh_install(target, link)
 
 
 def avail(r, c):
     if r["src"] == "f":
         return c == "loon"
-    return bool(r["w"][FLAG[c]]["raw"])
+    field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
+    return bool(r["w"][field]["raw"])
 
 
 def main(argv):
@@ -124,7 +106,7 @@ def main(argv):
         elif a in ("-c", "--client") and i + 1 < len(argv):
             client = argv[i + 1].lower()
             client = {"quantumultx": "qx", "quanx": "qx"}.get(client, client)
-            if client not in DIR:
+            if client not in ("surge", "loon", "egern", "qx"):
                 print("客户端只支持 surge|loon|egern|qx", file=sys.stderr)
                 return 2
             i += 1
@@ -148,6 +130,10 @@ def main(argv):
         else:
             words.append(a)
         i += 1
+
+    if target is not None and target not in TGT:
+        print("目标只支持 " + "|".join(TGT), file=sys.stderr)
+        return 2
 
     rows = load()
 

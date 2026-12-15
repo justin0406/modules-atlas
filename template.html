@@ -3,258 +3,384 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f5f5f7">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <title>规则快查 · 代理工具模块索引</title>
 <meta name="description" content="fmz200/wool_scripts、ikeLee 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="规则快查 · 代理工具模块索引">
-<meta property="og:description" content="1008 条代理规则模块，搜索即装，支持 Script-Hub 多端转换。">
+<meta property="og:description" content="__TOTAL__ 条代理规则模块，搜索即装，支持 Script-Hub 多端转换。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <style>
 :root{
-  --bg:#f5f5f7; --card:#ffffff; --txt:#1c1c1e; --txt2:#6e6e73; --txt3:#98989d;
-  --line:rgba(60,60,67,.09); --chip:#ececf0; --chip2:#e2e2e8;
-  --blue:#0a84ff; --blue-d:#0066d6; --orange:#ff9f0a; --green:#30d158;
-  --shadow:0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.05);
-  --r:16px;
+  --bg:#fbfaf7; --surface:#ffffff; --ink:#121316; --muted:#555963; --faint:#6e727a;
+  --line:#e3e1da; --line-strong:#cecbc2; --hover:#f1f0ea; --code-bg:#efece4;
+  --accent:#0033a0; --accent-ink:#ffffff; --accent-hover:#00257a;
+  --red:#c8102e; --mark:rgba(0,51,160,.11);
+  --toast-bg:#121316; --toast-ink:#fbfaf7;
+  color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#000; --card:#1c1c1e; --txt:#f5f5f7; --txt2:#a1a1a6; --txt3:#6e6e73;
-    --line:rgba(255,255,255,.09); --chip:#2c2c2e; --chip2:#3a3a3c;
-    --shadow:0 1px 0 rgba(255,255,255,.04), 0 8px 24px rgba(0,0,0,.4);}
-  body::before{opacity:.45}
+  :root{
+    --bg:#0d0e11; --surface:#14161a; --ink:#f3f2ee; --muted:#b9bbc2; --faint:#9296a0;
+    --line:#282a2f; --line-strong:#3a3d44; --hover:#171a1f; --code-bg:#1d2026;
+    --accent:#8fb0ff; --accent-ink:#0b1020; --accent-hover:#a8c2ff;
+    --red:#ff5f75; --mark:rgba(143,176,255,.18);
+    --toast-bg:#f3f2ee; --toast-ink:#0d0e11;
+    color-scheme:dark;
+  }
 }
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--txt);
-  font:400 16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;
-  -webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font:400 15px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{min-height:100vh;overflow-x:hidden}
+[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::selection{background:var(--mark)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-56px;z-index:100;background:var(--ink);color:var(--bg);
+  padding:8px 12px;border-radius:4px;text-decoration:none;font-size:13px;transition:top .15s ease}
+.skip-link:focus{top:12px}
 
-button{font-family:inherit}
-header{position:relative;z-index:30;background:rgba(245,245,247,.96);
-  border-bottom:.5px solid var(--line)}
-@media (prefers-color-scheme:dark){header{background:rgba(0,0,0,.92)}}
-.wrap{max-width:760px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) 18px 8px;transition:padding .2s ease}
-.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
-h1{margin:0;font-size:26px;line-height:1.12;letter-spacing:-.7px;font-weight:700;color:var(--txt)}
-.sub{margin:5px 0 0;font-size:12.5px;color:var(--txt3);letter-spacing:.1px}
-.stat{text-align:right;flex:0 0 auto;padding-bottom:3px}
-.stat b{display:block;font-size:21px;font-weight:700;letter-spacing:-.4px;font-variant-numeric:tabular-nums;line-height:1}
-.stat span{font-size:11px;color:var(--txt3)}
-.search{position:relative;display:flex;align-items:center;margin:11px 0 0}
-.search svg{position:absolute;left:12px;width:16px;height:16px;stroke:var(--txt3);fill:none;stroke-width:2.2;stroke-linecap:round}
-#q{width:100%;height:40px;border:0;border-radius:12px;background:var(--chip);color:var(--txt);
-  padding:0 38px 0 35px;font-size:16px;outline:none;-webkit-appearance:none;transition:box-shadow .15s ease,background .15s ease}
-#q:focus{box-shadow:0 0 0 3px rgba(10,132,255,.16);background:var(--card)}
-#q::placeholder{color:var(--txt3)}
-#clear{position:absolute;right:7px;width:26px;height:26px;border:0;border-radius:50%;background:var(--chip2);
-  color:var(--txt2);font-size:15px;line-height:1;display:none;cursor:pointer;padding:0}
+/* —— 刊头 —— */
+.masthead{border-bottom:1px solid var(--line)}
+.mast-inner{max-width:1120px;margin:0 auto;padding:22px 22px 18px;display:grid;
+  grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand tabs" "search search";
+  gap:16px 32px;align-items:end}
+.brand{grid-area:brand;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.brand h1{margin:0;font-family:"Songti SC","STSong","Noto Serif SC",Georgia,"Times New Roman",serif;
+  font-size:26px;line-height:1;font-weight:700;letter-spacing:.02em}
+.brand-sub{margin:6px 0 0;font-size:12px;color:var(--faint);letter-spacing:.04em}
+.brand-meta{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:11.5px;
+  color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.view-tabs{grid-area:tabs;justify-self:end;display:flex;gap:20px;align-self:end}
+.view-tabs button{border:0;background:transparent;padding:6px 0 5px;font-size:13.5px;font-weight:600;
+  color:var(--muted);border-bottom:2px solid transparent;transition:color .15s ease,border-color .15s ease;white-space:nowrap}
+.view-tabs button:hover{color:var(--ink)}
+.view-tabs button.on{color:var(--ink);border-bottom-color:var(--accent)}
+.search-row{grid-area:search;display:flex;align-items:center;gap:18px}
+.search{position:relative;display:flex;align-items:center;flex:1;min-width:0}
+.search svg{position:absolute;left:12px;width:16px;height:16px;stroke:var(--faint);fill:none;
+  stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+#q{width:100%;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surface);
+  color:var(--ink);padding:0 40px 0 38px;font-size:15px;outline:none;-webkit-appearance:none;appearance:none;
+  transition:border-color .15s ease,box-shadow .15s ease}
+#q:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--mark)}
+#q::placeholder{color:var(--faint)}
+#q::-webkit-search-cancel-button{display:none}
+#clear{position:absolute;right:6px;width:32px;height:32px;border:0;border-radius:50%;
+  background:transparent;color:var(--muted);font-size:18px;line-height:1;display:none;padding:0}
 #clear.on{display:block}
-.tabs{display:flex;background:var(--chip);border-radius:11px;padding:3px;margin:9px 0 8px}
-.tabs button{flex:1;height:30px;border:0;border-radius:8px;background:transparent;color:var(--txt2);
-  font:600 13px/1 inherit;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s}
-.tabs button.on{background:var(--card);color:var(--txt);box-shadow:0 1px 4px rgba(0,0,0,.10)}
-@media (prefers-color-scheme:dark){.tabs button.on{box-shadow:0 1px 0 rgba(255,255,255,.06),0 2px 8px rgba(0,0,0,.5)}}
-#srcbar{display:flex;gap:6px;margin-bottom:6px}
-#srcbar button{height:27px;padding:0 11px;border-radius:100px;background:transparent;color:var(--txt2);
-  border:1px solid var(--line);font:600 12px/1 inherit;cursor:pointer;transition:.15s}
-#srcbar button.on{background:var(--txt);color:var(--bg);border-color:transparent}
-#clientbar{display:flex;gap:4px}
-.seg{flex:1;height:31px;border:0;border-radius:8px;background:var(--chip);color:var(--txt2);
-  font:600 12.5px/1 inherit;cursor:pointer;transition:.15s;white-space:nowrap}
-.seg.on{background:var(--blue);color:#fff;box-shadow:0 2px 8px rgba(10,132,255,.28)}
-#chips{display:flex;gap:6px;overflow-x:auto;padding:8px 18px 7px;max-width:760px;margin:0 auto;
-  scrollbar-width:none;scroll-snap-type:x proximity}
-#chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;height:28px;padding:0 11px;border-radius:100px;background:var(--card);
-  border:1px solid var(--line);color:var(--txt2);font:600 12px/1 inherit;cursor:pointer;
-  scroll-snap-align:start;transition:.15s}
-.chip.on{background:var(--txt);color:var(--bg);border-color:transparent}
-main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:8px 18px 44px}
-.card{content-visibility:auto;contain-intrinsic-size:62px;position:relative;display:flex;align-items:center;gap:10px;background:var(--card);
-  border-radius:var(--r);padding:12px 12px 12px 15px;margin-bottom:8px;box-shadow:var(--shadow);
-  overflow:hidden;transition:transform .12s ease}
-.card:active{transform:scale(.995)}
-.card::before{content:"";position:absolute;left:0;top:11px;bottom:11px;width:3px;border-radius:0 3px 3px 0;
-  background:var(--accent,transparent)}
-.card.src-w{--accent:linear-gradient(180deg,#0a84ff,#5ac8fa)}
-.card.src-f{--accent:linear-gradient(180deg,#ff9f0a,#ffd60a)}
-.card .main{flex:1;min-width:0}
-.title{display:flex;align-items:center;gap:6px;font-size:15.5px;font-weight:650;letter-spacing:-.15px;
-  line-height:1.25;overflow:hidden}
-.title .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.meta{margin-top:3px;font-size:11.5px;color:var(--txt3);white-space:nowrap;overflow:hidden;
-  text-overflow:ellipsis;font-variant-numeric:tabular-nums}
-.dot{flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--orange)}
-.badge{flex:0 0 auto;font-size:9.5px;line-height:1;padding:3px 5px;border-radius:5px;font-weight:650;
-  background:rgba(255,159,10,.14);color:#c77800}
-@media (prefers-color-scheme:dark){.badge{background:rgba(255,159,10,.2);color:#ffb340}}
-.ops{display:flex;align-items:center;gap:6px;flex:0 0 auto}
-.icon-btn{width:34px;height:34px;border:0;border-radius:10px;background:var(--chip);color:var(--txt2);
-  display:grid;place-items:center;font-size:15px;cursor:pointer;transition:.12s}
-.icon-btn:active{transform:scale(.94)}
-.go{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 14px;border-radius:10px;
-  background:var(--blue);color:#fff;text-decoration:none;font:600 13px/1 inherit;white-space:nowrap;
-  box-shadow:0 2px 8px rgba(10,132,255,.25)}
-.go:active{background:var(--blue-d)}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.go.alt{background:var(--chip);color:var(--blue);box-shadow:none;font-weight:650}
-.pill{display:inline-flex;align-items:center;height:30px;padding:0 10px;border-radius:9px;background:var(--chip);
-  color:var(--txt2);font:600 11.5px/1 inherit;white-space:nowrap}
-.empty{text-align:center;color:var(--txt3);padding:64px 0 40px;font-size:14px}
-.empty .ico{font-size:34px;display:block;margin-bottom:10px;opacity:.6}
-.more{width:100%;margin:10px 0 0;height:44px;border:0;border-radius:13px;background:var(--card);
-  color:var(--blue);font:600 14px/1 inherit;cursor:pointer;box-shadow:var(--shadow)}
-.pack{position:relative;background:var(--card);border-radius:var(--r);padding:14px 15px 13px;margin-bottom:9px;
-  box-shadow:var(--shadow);overflow:hidden}
-.pack::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;
-  background:linear-gradient(180deg,#30d158,#0a84ff)}
-.pack h3{margin:0;font-size:15px;font-weight:650;letter-spacing:-.15px}
-.pack p{margin:4px 0 10px;font-size:12px;line-height:1.5;color:var(--txt2)}
-.pack .ops{flex-wrap:wrap;gap:6px;justify-content:flex-start}
-.pack .go{height:31px;padding:0 12px;font-size:12.5px;border-radius:9px}
-.pack .go.sec{background:var(--chip);color:var(--txt);box-shadow:none}
-.pack .go.sec:active{background:var(--chip2)}
-.help{background:var(--card);border-radius:var(--r);padding:18px 18px 6px;box-shadow:var(--shadow);
-  font-size:14px;line-height:1.65}
-.help h2{font-size:14.5px;font-weight:700;letter-spacing:-.1px;margin:20px 0 7px}
-.help h2:first-child{margin-top:0}
-.help p{margin:6px 0;color:var(--txt)}
-.help ul{margin:6px 0;padding-left:19px;color:var(--txt)}
+#clear:hover{background:var(--hover);color:var(--ink)}
+.result-stat{margin-left:auto;text-align:right;white-space:nowrap;min-width:64px;font-variant-numeric:tabular-nums}
+.result-stat b{display:block;font-size:19px;line-height:1;font-weight:700;letter-spacing:-.2px}
+.result-stat span{display:block;margin-top:4px;font-size:11px;color:var(--faint)}
+
+/* —— 主体与侧栏 —— */
+.shell{max-width:1120px;margin:0 auto;padding:26px 22px 72px;display:grid;
+  grid-template-columns:216px minmax(0,1fr);gap:44px;align-items:start}
+.shell.no-rail{display:block;max-width:920px}
+.rail{position:sticky;top:24px;display:flex;flex-direction:column;gap:24px}
+.filter-group{margin:0}
+.filter-title{margin:0 0 9px;font-size:11px;line-height:1;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--faint)}
+.filter-list{display:flex;flex-direction:column;gap:2px}
+.filter-list button{border:0;background:transparent;text-align:left;padding:7px 9px;border-radius:5px;
+  font-size:13.5px;color:var(--muted);transition:background .12s ease,color .12s ease}
+.filter-list button:hover{background:var(--hover);color:var(--ink)}
+.filter-list button.on{color:var(--ink);font-weight:700;background:var(--hover)}
+.seg-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.seg{height:34px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--muted);
+  font-size:12.5px;font-weight:600;white-space:nowrap;transition:background .12s ease,color .12s ease,border-color .12s ease}
+.seg:hover{border-color:var(--line-strong);color:var(--ink)}
+.seg.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{height:28px;min-width:30px;padding:0 7px;border:1px solid var(--line);border-radius:4px;
+  background:transparent;color:var(--muted);font-size:11.5px;font-weight:600;white-space:nowrap;
+  transition:background .12s ease,color .12s ease,border-color .12s ease}
+.chip:hover{border-color:var(--line-strong);color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+/* —— 索引列表 —— */
+.group-head{display:flex;align-items:baseline;gap:8px;margin:28px 0 0;padding:0 4px 7px;
+  border-bottom:1px solid var(--line-strong);font-size:13px;line-height:1.2;font-weight:700;
+  letter-spacing:.04em;color:var(--ink);scroll-margin-top:20px}
+.group-head:first-child{margin-top:0}
+.group-head .count{margin-left:auto;font-size:11px;font-weight:600;color:var(--faint);font-variant-numeric:tabular-nums;letter-spacing:0}
+.entries{list-style:none;margin:0;padding:0}
+.entry{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:12px;align-items:center;
+  padding:10px 4px;border-bottom:1px solid var(--line);min-height:56px;
+  transition:background .12s ease}
+.entry:hover{background:var(--hover)}
+.idx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;
+  color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry-main{min-width:0}
+.entry-name{display:flex;align-items:center;gap:7px;min-width:0;font-size:15px;line-height:1.3;font-weight:650;letter-spacing:-.1px}
+.entry-name .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.src{flex:0 0 auto;font-size:9.5px;line-height:1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--faint);border:1px solid var(--line);border-radius:3px;padding:2px 4px}
+.is-fk .src{color:var(--red);border-color:var(--red)}
+.entry-meta{margin-top:3px;font-size:12px;line-height:1.35;color:var(--muted);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry-ops{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto}
+.go{display:inline-flex;align-items:center;justify-content:center;height:36px;min-width:58px;padding:0 12px;
+  border:1px solid transparent;border-radius:6px;background:var(--accent);color:var(--accent-ink);
+  font-size:12.5px;line-height:1;font-weight:650;white-space:nowrap;text-decoration:none;
+  transition:background .12s ease,border-color .12s ease,color .12s ease}
+.go:hover{background:var(--accent-hover)}
+.go.alt{background:transparent;border-color:var(--accent);color:var(--accent)}
+.go.alt:hover{background:var(--mark)}
+.go.ghost{background:transparent;border-color:var(--line-strong);color:var(--ink)}
+.go.ghost:hover{background:var(--hover)}
+.icon-btn{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:6px;
+  background:transparent;color:var(--muted);font-size:15px;line-height:1;padding:0;
+  transition:border-color .12s ease,color .12s ease,background .12s ease}
+.icon-btn:hover{border-color:var(--line-strong);color:var(--ink);background:var(--hover)}
+.only{font-size:11.5px;line-height:1.2;color:var(--muted);border:1px dashed var(--line-strong);
+  border-radius:4px;padding:4px 7px;white-space:nowrap}
+mark{background:var(--mark);color:inherit;padding:0 1px;border-radius:2px}
+.more{width:100%;height:44px;margin:20px 0 0;border:1px solid var(--line-strong);border-radius:6px;
+  background:transparent;color:var(--ink);font-size:13px;font-weight:600}
+.more:hover{background:var(--hover)}
+.empty{padding:64px 0;text-align:center;color:var(--muted);font-size:13.5px}
+.empty .ico{display:block;margin-bottom:8px;font-size:30px;color:var(--faint)}
+
+/* —— 整包 / 合集 —— */
+.pack-hits{margin-bottom:6px}
+.pack-list{list-style:none;margin:0;padding:0}
+.pack-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 4px;
+  border-bottom:1px solid var(--line)}
+.pack-main{min-width:0}
+.pack-name{font-size:14.5px;font-weight:650;line-height:1.35;letter-spacing:-.1px}
+.pack-meta{margin-top:3px;font-size:12px;line-height:1.45;color:var(--muted)}
+.pack-ops{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto;flex-wrap:wrap}
+.pack-ops .go{min-width:0;height:32px;padding:0 10px;font-size:12px}
+
+/* —— 使用须知 —— */
+.article-layout{display:grid;grid-template-columns:190px minmax(0,1fr);gap:40px;align-items:start}
+.toc{position:sticky;top:24px;font-size:12.5px;line-height:1.45}
+.toc-title{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.toc ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.toc a{display:block;padding:4px 0 4px 10px;margin-left:-10px;border-left:2px solid transparent;
+  color:var(--muted);text-decoration:none}
+.toc a:hover{color:var(--ink);border-left-color:var(--accent)}
+.help{font-size:14px;line-height:1.75}
+.help h2{margin:30px 0 8px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;line-height:1.35;font-weight:700;scroll-margin-top:20px}
+.help > h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.help p{margin:6px 0}
+.help ul{margin:6px 0;padding-left:20px}
 .help li{margin:4px 0}
-.help li::marker{color:var(--txt3)}
-.help code{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--chip);
-  padding:1.5px 5px;border-radius:5px;word-break:break-all}
-.help .warn{color:#d97706}
-@media (prefers-color-scheme:dark){.help .warn{color:#ffb340}}
-footer{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:6px 18px calc(28px + env(safe-area-inset-bottom));
-  color:var(--txt3);font-size:11px;line-height:1.7;text-align:center}
-footer a{color:var(--txt2);text-decoration:none;border-bottom:1px solid var(--line)}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);
-  display:none;align-items:flex-end;z-index:60}
-.modal.on{display:flex;animation:fade .18s ease}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.sheet{width:100%;max-width:760px;margin:0 auto;background:var(--card);border-radius:22px 22px 0 0;
-  padding:8px 18px calc(22px + env(safe-area-inset-bottom));max-height:84vh;overflow:auto;
-  animation:up .24s cubic-bezier(.32,.72,0,1)}
-@keyframes up{from{transform:translateY(60px)}to{transform:none}}
-.grab{width:36px;height:5px;border-radius:3px;background:var(--chip2);margin:0 auto 14px}
-.sheet .hd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.sheet h2{margin:0;font-size:19px;font-weight:700;letter-spacing:-.3px}
-.sheet .sub2{font-size:12px;color:var(--txt3);margin:4px 0 15px}
-.sheet .x{flex:0 0 auto;width:30px;height:30px;border:0;border-radius:50%;background:var(--chip);color:var(--txt2);
-  font-size:17px;line-height:1;cursor:pointer;padding:0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.grid a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:12px;background:var(--chip);
-  color:var(--txt);text-decoration:none;font-size:13.5px;font-weight:600;transition:.12s}
-.grid a:active{transform:scale(.98)}
-.grid a.primary{background:var(--blue);color:#fff;box-shadow:0 3px 12px rgba(10,132,255,.3)}
-.copyline{margin-top:10px;width:100%;height:40px;border:0;border-radius:11px;background:var(--chip);
-  color:var(--txt);font:600 12.5px/1 inherit;cursor:pointer}
-.copyline + .copyline{margin-top:7px}
-.note{font-size:11.5px;color:var(--txt3);line-height:1.6;margin-top:14px;padding-top:12px;border-top:.5px solid var(--line)}
-.toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,16px);
-  background:rgba(28,28,30,.96);color:#fff;padding:10px 18px;border-radius:100px;font-size:13px;
-  opacity:0;transition:.2s;pointer-events:none;z-index:80}
+.help li::marker{color:var(--faint)}
+.help code{font:12px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--code-bg);
+  padding:1px 5px;border-radius:3px;word-break:break-all}
+.help .warn{color:var(--red)}
+.help a{color:var(--accent)}
+
+/* —— 转换弹层 —— */
+dialog.sheet{position:fixed;inset:0;margin:auto;width:min(480px,calc(100vw - 32px));height:fit-content;
+  max-height:min(84vh,720px);padding:0;overflow:auto;border:1px solid var(--line-strong);border-radius:14px;
+  background:var(--surface);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.22)}
+dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
+.sheet-body{padding:22px 22px calc(20px + env(safe-area-inset-bottom))}
+.sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sheet-title{margin:0;font-size:18px;line-height:1.3;font-weight:700;letter-spacing:-.1px}
+.sheet-sub{margin:5px 0 16px;font-size:12px;color:var(--muted)}
+.sheet-close{flex:0 0 auto;width:32px;height:32px;border:1px solid var(--line);border-radius:50%;
+  background:transparent;color:var(--muted);font-size:18px;line-height:1;padding:0}
+.sheet-close:hover{color:var(--ink);border-color:var(--line-strong)}
+.target-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.target-grid a{display:flex;align-items:center;justify-content:center;height:42px;border:1px solid var(--line-strong);
+  border-radius:6px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:600;background:transparent}
+.target-grid a:hover{background:var(--hover)}
+.target-grid a.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.target-grid a.primary:hover{background:var(--accent-hover)}
+.copyline{width:100%;height:40px;margin-top:8px;border:1px solid var(--line);border-radius:6px;
+  background:transparent;color:var(--ink);font-size:12.5px;font-weight:600}
+.copyline:hover{background:var(--hover)}
+.sheet-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:11.5px;
+  line-height:1.65;color:var(--faint)}
+
+/* —— 页脚与提示 —— */
+.site-footer{border-top:1px solid var(--line);padding:20px 22px calc(32px + env(safe-area-inset-bottom));
+  color:var(--faint);font-size:11.5px;line-height:1.7}
+.foot-inner{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.site-footer p{margin:0}
+.site-footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-strong)}
+.site-footer a:hover{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,8px);
+  z-index:80;padding:9px 14px;border-radius:6px;background:var(--toast-bg);color:var(--toast-ink);
+  font-size:12.5px;opacity:0;pointer-events:none;transition:opacity .16s ease,transform .16s ease}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-@media (min-width:640px){
-  .card:hover{transform:translateY(-1px)}
-  .grid{grid-template-columns:1fr 1fr 1fr}
+
+@media (max-width:860px){
+  .mast-inner{grid-template-columns:minmax(0,1fr);grid-template-areas:"brand" "tabs" "search";
+    padding:16px 16px 14px;gap:12px}
+  .view-tabs{justify-self:stretch;overflow-x:auto;gap:20px;scrollbar-width:none}
+  .view-tabs::-webkit-scrollbar{display:none}
+  .brand h1{font-size:23px}
+  .brand-meta{font-size:11px}
+  .search-row{gap:12px}
+  .shell{grid-template-columns:minmax(0,1fr);gap:18px;padding:16px 16px 56px}
+  .rail{position:static;display:grid;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .filter-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .filter-list button{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:12.5px}
+  .filter-list button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .seg-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto}
+  .article-layout{grid-template-columns:minmax(0,1fr);gap:12px}
+  .toc{position:static;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .toc ol{flex-direction:row;flex-wrap:wrap;gap:4px 14px}
+  .toc a{padding:0;margin:0;border-left:0}
+  .toc a:hover{border-left-color:transparent;text-decoration:underline}
+  .foot-inner{flex-direction:column}
+}
+@media (max-width:600px){
+  .entry{grid-template-columns:38px minmax(0,1fr) auto;gap:8px;padding:11px 2px}
+  .entry-name{font-size:14.5px}
+  .entry-meta{font-size:11.5px}
+  .idx{font-size:10.5px}
+  .go,.icon-btn{height:40px}
+  .go{min-width:54px;padding:0 10px;font-size:12px}
+  .icon-btn{width:40px}
+  .pack-row{flex-direction:column;align-items:flex-start;gap:8px}
+  .pack-ops{justify-content:flex-start}
+  dialog.sheet{inset:auto 0 0 0;margin:0;width:100%;max-width:none;max-height:88vh;
+    border-radius:14px 14px 0 0;border-bottom:0}
+  .target-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
 </head>
-<body>
-<header id="hdr">
-  <div class="wrap">
-    <div class="hero">
+<body data-tab="mod">
+<a class="skip-link" href="#list">跳到列表</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <div class="brand">
       <div>
         <h1>规则快查</h1>
-        <p class="sub">wool_scripts · ikeLee · Script-Hub 转换</p>
+        <p class="brand-sub">代理工具模块索引</p>
       </div>
-      <div class="stat"><b id="count">—</b><span id="hint">条</span></div>
+      <div class="brand-meta">
+        <span>__TOTAL__ 条</span>
+        <span>更新 __DATE__</span>
+      </div>
     </div>
-    <div class="search">
-      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-      <input id="q" type="search" placeholder="应用名 / 文件名 / 备注 / 序号" autocomplete="off" autocapitalize="off" spellcheck="false">
-      <button id="clear" aria-label="清空">×</button>
-    </div>
-    <nav class="tabs">
-      <button data-tab="mod" class="on">应用模块</button>
-      <button data-tab="pack">整包 / 合集</button>
-      <button data-tab="help">使用须知</button>
+    <nav class="view-tabs" aria-label="视图">
+      <button type="button" data-tab="mod" class="on" aria-pressed="true">应用模块</button>
+      <button type="button" data-tab="pack" aria-pressed="false">整包 / 合集</button>
+      <button type="button" data-tab="help" aria-pressed="false">使用须知</button>
     </nav>
-    <div id="srcbar">
-      <button data-src="" class="on">全部</button>
-      <button data-src="w">fmz200</button>
-      <button data-src="f">ikeLee</button>
-    </div>
-    <div id="clientbar">
-      <button class="seg on" data-client="surge">Surge</button>
-      <button class="seg" data-client="loon">Loon</button>
-      <button class="seg" data-client="egern">Egern</button>
-      <button class="seg" data-client="qx">QuanX</button>
+    <div class="search-row">
+      <div class="search" id="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <label class="sr-only" for="q">搜索应用模块</label>
+        <input id="q" type="search" placeholder="应用名 / 文件名 / 备注 / 序号" autocomplete="off" autocapitalize="off" spellcheck="false" title="按 / 聚焦搜索">
+        <button id="clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+      <div class="result-stat" aria-live="polite"><b id="count">—</b><span id="hint">条</span></div>
     </div>
   </div>
 </header>
-<div id="chips"></div>
-<main id="list"></main>
-<footer id="foot"></footer>
-<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
-<div class="toast" id="toast"></div>
+
+<div class="shell" id="layout">
+  <aside class="rail" id="rail" aria-label="筛选与分类">
+    <section class="filter-group" id="srcbar">
+      <h2 class="filter-title">来源</h2>
+      <div class="filter-list">
+        <button type="button" data-src="" class="on" aria-pressed="true">全部</button>
+        <button type="button" data-src="w" aria-pressed="false">fmz200</button>
+        <button type="button" data-src="f" aria-pressed="false">ikeLee</button>
+      </div>
+    </section>
+    <section class="filter-group" id="clientbar">
+      <h2 class="filter-title">客户端</h2>
+      <div class="seg-grid">
+        <button type="button" class="seg" data-client="surge" aria-pressed="false">Surge</button>
+        <button type="button" class="seg" data-client="loon" aria-pressed="false">Loon</button>
+        <button type="button" class="seg" data-client="egern" aria-pressed="false">Egern</button>
+        <button type="button" class="seg" data-client="qx" aria-pressed="false">QuanX</button>
+      </div>
+    </section>
+    <section class="filter-group" id="chips-group" hidden>
+      <h2 class="filter-title">分类</h2>
+      <div id="chips" class="chips"></div>
+    </section>
+  </aside>
+  <main id="list" tabindex="-1"></main>
+</div>
+
+<footer class="site-footer">
+  <div class="foot-inner">
+    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
+    <p>快照 __DATE__ · 规则可能失效或误杀，使用后果自负；请遵守上游作者的使用要求。</p>
+  </div>
+</footer>
+
+<dialog class="sheet" id="convert-dialog" aria-labelledby="sheet-title"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
 const DATA = __DATA__;
 const PACKS = __PACKS__;
-const REPO = 'https://github.com/fmz200/wool_scripts/raw/main/';
-const FK = 'https://raw.githubusercontent.com/fkingikelee/fkikelee/main/';
-const EXT = {loon:'.lpx', qx:'.snippet', surge:'.sgmodule', egern:'.sgmodule'};
-const DIR = {loon:'Loon/plugin/split/', qx:'QuantumultX/rewrite/split/', surge:'Surge/module/split/', egern:'Surge/module/split/'};
-const NAME = {loon:'Loon', qx:'QuanX', surge:'Surge', egern:'Egern', stash:'Stash', rocket:'Shadowrocket'};
-const TGT = [
-  {id:'surge', label:'Surge', t:'surge-module', ext:'.sgmodule'},
-  {id:'egern', label:'Egern', t:'surge-module', ext:'.sgmodule'},
-  {id:'loon', label:'Loon', t:'loon-plugin', ext:'.plugin'},
-  {id:'stash', label:'Stash', t:'stash-stoverride', ext:'.stoverride'},
-  {id:'rocket', label:'Shadowrocket', t:'shadowrocket-module', ext:'.sgmodule'}
-];
+const CONFIG = __CONFIG__;
+const NAME = CONFIG.labels;
+const PAGE_SIZE = 24;
 
+function lsGet(key, fallback){
+  try{ return localStorage.getItem(key) || fallback; }catch(e){ return fallback; }
+}
+function lsSet(key, value){
+  try{ localStorage.setItem(key, value); }catch(e){}
+}
+
+const storedSrc = lsGet('wool.src', '');
+const storedClient = lsGet('wool.client', 'surge');
 const state = {
   tab: 'mod',
-  src: localStorage.getItem('wool.src') || '',
-  client: localStorage.getItem('wool.client') || 'surge',
-  q: '', part: '', shown: 0
+  src: ['', 'w', 'f'].indexOf(storedSrc) > -1 ? storedSrc : '',
+  client: ['surge', 'loon', 'egern', 'qx'].indexOf(storedClient) > -1 ? storedClient : 'surge',
+  q: '', part: '', shown: 0, lastGroup: null, groupCounts: {}
 };
+
 const listEl = document.getElementById('list');
 const chipsEl = document.getElementById('chips');
+const chipsGroup = document.getElementById('chips-group');
 const qEl = document.getElementById('q');
+const clearEl = document.getElementById('clear');
 const countEl = document.getElementById('count');
 const hintEl = document.getElementById('hint');
-const hdr = document.getElementById('hdr');
+const railEl = document.getElementById('rail');
+const layoutEl = document.getElementById('layout');
+const searchBoxEl = document.getElementById('search-box');
+const sheet = document.getElementById('convert-dialog');
 
-function isFk(r){ return r[5] === 'f'; }
-function stemFor(r, c){
-  if(isFk(r) || !r[7]) return r[3];
-  // r[7] 形如 "L=CSDN|Q=CSDN|S=csdn|E=csdn"
-  const hit = r[7].split('|').find(x => x[0] === (c === 'loon' ? 'L' : c === 'qx' ? 'Q' : c === 'surge' ? 'S' : 'E'));
-  return hit ? hit.slice(2) : r[3];
-}
+function isFk(r){ return r.src === 'f'; }
+function has(r, c){ return r.avail.indexOf(c) > -1; }
 function rawURL(r, c){
-  if(isFk(r)) return FK + 'lpx/' + r[3] + '.lpx';
-  return REPO + DIR[c] + r[2] + '/' + stemFor(r, c) + EXT[c];
+  if(isFk(r)) return CONFIG.fk + 'lpx/' + r.file + '.lpx';
+  const rel = (r.paths && r.paths[c]) || (CONFIG.dir[c] + r.part + '/' + r.file + CONFIG.ext[c]);
+  return CONFIG.repo + rel;
 }
 function installURL(r, c){
   const raw = rawURL(r, c);
-  if(isFk(r) || c === 'loon') return 'https://www.nsloon.com/openloon/import?plugin=' + encodeURIComponent(raw);
-  if(c === 'surge') return 'https://api.boxjs.app/surge/install-module?url=' + encodeURIComponent(raw);
-  if(c === 'egern') return 'https://api.boxjs.app/egern/install-module?url=' + encodeURIComponent(raw);
-  const item = raw + ', tag=' + r[1] + '@奶思, update-interval=172800, opt-parser=false, inserted-resource=false, enabled=true';
-  return 'https://quantumult.app/x/open-app/add-resource?remote-resource=' + encodeURIComponent(JSON.stringify({rewrite_remote:[item]}));
-}
-function has(r, c){
-  if(isFk(r)) return c === 'loon';
-  return r[4].indexOf(c === 'qx' ? 'Q' : c === 'surge' ? 'S' : c === 'loon' ? 'L' : 'E') > -1;
+  if(isFk(r) || c === 'loon') return CONFIG.install.loon + encodeURIComponent(raw);
+  if(c === 'surge') return CONFIG.install.surge + encodeURIComponent(raw);
+  if(c === 'egern') return CONFIG.install.egern + encodeURIComponent(raw);
+  const item = raw + ', tag=' + r.name + CONFIG.tag + CONFIG.qxOpts;
+  return CONFIG.install.qx + encodeURIComponent(JSON.stringify({rewrite_remote: [item]}));
 }
 function firstAvail(r){
   if(isFk(r)) return 'loon';
-  return ['surge', 'loon', 'egern', 'qx'].find(c => has(r, c)) || 'surge';
+  return CONFIG.order.find(c => has(r, c)) || 'surge';
 }
 function srcClient(r){
   if(isFk(r)) return 'loon';
@@ -266,29 +392,219 @@ function srcType(r){
 }
 function shURL(r, t){
   const raw = rawURL(r, srcClient(r));
-  return 'https://script.hub/file/_start_/' + raw + '/_end_/' + encodeURIComponent(r[3]) + t.ext +
+  return CONFIG.sh + raw + '/_end_/' + encodeURIComponent(r.file) + t.ext +
     '?type=' + srcType(r) + '&target=' + t.t;
 }
 function convInstall(t, link){
-  const e = encodeURIComponent(link);
-  if(t.id === 'surge') return 'https://api.boxjs.app/surge/install-module?url=' + e;
-  if(t.id === 'egern') return 'https://api.boxjs.app/egern/install-module?url=' + e;
-  if(t.id === 'loon') return 'https://www.nsloon.com/openloon/import?plugin=' + e;
-  if(t.id === 'stash') return 'stash://install-override?url=' + e;
-  return 'https://api.boxjs.app/shadowrocket/install?module=' + e;
+  return CONFIG.install[t.id] + encodeURIComponent(link);
 }
 function targetsFor(r){
   const src = srcClient(r);
-  return TGT.filter(t => !(src === 'loon' && t.id === 'loon') &&
+  return CONFIG.targets.filter(t => !(src === 'loon' && t.id === 'loon') &&
     !((src === 'surge' || src === 'egern') && (t.id === 'surge' || t.id === 'egern')));
 }
-function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m])); }
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function highlight(text, q){
+  if(!q) return esc(text);
+  const idx = text.toLowerCase().indexOf(q.toLowerCase());
+  if(idx < 0) return esc(text);
+  return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' +
+    esc(text.slice(idx + q.length));
+}
+function partLabel(p){
+  if(!p) return '';
+  if(p === 'part!!') return '!!';
+  return p.indexOf('part') === 0 ? p.slice(4) : p;
+}
+function score(r, q){
+  const n = r.name.toLowerCase(), f = r.file.toLowerCase();
+  if(String(r.id).toLowerCase() === q) return 0;
+  if(n === q) return 1;
+  if(n.indexOf(q) === 0) return 2;
+  if(f === q) return 3;
+  if(f.indexOf(q) === 0) return 4;
+  if(n.indexOf(q) > -1) return 5;
+  if(f.indexOf(q) > -1) return 6;
+  return 7;
+}
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  const arr = DATA.rows.filter(r => {
+    if(state.src === 'w' && r.src !== 'w') return false;
+    if(state.src === 'f' && r.src !== 'f') return false;
+    if(state.part && r.part !== state.part) return false;
+    if(!q) return true;
+    return String(r.id).toLowerCase() === q || r.name.toLowerCase().indexOf(q) > -1 ||
+      r.file.toLowerCase().indexOf(q) > -1 || (r.note || '').toLowerCase().indexOf(q) > -1 ||
+      r.part.toLowerCase() === q;
+  });
+  if(q) arr.sort((a, b) => score(a, q) - score(b, q));
+  return arr;
+}
+function packMatches(){
+  const q = state.q.trim().toLowerCase();
+  if(!q) return [];
+  return PACKS.filter(p => (!p.c || p.c.indexOf(state.client) > -1) &&
+    (p.name + ' ' + (p.note || '')).toLowerCase().indexOf(q) > -1);
+}
+function chipList(){
+  if(state.src === 'w') return DATA.parts.map(p => [p, partLabel(p)]);
+  if(state.src === 'f') return DATA.fkSections.map(s => [s, s]);
+  return [];
+}
+function buildChips(){
+  const chips = chipList();
+  if(!chips.length){ chipsEl.innerHTML = ''; chipsGroup.hidden = true; return; }
+  chipsGroup.hidden = false;
+  chipsEl.innerHTML = [['', '全部'], ...chips].map(([p, label]) =>
+    '<button type="button" class="chip' + (state.part === p ? ' on' : '') + '" data-part="' + esc(p) +
+    '" aria-pressed="' + (state.part === p ? 'true' : 'false') + '">' + esc(label) + '</button>'
+  ).join('');
+}
+function groupHeadHTML(label, count){
+  return '<h2 class="group-head"><span>' + esc(label) + '</span><span class="count">' + count + '</span></h2>';
+}
+function updateCount(n, unit){
+  countEl.textContent = Number(n).toLocaleString();
+  hintEl.textContent = unit;
+}
+function packHitsHTML(hits){
+  return groupHeadHTML('相关整包', hits.length) +
+    '<ul class="entries pack-hits">' + hits.map(p => '<li class="entry">' +
+      '<span class="idx">包</span>' +
+      '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(p.name, state.q.trim()) + '</span></div>' +
+      '<div class="entry-meta">' + esc(p.note || '') + '</div></div>' +
+      '<div class="entry-ops"><a class="go" href="' + esc(p.install || p.raw) + '" target="_blank" rel="noopener">' +
+      (p.install ? '导入' : '打开') + '</a></div></li>').join('') + '</ul>';
+}
+function rowHTML(r){
+  const fk = isFk(r);
+  const usable = fk || has(r, state.client);
+  const c = fk ? 'loon' : (usable ? state.client : firstAvail(r));
+  const only = usable ? '' : CONFIG.order.filter(x => has(r, x)).map(x => NAME[x]).join('/');
+  const alt = fk && state.client !== 'loon';
+  const meta = fk ? (r.part + (r.note ? ' · ' + r.note : '')) : (r.part + ' · ' + r.file);
+  const q = state.q.trim();
+  let action;
+  if(only){
+    action = '<span class="only">仅 ' + esc(only) + '</span>';
+  } else {
+    action = '<a class="go' + (alt ? ' alt' : '') + '" href="' + esc(installURL(r, c)) +
+      '" target="_blank" rel="noopener">' + (alt ? 'Loon' : '安装') + '</a>';
+  }
+  return '<li class="entry' + (fk ? ' is-fk' : '') + '">' +
+    '<span class="idx">' + esc(fk ? r.id : '#' + r.id) + '</span>' +
+    '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(r.name, q) + '</span>' +
+    '<span class="src">' + (fk ? 'ike' : 'fmz') + '</span></div>' +
+    '<div class="entry-meta">' + esc(meta) + '</div></div>' +
+    '<div class="entry-ops">' + action +
+    '<button type="button" class="icon-btn" data-conv="' + esc(r.id) + '" aria-label="转换 ' + esc(r.name) +
+    ' 到其他客户端" title="转换">⇄</button></div></li>';
+}
+function render(reset = true){
+  const q = state.q.trim();
+  if(reset){
+    current = filtered();
+    state.shown = 0;
+    state.lastGroup = null;
+    state.groupCounts = {};
+    if(!q){
+      for(const r of current){
+        const key = r.src + '\u0000' + r.part;
+        state.groupCounts[key] = (state.groupCounts[key] || 0) + 1;
+      }
+    }
+    listEl.innerHTML = '';
+    if(q){
+      const hits = packMatches();
+      if(hits.length) listEl.insertAdjacentHTML('beforeend', packHitsHTML(hits));
+    }
+  }
+  if(!current.length && !(q && packMatches().length)){
+    listEl.innerHTML = '<div class="empty"><span class="ico">∅</span>没有匹配的模块</div>';
+    updateCount(0, '条');
+    return;
+  }
+  let html = '';
+  let remaining = 0;
+  if(q){
+    const slice = current.slice(state.shown, state.shown + PAGE_SIZE);
+    if(slice.length){
+      html += '<ul class="entries">' + slice.map(rowHTML).join('') + '</ul>';
+      state.shown += slice.length;
+    }
+    remaining = current.length - state.shown;
+    updateCount(current.length + packMatches().length, '条');
+  } else {
+    const slice = current.slice(state.shown, state.shown + PAGE_SIZE);
+    let openKey = null;
+    for(const r of slice){
+      const key = r.src + '\u0000' + r.part;
+      if(key !== openKey){
+        if(openKey !== null) html += '</ul>';
+        if(key !== state.lastGroup){
+          html += groupHeadHTML(partLabel(r.part), state.groupCounts[key] || 0);
+          state.lastGroup = key;
+        }
+        html += '<ul class="entries">';
+        openKey = key;
+      }
+      html += rowHTML(r);
+    }
+    if(openKey !== null) html += '</ul>';
+    state.shown += slice.length;
+    remaining = current.length - state.shown;
+    updateCount(current.length, '条');
+  }
+  listEl.insertAdjacentHTML('beforeend', html);
+  const oldMore = document.getElementById('more');
+  if(oldMore) oldMore.remove();
+  if(remaining > 0){
+    listEl.insertAdjacentHTML('beforeend',
+      '<button type="button" class="more" id="more">加载更多（还有 ' + remaining + ' 条）</button>');
+  }
+}
+let current = [];
+
+function packHTML(p){
+  const clients = (p.c || []).map(c => NAME[c]).join(' / ');
+  const meta = (clients ? clients : '') + (p.note ? (clients ? ' · ' : '') + p.note : '');
+  return '<li class="pack-row"><div class="pack-main">' +
+    '<div class="pack-name">' + highlight(p.name, '') + '</div>' +
+    '<div class="pack-meta">' + esc(meta) + '</div></div>' +
+    '<div class="pack-ops">' +
+    (p.install ? '<a class="go" href="' + esc(p.install) + '" target="_blank" rel="noopener">导入</a>' : '') +
+    '<a class="go ghost" href="' + esc(p.raw) + '" target="_blank" rel="noopener">原文件</a>' +
+    '<button type="button" class="go ghost" data-copy="' + esc(p.raw || p.install) + '">复制</button>' +
+    '</div></li>';
+}
+function renderPacks(){
+  const defs = [
+    {label: 'fmz200', test: p => !p.src},
+    {label: 'ikeLee', test: p => p.src === 'f'},
+    {label: 'Script-Hub', test: p => p.src === 'sh'}
+  ];
+  listEl.innerHTML = defs.map(d => {
+    const arr = PACKS.filter(d.test);
+    if(!arr.length) return '';
+    return groupHeadHTML(d.label, arr.length) + '<ul class="pack-list">' + arr.map(packHTML).join('') + '</ul>';
+  }).join('');
+  updateCount(PACKS.length, '项');
+}
+function renderHelp(){
+  listEl.innerHTML = DATA.help;
+  updateCount(DATA.meta.count + DATA.meta.countFk, '条');
+}
 
 let toastTimer;
 function toast(msg){
   const t = document.getElementById('toast');
-  t.textContent = msg; t.classList.add('on');
-  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 1500);
+  t.textContent = msg;
+  t.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('on'), 1500);
 }
 function copy(text){
   if(navigator.clipboard && window.isSecureContext !== false){
@@ -297,184 +613,123 @@ function copy(text){
 }
 function fallbackCopy(text){
   const ta = document.createElement('textarea');
-  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
-  document.body.appendChild(ta); ta.select();
-  try{ document.execCommand('copy'); toast('已复制'); }catch(e){ toast('复制失败'); }
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try{
+    document.execCommand('copy');
+    toast('已复制');
+  }catch(e){
+    toast('复制失败');
+  }
   document.body.removeChild(ta);
 }
-
-function chipList(){
-  if(state.src === 'w') return DATA.parts.map(p => [p, p === 'part!!' ? '!!' : p.replace('part', '')]);
-  if(state.src === 'f') return DATA.fkSections.map(s => [s, s]);
-  return [];
-}
-function buildChips(){
-  const chips = chipList();
-  if(!chips.length){ chipsEl.innerHTML = ''; chipsEl.style.display = 'none'; return; }
-  chipsEl.style.display = 'flex';
-  chipsEl.innerHTML = [['', '全部'], ...chips].map(([p, label]) =>
-    `<button class="chip${state.part === p ? ' on' : ''}" data-part="${esc(p)}">${esc(label)}</button>`
-  ).join('');
-}
-function packMatches(){
-  const q = state.q.trim().toLowerCase();
-  if(!q) return [];
-  return PACKS.filter(p => (!p.c || p.c.indexOf(state.client) > -1) && (p.name + ' ' + (p.note || '')).toLowerCase().includes(q));
-}
-function renderPacksTop(){
-  return packMatches().map(p => `<article class="card src-sh">
-    <div class="main"><div class="title"><span class="nm">${esc(p.name)}</span></div>
-    <div class="meta">合集 · ${esc((p.note || '').slice(0, 44))}</div></div>
-    <div class="ops"><a class="go alt" href="${esc(p.install || p.raw)}" target="_blank" rel="noopener">${p.install ? '导入' : '打开'}</a></div>
-  </article>`).join('');
-}
-function score(r, q){
-  const n = r[1].toLowerCase(), f = r[3].toLowerCase();
-  if(String(r[0]).toLowerCase() === q) return 0;
-  if(n === q) return 1;
-  if(n.startsWith(q)) return 2;
-  if(f === q) return 3;
-  if(f.startsWith(q)) return 4;
-  if(n.includes(q)) return 5;
-  if(f.includes(q)) return 6;
-  return 7;
-}
-function filtered(){
-  const q = state.q.trim().toLowerCase();
-  const arr = DATA.rows.filter(r => {
-    const fk = isFk(r);
-    if(state.src === 'w' && fk) return false;
-    if(state.src === 'f' && !fk) return false;
-    if(state.part && r[2] !== state.part) return false;
-    if(!q) return true;
-    return String(r[0]).toLowerCase() === q || r[1].toLowerCase().includes(q) ||
-      r[3].toLowerCase().includes(q) || (r[6] || '').toLowerCase().includes(q) || r[2].toLowerCase() === q;
-  });
-  if(q) arr.sort((a, b) => score(a, q) - score(b, q));
-  return arr;
-}
-let current = [];
-function render(reset = true){
-  if(reset){ current = filtered(); state.shown = 0; listEl.innerHTML = ''; }
-  if(!current.length && !(reset && state.q.trim() && packMatches().length)){
-    listEl.innerHTML = `<div class="empty"><span class="ico">🔍</span>没有匹配的模块</div>`;
-    countEl.textContent = '0'; hintEl.textContent = '条';
-    return;
-  }
-  const slice = current.slice(state.shown, state.shown + 24);
-  const html = (reset ? renderPacksTop() : '') + slice.map(r => {
-    const fk = isFk(r);
-    const usable = fk || has(r, state.client);
-    const c = fk ? 'loon' : (usable ? state.client : firstAvail(r));
-    const only = usable ? '' : ['loon', 'qx', 'surge', 'egern'].filter(x => has(r, x)).map(x => NAME[x]).join('/');
-    const alt = fk && state.client !== 'loon';
-    const meta = fk
-      ? `${r[0]} · ikeLee/${r[2]} · ${r[3]}${r[6] ? ' · ' + r[6] : ''}`
-      : `#${r[0]} · ${r[2]} · ${r[3]}`;
-    const badge = (!state.src && fk) ? '<span class="badge">ike</span>' : '';
-    return `<article class="card ${fk ? 'src-f' : 'src-w'}">
-      <div class="main"><div class="title"><span class="nm">${esc(r[1])}</span>${badge}</div>
-      <div class="meta">${esc(meta)}</div></div>
-      <div class="ops">
-        <button class="icon-btn" data-conv="${r[0]}" aria-label="转换到其他客户端">⇄</button>
-        ${only ? `<span class="pill">仅 ${esc(only)}</span>` :
-          `<a class="go${alt ? ' alt' : ''}" href="${esc(installURL(r, c))}" target="_blank" rel="noopener">${alt ? 'Loon' : '安装'}</a>`}
-      </div></article>`;
-  }).join('');
-  listEl.insertAdjacentHTML('beforeend', html);
-  state.shown += slice.length;
-  const extra = reset ? packMatches().length : 0;
-  countEl.textContent = (current.length + extra).toLocaleString();
-  hintEl.textContent = '条 · ' + (state.src === 'f' ? 'ikeLee' : state.src === 'w' ? NAME[state.client] : NAME[state.client] + ' + ike');
-  if(state.shown < current.length){
-    if(!document.getElementById('more')){
-      listEl.insertAdjacentHTML('beforeend', `<button class="more" id="more">加载更多（还有 ${current.length - state.shown} 条）</button>`);
-    }
-  } else {
-    const m = document.getElementById('more'); if(m) m.remove();
+function closeConv(){
+  if(sheet.open){
+    if(typeof sheet.close === 'function') sheet.close();
+    else sheet.removeAttribute('open');
   }
 }
-function renderPacks(){
-  listEl.innerHTML = PACKS.map(p => {
-    const acts = [];
-    if(p.install) acts.push(`<a class="go" href="${esc(p.install)}" target="_blank" rel="noopener">一键导入</a>`);
-    if(p.raw) acts.push(`<a class="go sec" href="${esc(p.raw)}" target="_blank" rel="noopener">原始文件</a>`);
-    acts.push(`<button class="go sec" data-copy="${esc(p.raw || p.install)}">复制链接</button>`);
-    const tags = [p.src === 'f' ? 'ikeLee' : p.src === 'sh' ? 'Script-Hub' : 'fmz200']
-      .concat((p.c || []).map(c => NAME[c])).join(' · ');
-    return `<article class="pack"><h3>${esc(p.name)}</h3><p>${esc(tags)}${p.note ? ' — ' + esc(p.note) : ''}</p>
-      <div class="ops">${acts.join('')}</div></article>`;
-  }).join('');
-  countEl.textContent = PACKS.length; hintEl.textContent = '项 · 整包与依赖';
-}
-function renderHelp(){
-  listEl.innerHTML = DATA.help;
-  countEl.textContent = DATA.meta.count + DATA.meta.countFk;
-  hintEl.textContent = '条 · 两源合计';
-}
-function renderAll(){
-  document.getElementById('srcbar').style.display = state.tab === 'mod' ? 'flex' : 'none';
-  document.getElementById('clientbar').style.display = (state.tab === 'mod' && state.src !== 'f') ? 'flex' : 'none';
-  document.querySelectorAll('#srcbar button').forEach(b => b.classList.toggle('on', (b.dataset.src || '') === state.src));
-  buildChips();
-  if(state.tab === 'mod') render(true);
-  else if(state.tab === 'pack') renderPacks();
-  else renderHelp();
-  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === state.tab));
-}
-
 function openConv(id){
-  const r = DATA.rows.find(x => String(x[0]) === String(id));
+  const r = DATA.rows.find(x => String(x.id) === String(id));
   if(!r) return;
   const list = targetsFor(r);
   const c = srcClient(r);
   const srcLabel = isFk(r) ? 'ikeLee Loon 插件' : NAME[c] + ' 模块';
   const conv = list.length ? shURL(r, list[0]) : '';
   const raw = rawURL(r, c);
-  document.getElementById('sheet').innerHTML = `
-    <div class="grab"></div>
-    <div class="hd"><div><h2>${esc(r[1])}</h2>
-      <div class="sub2">源：${esc(srcLabel)} · Script-Hub 本地转换</div></div>
-      <button class="x" data-close aria-label="关闭">×</button></div>
-    <div class="grid">${list.map((t, i) => {
-      return `<a class="${i === 0 ? 'primary' : ''}" href="${esc(convInstall(t, shURL(r, t)))}" target="_blank" rel="noopener">${t.label}</a>`;
-    }).join('')}</div>
-    <button class="copyline" data-copy="${esc(conv)}">复制转换链接（${list[0] ? list[0].label : ''}）</button>
-    <button class="copyline" data-copy="${esc(raw)}">复制源文件链接</button>
-    <div class="note">目标 App 需先安装 Script-Hub 模块（「整包 / 合集」页），转换由该模块在本地完成，模块每次更新会重新转换。QuanX 只能作为来源，不能作为目标。</div>`;
-  document.getElementById('modal').classList.add('on');
+  sheet.innerHTML = '<div class="sheet-body">' +
+    '<div class="sheet-head"><div><h2 class="sheet-title" id="sheet-title">' + esc(r.name) + '</h2>' +
+    '<p class="sheet-sub">源：' + esc(srcLabel) + ' · Script-Hub 本地转换</p></div>' +
+    '<button type="button" class="sheet-close" data-close aria-label="关闭">×</button></div>' +
+    '<div class="target-grid">' + list.map((t, i) =>
+      '<a class="' + (i === 0 ? 'primary' : '') + '" href="' + esc(convInstall(t, shURL(r, t))) +
+      '" target="_blank" rel="noopener">' + esc(t.label) + '</a>').join('') + '</div>' +
+    '<button type="button" class="copyline" data-copy="' + esc(conv) + '">复制转换链接（' +
+    esc(list[0] ? list[0].label : '') + '）</button>' +
+    '<button type="button" class="copyline" data-copy="' + esc(raw) + '">复制源文件链接</button>' +
+    '<p class="sheet-note">目标 App 需先安装 Script-Hub 模块（「整包 / 合集」页），转换由该模块在本地完成。QuanX 只能作为来源，不能作为目标。</p>' +
+    '</div>';
+  if(typeof sheet.showModal === 'function'){
+    if(!sheet.open) sheet.showModal();
+  } else {
+    sheet.setAttribute('open', '');
+  }
 }
-function closeConv(){ document.getElementById('modal').classList.remove('on'); }
 
-document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
-  state.tab = b.dataset.tab; renderAll(); window.scrollTo({top:0});
-});
-document.querySelectorAll('#srcbar button').forEach(b => b.onclick = () => {
-  state.src = b.dataset.src || ''; state.part = '';
-  localStorage.setItem('wool.src', state.src); renderAll();
-});
-document.querySelectorAll('.seg').forEach(b => {
-  b.classList.toggle('on', b.dataset.client === state.client);
-  b.onclick = () => {
-    state.client = b.dataset.client; localStorage.setItem('wool.client', state.client);
-    document.querySelectorAll('.seg').forEach(x => x.classList.toggle('on', x === b));
-    render(true);
-  };
-});
+function renderAll(){
+  const mod = state.tab === 'mod';
+  layoutEl.classList.toggle('no-rail', !mod);
+  railEl.hidden = !mod;
+  searchBoxEl.hidden = !mod;
+  document.getElementById('clientbar').hidden = state.src === 'f';
+  document.querySelectorAll('.view-tabs button').forEach(b => {
+    const on = b.dataset.tab === state.tab;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  document.querySelectorAll('#srcbar button').forEach(b => {
+    const on = (b.dataset.src || '') === state.src;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  document.querySelectorAll('.seg').forEach(b => {
+    const on = b.dataset.client === state.client;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  buildChips();
+  if(mod) render(true);
+  else if(state.tab === 'pack') renderPacks();
+  else renderHelp();
+}
+
+document.querySelectorAll('.view-tabs button').forEach(b => b.addEventListener('click', () => {
+  state.tab = b.dataset.tab;
+  renderAll();
+  window.scrollTo({top: 0});
+}));
+document.querySelectorAll('#srcbar button').forEach(b => b.addEventListener('click', () => {
+  state.src = b.dataset.src || '';
+  state.part = '';
+  lsSet('wool.src', state.src);
+  renderAll();
+}));
+document.querySelectorAll('.seg').forEach(b => b.addEventListener('click', () => {
+  state.client = b.dataset.client;
+  lsSet('wool.client', state.client);
+  document.querySelectorAll('.seg').forEach(x => {
+    const on = x === b;
+    x.classList.toggle('on', on);
+    x.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  if(state.tab === 'mod') render(true);
+}));
 qEl.addEventListener('input', () => {
   state.q = qEl.value;
-  document.getElementById('clear').classList.toggle('on', !!state.q);
-  render(true);
+  clearEl.classList.toggle('on', !!state.q);
+  if(state.tab === 'mod') render(true);
 });
-document.getElementById('clear').onclick = () => {
-  qEl.value = ''; state.q = '';
-  document.getElementById('clear').classList.remove('on');
-  render(true); qEl.focus();
-};
+function clearSearch(){
+  qEl.value = '';
+  state.q = '';
+  clearEl.classList.remove('on');
+  if(state.tab === 'mod') render(true);
+  qEl.focus();
+}
+clearEl.addEventListener('click', clearSearch);
 chipsEl.addEventListener('click', e => {
-  const c = e.target.closest('.chip'); if(!c) return;
-  state.part = c.dataset.part;
-  chipsEl.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c));
+  const chip = e.target.closest('.chip');
+  if(!chip) return;
+  state.part = chip.dataset.part || '';
+  chipsEl.querySelectorAll('.chip').forEach(x => {
+    const on = x === chip;
+    x.classList.toggle('on', on);
+    x.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
   render(true);
 });
 listEl.addEventListener('click', e => {
@@ -482,18 +737,26 @@ listEl.addEventListener('click', e => {
   if(cv){ openConv(cv.dataset.conv); return; }
   const cp = e.target.closest('[data-copy]');
   if(cp){ copy(cp.dataset.copy); return; }
-  if(e.target.id === 'more'){ e.target.remove(); render(false); }
+  if(e.target.id === 'more'){
+    e.target.remove();
+    render(false);
+  }
 });
-document.getElementById('modal').addEventListener('click', e => {
-  if(e.target.id === 'modal' || e.target.closest('[data-close]')){ closeConv(); return; }
-  const cp = e.target.closest('#sheet [data-copy]');
+sheet.addEventListener('click', e => {
+  if(e.target === sheet){ closeConv(); return; }
+  if(e.target.closest('[data-close]')){ closeConv(); return; }
+  const cp = e.target.closest('[data-copy]');
   if(cp) copy(cp.dataset.copy);
 });
-document.getElementById('foot').innerHTML =
-  `数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · ` +
-  `<a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · 转换由 ` +
-  `<a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供 · ` +
-  `快照 ${DATA.meta.date}<br>规则可能失效或误杀，使用后果自负；请遵守上游作者的使用要求。`;
+document.addEventListener('keydown', e => {
+  if(e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+  const el = document.activeElement;
+  if(el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable)) return;
+  if(sheet.open) return;
+  if(state.tab !== 'mod'){ state.tab = 'mod'; renderAll(); }
+  e.preventDefault();
+  qEl.focus();
+});
 renderAll();
 </script>
 </body>

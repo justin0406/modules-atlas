@@ -48,6 +48,9 @@ rules-fk.json     ikeLee 数据
 packs.json        整包 / 依赖
 parse.py          解析 fmz200 README-RULE.md
 parse_fk.py       解析 ikeLee README.md
+common.py         共享常量与安装 / 转换链接构造
+resolve.py        HEAD 实测上游文件名并生成 rules-urls.json
+rules-urls.json   实测文件名修正表（构建与 CLI 优先使用）
 build.py          生成 index.html / packs.json
 verify.py         数据完整性校验
 template.html     页面模板
