@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""wool —— 规则快查 CLI（fmz200/wool_scripts + fkingikelee/fkikelee）。
+"""wool —— 规则快查 CLI（fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx）。
 
 用法:
   wool 抖音                    关键词查全部来源
-  wool -s f 开屏               只看 ikeLee；-s w 只看 fmz200
+  wool -s f 开屏               只看 ikeLee；-s w 只看 fmz200；-s q 只看 QX 规则库
   wool -c surge 抖音           限定客户端 (surge|loon|egern|qx)
-  wool -i 133 / -i F12         按序号精确查
+  wool -i 133 / -i F12 / -i Q1 按序号精确查
   wool -c surge --install 抖音 只输出导入链
   wool --raw 抖音              只输出原始文件链
   wool --pack                  整包 / 合集 / 依赖
-  wool -i F19 --convert        Script-Hub 转换链接（多端适配）
+  wool -i F19 --convert        Script-Hub 转换链接（多端适配；qx 源转其他端同样走 --convert）
   wool -i F19 --convert --target surge   只输出指定目标
   wool --list                  分类统计
 """
@@ -33,6 +33,7 @@ URL_FIX = load_url_fix(BASE)
 def load():
     wool = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
     fk = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
+    qx = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
     rows = []
     for r in wool:
         rows.append({"id": str(r["id"]), "name": r["name"], "group": r.get("part", ""),
@@ -42,10 +43,16 @@ def load():
         rows.append({"id": r["id"], "name": r["name"], "group": r["section"],
                      "file": r["file"], "stem": r["file"].rsplit(".", 1)[0],
                      "src": "f", "note": r["note"], "f": r})
+    for r in qx:
+        rows.append({"id": r["id"], "name": r["name"], "group": r["section"],
+                     "file": r["file"], "stem": r["stem"],
+                     "src": "q", "note": r["desc"], "q": r})
     return rows
 
 
 def raw_url(r, c):
+    if r["src"] == "q":
+        return r["q"]["raw"]
     if r["src"] == "f":
         return fk_raw_url(r["stem"])
     field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
@@ -57,12 +64,16 @@ def raw_url(r, c):
 
 
 def install_url(r, c):
+    if r["src"] == "q":
+        return r["q"]["install"]
     return _install_url(raw_url(r, c), c, r["name"])
 
 
 def pick_src(r):
     if r["src"] == "f":
         return "loon"
+    if r["src"] == "q":
+        return "qx"
     for c in ORDER:
         if avail(r, c):
             return c
@@ -72,6 +83,8 @@ def pick_src(r):
 def src_type(r, c):
     if r["src"] == "f":
         c = "loon"
+    elif r["src"] == "q":
+        c = "qx"
     return _src_type(c)
 
 
@@ -86,6 +99,8 @@ def sh_install(target, link):
 def avail(r, c):
     if r["src"] == "f":
         return c == "loon"
+    if r["src"] == "q":
+        return c == "qx" and bool(r["q"]["raw"])
     field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
     return bool(r["w"][field]["raw"])
 
@@ -111,10 +126,12 @@ def main(argv):
                 return 2
             i += 1
         elif a in ("-s", "--src") and i + 1 < len(argv):
-            src = {"w": "w", "f": "f", "all": "all", "ikelee": "f", "fmz200": "w"}.get(argv[i + 1].lower(), "all")
+            src = {"w": "w", "f": "f", "q": "q", "all": "all", "ikelee": "f", "fmz200": "w",
+                   "qx": "q", "zenmo": "q"}.get(argv[i + 1].lower(), "all")
             i += 1
         elif a in ("-i", "--id") and i + 1 < len(argv):
-            exact = argv[i + 1].upper() if argv[i + 1][:1].upper() == "F" else argv[i + 1]
+            exact = (argv[i + 1].upper() if argv[i + 1][:1].upper() in ("F", "Q")
+                     else argv[i + 1])
             i += 1
         elif a in ("--install", "--raw"):
             mode = a[2:]
@@ -141,6 +158,7 @@ def main(argv):
         from collections import Counter
         wc = Counter(r["group"] for r in rows if r["src"] == "w")
         fc = Counter(r["group"] for r in rows if r["src"] == "f")
+        qc = Counter(r["group"] for r in rows if r["src"] == "q")
         parts = []
         for r in rows:
             if r["src"] == "w" and r["group"] not in parts:
@@ -150,6 +168,9 @@ def main(argv):
             print("  %-8s %3d" % (p, wc[p]))
         print("ikeLee（%d，Loon）" % sum(fc.values()))
         for s, n in fc.most_common():
+            print("  %-8s %3d" % (s, n))
+        print("ZenmoFeiShi/Qx（%d，QuanX）" % sum(qc.values()))
+        for s, n in qc.most_common():
             print("  %-8s %3d" % (s, n))
         print("TOTAL %d" % len(rows))
         return 0
@@ -169,8 +190,10 @@ def main(argv):
         kws = [w.lower() for w in words]
         hits = [r for r in rows
                 if all(k in r["name"].lower() or k in r["file"].lower()
-                       or k in r["note"].lower() or k == r["id"].lower() for k in kws)]
-    if src in ("w", "f"):
+                       or k in r["note"].lower() or k == r["id"].lower()
+                       or (r["src"] == "q" and (k in r["group"].lower() or k in r["stem"].lower()))
+                       for k in kws)]
+    if src in ("w", "f", "q"):
         hits = [r for r in hits if r["src"] == src]
     if client:
         hits = [r for r in hits if avail(r, client)]
@@ -181,17 +204,26 @@ def main(argv):
 
     if mode == "convert":
         for r in hits:
+            if r["src"] == "q" and not r["q"]["raw"]:
+                print("#%s  %s  [%s]" % (r["id"], r["name"], r["group"]))
+                print("  仅定时任务，无重写规则可转换")
+                if r["q"].get("taskLine"):
+                    print("  任务行 %s" % r["q"]["taskLine"])
+                print()
+                continue
             c = client or pick_src(r)
-            srcp = "loon" if r["src"] == "f" else c
+            srcp = "loon" if r["src"] == "f" else ("qx" if r["src"] == "q" else c)
             skip = {"loon"} if srcp == "loon" else ({"surge", "egern"} if srcp in ("surge", "egern") else set())
             tgts = [target] if target else [t for t in TGT if t not in skip]
             print("#%s  %s  [%s]" % (r["id"], r["name"], "ikeLee" if r["src"] == "f" else r["group"]))
-            print("  源 %s → Script-Hub" % ("Loon" if r["src"] == "f" else LABEL[c]))
+            print("  源 %s → Script-Hub" % ("Loon" if r["src"] == "f" else ("QuanX" if r["src"] == "q" else LABEL[c])))
             for t in tgts:
                 if t not in TGT:
                     continue
                 link = sh_url(r, c, t)
                 print("  %-11s %s" % (t, sh_install(t, link)))
+            if r["src"] == "q" and r["q"].get("taskLine"):
+                print("  任务行 %s" % r["q"]["taskLine"])
             print()
         return 0
 
@@ -208,6 +240,11 @@ def main(argv):
                 continue
             link = raw_url(r, c) if mode in ("show", "raw") else install_url(r, c)
             print("  %-5s %s" % (LABEL[c], link))
+        if r["src"] == "q":
+            if r["q"].get("schedule"):
+                print("  定时  " + r["q"]["schedule"])
+            if r["q"].get("taskLine"):
+                print("  任务行 " + r["q"]["taskLine"])
         print()
     return 0
 

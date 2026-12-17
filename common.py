@@ -6,6 +6,16 @@ import urllib.parse
 
 REPO_W = "https://github.com/fmz200/wool_scripts/raw/main/"
 REPO_F = "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/"
+REPO_QX = "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/"
+
+# ZenmoFeiShi/Qx 的分类（顺序与上游站点筛选条一致）
+QX_CATS = {
+    "ad": "去广告净化",
+    "vip": "会员解锁",
+    "sign": "签到任务",
+    "tool": "视频与工具",
+}
+QX_CAT_ORDER = ["ad", "vip", "sign", "tool"]
 
 DIR = {
     "loon": "Loon/plugin/split/",
@@ -95,6 +105,13 @@ def install_url(raw, client, name, kind=None):
         body = json.dumps({kind or "rewrite_remote": [item]}, ensure_ascii=False, separators=(",", ":"))
         return INSTALL_BASE["qx"] + enc(body)
     return INSTALL_BASE[client] + enc(raw)
+
+
+def qx_install_url(raw, tag):
+    """ZenmoFeiShi/Qx 的 QuanX 导入链：按其站点同款 payload（仅 tag，无额外参数）。"""
+    item = raw + ", tag=" + tag
+    body = json.dumps({"rewrite_remote": [item]}, ensure_ascii=False, separators=(",", ":"))
+    return INSTALL_BASE["qx"] + enc(body)
 
 
 def sh_url(raw, stem, src_type, target):

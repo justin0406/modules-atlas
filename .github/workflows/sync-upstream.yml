@@ -36,12 +36,16 @@ jobs:
           curl -fsSL --retry 3 --max-time 90 \
             https://raw.githubusercontent.com/fkingikelee/fkikelee/main/README.md \
             -o README-fkikelee.md
-          wc -c README-RULE.md README-fkikelee.md
+          curl -fsSL --retry 3 --max-time 90 \
+            https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/index.html \
+            -o qx.html
+          wc -c README-RULE.md README-fkikelee.md qx.html
 
       - name: 解析并重建
         run: |
           python parse.py
           python parse_fk.py
+          python parse_qx.py
           python build.py
           python verify.py
 
@@ -49,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html rules.json rules-fk.json packs.json
+          git add index.html rules.json rules-fk.json rules-qx.json packs.json
           if git diff --cached --quiet; then
             echo "上游无变化，跳过提交"
             exit 0

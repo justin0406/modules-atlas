@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <title>规则快查 · 代理工具模块索引</title>
-<meta name="description" content="fmz200/wool_scripts、ikeLee 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
+<meta name="description" content="fmz200/wool_scripts、ikeLee、ZenmoFeiShi/Qx 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="规则快查 · 代理工具模块索引">
 <meta property="og:description" content="__TOTAL__ 条代理规则模块，搜索即装，支持 Script-Hub 多端转换。">
@@ -125,6 +125,7 @@ a{color:var(--accent)}
 .src{flex:0 0 auto;font-size:9.5px;line-height:1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
   color:var(--faint);border:1px solid var(--line);border-radius:3px;padding:2px 4px}
 .is-fk .src{color:var(--red);border-color:var(--red)}
+.is-qx .src{color:var(--accent);border-color:var(--accent)}
 .entry-meta{margin-top:3px;font-size:12px;line-height:1.35;color:var(--muted);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
 .entry-ops{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto}
@@ -299,6 +300,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
         <button type="button" data-src="" class="on" aria-pressed="true">全部</button>
         <button type="button" data-src="w" aria-pressed="false">fmz200</button>
         <button type="button" data-src="f" aria-pressed="false">ikeLee</button>
+        <button type="button" data-src="q" aria-pressed="false">QX 规则库</button>
       </div>
     </section>
     <section class="filter-group" id="clientbar">
@@ -320,7 +322,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
 
 <footer class="site-footer">
   <div class="foot-inner">
-    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
+    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · <a href="https://github.com/ZenmoFeiShi/Qx" target="_blank" rel="noopener">ZenmoFeiShi/Qx</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
     <p>快照 __DATE__ · 规则可能失效或误杀，使用后果自负；请遵守上游作者的使用要求。</p>
   </div>
 </footer>
@@ -346,7 +348,7 @@ const storedSrc = lsGet('wool.src', '');
 const storedClient = lsGet('wool.client', 'surge');
 const state = {
   tab: 'mod',
-  src: ['', 'w', 'f'].indexOf(storedSrc) > -1 ? storedSrc : '',
+  src: ['', 'w', 'f', 'q'].indexOf(storedSrc) > -1 ? storedSrc : '',
   client: ['surge', 'loon', 'egern', 'qx'].indexOf(storedClient) > -1 ? storedClient : 'surge',
   q: '', part: '', shown: 0, lastGroup: null, groupCounts: {}
 };
@@ -364,14 +366,20 @@ const searchBoxEl = document.getElementById('search-box');
 const sheet = document.getElementById('convert-dialog');
 
 function isFk(r){ return r.src === 'f'; }
+function isQx(r){ return r.src === 'q'; }
 function has(r, c){ return r.avail.indexOf(c) > -1; }
 function rawURL(r, c){
+  if(isQx(r)) return r.raw || '';
   if(isFk(r)) return CONFIG.fk + 'lpx/' + r.file + '.lpx';
   const rel = (r.paths && r.paths[c]) || (CONFIG.dir[c] + r.part + '/' + r.file + CONFIG.ext[c]);
   return CONFIG.repo + rel;
 }
 function installURL(r, c){
   const raw = rawURL(r, c);
+  if(isQx(r)){
+    const item = raw + ', tag=' + (r.tag || r.name);
+    return CONFIG.install.qx + encodeURIComponent(JSON.stringify({rewrite_remote: [item]}));
+  }
   if(isFk(r) || c === 'loon') return CONFIG.install.loon + encodeURIComponent(raw);
   if(c === 'surge') return CONFIG.install.surge + encodeURIComponent(raw);
   if(c === 'egern') return CONFIG.install.egern + encodeURIComponent(raw);
@@ -380,6 +388,7 @@ function installURL(r, c){
 }
 function firstAvail(r){
   if(isFk(r)) return 'loon';
+  if(isQx(r)) return 'qx';
   return CONFIG.order.find(c => has(r, c)) || 'surge';
 }
 function srcClient(r){
@@ -434,11 +443,13 @@ function filtered(){
   const arr = DATA.rows.filter(r => {
     if(state.src === 'w' && r.src !== 'w') return false;
     if(state.src === 'f' && r.src !== 'f') return false;
+    if(state.src === 'q' && r.src !== 'q') return false;
     if(state.part && r.part !== state.part) return false;
     if(!q) return true;
     return String(r.id).toLowerCase() === q || r.name.toLowerCase().indexOf(q) > -1 ||
       r.file.toLowerCase().indexOf(q) > -1 || (r.note || '').toLowerCase().indexOf(q) > -1 ||
-      r.part.toLowerCase() === q;
+      (r.tag || '').toLowerCase().indexOf(q) > -1 || (r.slug || '').toLowerCase().indexOf(q) > -1 ||
+      (r.fileName || '').toLowerCase().indexOf(q) > -1 || r.part.toLowerCase() === q;
   });
   if(q) arr.sort((a, b) => score(a, q) - score(b, q));
   return arr;
@@ -452,6 +463,7 @@ function packMatches(){
 function chipList(){
   if(state.src === 'w') return DATA.parts.map(p => [p, partLabel(p)]);
   if(state.src === 'f') return DATA.fkSections.map(s => [s, s]);
+  if(state.src === 'q') return DATA.qxSections.map(s => [s, s]);
   return [];
 }
 function buildChips(){
@@ -481,27 +493,36 @@ function packHitsHTML(hits){
 }
 function rowHTML(r){
   const fk = isFk(r);
+  const qx = isQx(r);
+  const taskOnly = qx && !r.raw;
   const usable = fk || has(r, state.client);
   const c = fk ? 'loon' : (usable ? state.client : firstAvail(r));
   const only = usable ? '' : CONFIG.order.filter(x => has(r, x)).map(x => NAME[x]).join('/');
   const alt = fk && state.client !== 'loon';
-  const meta = fk ? (r.part + (r.note ? ' · ' + r.note : '')) : (r.part + ' · ' + r.file);
+  let meta;
+  if(fk) meta = r.part + (r.note ? ' · ' + r.note : '');
+  else if(qx){
+    meta = [r.part, r.schedule, r.note].filter(Boolean).join(' · ');
+  } else meta = r.part + ' · ' + r.file;
   const q = state.q.trim();
   let action;
-  if(only){
+  if(taskOnly){
+    action = '<button type="button" class="go ghost" data-copy="' + esc(r.task || '') + '">复制任务</button>';
+  } else if(only){
     action = '<span class="only">仅 ' + esc(only) + '</span>';
   } else {
     action = '<a class="go' + (alt ? ' alt' : '') + '" href="' + esc(installURL(r, c)) +
       '" target="_blank" rel="noopener">' + (alt ? 'Loon' : '安装') + '</a>';
   }
-  return '<li class="entry' + (fk ? ' is-fk' : '') + '">' +
-    '<span class="idx">' + esc(fk ? r.id : '#' + r.id) + '</span>' +
+  const canConv = !qx || !!r.raw;
+  return '<li class="entry' + (fk ? ' is-fk' : qx ? ' is-qx' : '') + '">' +
+    '<span class="idx">' + esc(fk || qx ? r.id : '#' + r.id) + '</span>' +
     '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(r.name, q) + '</span>' +
-    '<span class="src">' + (fk ? 'ike' : 'fmz') + '</span></div>' +
+    '<span class="src">' + (fk ? 'ike' : qx ? 'qx' : 'fmz') + '</span></div>' +
     '<div class="entry-meta">' + esc(meta) + '</div></div>' +
     '<div class="entry-ops">' + action +
-    '<button type="button" class="icon-btn" data-conv="' + esc(r.id) + '" aria-label="转换 ' + esc(r.name) +
-    ' 到其他客户端" title="转换">⇄</button></div></li>';
+    (canConv ? '<button type="button" class="icon-btn" data-conv="' + esc(r.id) + '" aria-label="转换 ' + esc(r.name) +
+    ' 到其他客户端" title="转换">⇄</button>' : '') + '</div></li>';
 }
 function render(reset = true){
   const q = state.q.trim();
@@ -595,7 +616,7 @@ function renderPacks(){
 }
 function renderHelp(){
   listEl.innerHTML = DATA.help;
-  updateCount(DATA.meta.count + DATA.meta.countFk, '条');
+  updateCount(DATA.meta.total, '条');
 }
 
 let toastTimer;
@@ -648,6 +669,7 @@ function openConv(id){
     '<div class="target-grid">' + list.map((t, i) =>
       '<a class="' + (i === 0 ? 'primary' : '') + '" href="' + esc(convInstall(t, shURL(r, t))) +
       '" target="_blank" rel="noopener">' + esc(t.label) + '</a>').join('') + '</div>' +
+    (r.task ? '<button type="button" class="copyline" data-copy="' + esc(r.task) + '">复制定时任务（QuanX task_local）</button>' : '') +
     '<button type="button" class="copyline" data-copy="' + esc(conv) + '">复制转换链接（' +
     esc(list[0] ? list[0].label : '') + '）</button>' +
     '<button type="button" class="copyline" data-copy="' + esc(raw) + '">复制源文件链接</button>' +

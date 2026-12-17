@@ -16,11 +16,16 @@ SH_MODULES = "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/m
 
 rows = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
 fk_rows = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
+qx_rows = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
 URL_FIX = load_url_fix(BASE)
 fk_sections = []
 for _r in fk_rows:
     if _r["section"] not in fk_sections:
         fk_sections.append(_r["section"])
+qx_sections = []
+for _r in qx_rows:
+    if _r["section"] not in qx_sections:
+        qx_sections.append(_r["section"])
 
 parts = []
 for r in rows:
@@ -63,6 +68,27 @@ for r in fk_rows:
         "src": "f",
         "note": r["note"],
     })
+for r in qx_rows:
+    rec = {
+        "id": r["id"],
+        "name": r["name"],
+        "part": r["section"],
+        "file": r["stem"],
+        "avail": ["qx"] if r["raw"] else [],
+        "src": "q",
+        "note": r["desc"],
+        "slug": r["slug"],
+        "fileName": r["file"],
+        "tag": r["tag"],
+        "raw": r["raw"],
+        "kind": r["kind"],
+        "update": r["update"],
+    }
+    if r.get("schedule") and r["schedule"] not in r.get("desc", ""):
+        rec["schedule"] = r["schedule"]
+    if r.get("taskLine"):
+        rec["task"] = r["taskLine"]
+    out.append(rec)
 
 # 整包 / 合集：fmz200
 w = REPO_W
@@ -174,7 +200,13 @@ help_html = (open(os.path.join(BASE, "help.html"), encoding="utf-8").read()
              .replace("%DATE%", DATE)
              .replace("%NW%", str(len(rows)))
              .replace("%NF%", str(len(fk_rows)))
-             .replace("%NQ%", str(sum(1 for r in rows if not r["Surge"]["raw"]))))
+             .replace("%NQ%", str(sum(1 for r in rows if not r["Surge"]["raw"])))
+             .replace("%NQX%", str(len(qx_rows)))
+             .replace("%QAD%", str(sum(1 for r in qx_rows if r["cat"] == "ad")))
+             .replace("%QVIP%", str(sum(1 for r in qx_rows if r["cat"] == "vip")))
+             .replace("%QSIGN%", str(sum(1 for r in qx_rows if r["cat"] == "sign")))
+             .replace("%QTOOL%", str(sum(1 for r in qx_rows if r["cat"] == "tool")))
+             .replace("%NQRAW%", str(sum(1 for r in qx_rows if r["raw"]))))
 toc = []
 
 
@@ -197,17 +229,20 @@ data = {
     "meta": {
         "count": len(rows),
         "countFk": len(fk_rows),
+        "countQx": len(qx_rows),
+        "total": len(rows) + len(fk_rows) + len(qx_rows),
         "date": DATE,
-        "source": "fmz200/wool_scripts + fkingikelee/fkikelee",
+        "source": "fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx",
     },
     "parts": parts,
     "fkSections": fk_sections,
+    "qxSections": qx_sections,
     "rows": out,
     "help": help_html,
 }
 
 tpl = open(os.path.join(BASE, "template.html"), encoding="utf-8").read()
-total = len(rows) + len(fk_rows)
+total = len(rows) + len(fk_rows) + len(qx_rows)
 page = tpl.replace("__TOTAL__", format(total, ",")).replace("__DATE__", DATE)
 page = page.replace("__DATA__", json_for_html(data))
 page = page.replace("__PACKS__", json_for_html(packs))
@@ -217,6 +252,6 @@ with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
 with open(os.path.join(BASE, "packs.json"), "w", encoding="utf-8") as f:
     json.dump(packs, f, ensure_ascii=False, indent=1)
 
-print("wool", len(rows), "fk", len(fk_rows), "total", total, "parts", len(parts),
-      "fkSections", fk_sections, "packs", len(packs),
+print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "total", total, "parts", len(parts),
+      "fkSections", fk_sections, "qxSections", qx_sections, "packs", len(packs),
       "html KB", round(len(page.encode()) / 1024, 1))

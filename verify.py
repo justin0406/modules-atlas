@@ -6,8 +6,8 @@ import sys
 import urllib.parse
 from collections import Counter
 
-from common import (CLIENT_FIELDS, DIR, EXT, LABEL, REPO_W, TARGETS, apply_url_fix,
-                    fk_raw_url, install_url, load_url_fix)
+from common import (CLIENT_FIELDS, DIR, EXT, LABEL, QX_CATS, REPO_QX, REPO_W, TARGETS,
+                    apply_url_fix, fk_raw_url, install_url, load_url_fix, qx_install_url)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
@@ -41,6 +41,7 @@ def main():
     wool = load("rules.json")
     fk = load("rules-fk.json")
     packs = load("packs.json")
+    qx = load("rules-qx.json")
     errors = []
     url_fix = load_url_fix(BASE)
     for rid, fixes in url_fix.items():
@@ -56,12 +57,15 @@ def main():
         errors.append(f"wool 条数异常: {len(wool)}")
     if len(fk) < 250:
         errors.append(f"ikeLee 条数异常: {len(fk)}")
+    if len(qx) < 20:
+        errors.append(f"QX 规则库条数异常: {len(qx)}")
     if len(packs) < 20:
         errors.append(f"合集条数异常: {len(packs)}")
 
     wool_ids = [r.get("id") for r in wool]
     fk_ids = [r.get("id") for r in fk]
-    for label, ids in (("wool", wool_ids), ("ikeLee", fk_ids)):
+    qx_ids = [r.get("id") for r in qx]
+    for label, ids in (("wool", wool_ids), ("ikeLee", fk_ids), ("QX", qx_ids)):
         dupes = [k for k, v in Counter(ids).items() if v > 1]
         if dupes:
             errors.append(f"{label} 重复 id: {dupes[:10]}")
@@ -109,6 +113,42 @@ def main():
             errors.append(f"ikeLee install 与规范不一致: {r.get('name')}")
             break
 
+    for r in qx:
+        if not r.get("id") or not r.get("slug") or not r.get("name") or not r.get("file") or not r.get("stem"):
+            errors.append(f"QX 记录不完整: {r.get('name') or r.get('id')}")
+            break
+        if r.get("cat") not in QX_CATS or r.get("section") != QX_CATS.get(r.get("cat")):
+            errors.append(f"QX 分类异常: {r.get('name')} {r.get('cat')}")
+            break
+        if r.get("kind") not in ("snippet", "script"):
+            errors.append(f"QX kind 异常: {r.get('name')} {r.get('kind')}")
+            break
+        if not r.get("tag"):
+            errors.append(f"QX 记录缺少 tag: {r.get('name')}")
+            break
+        raw = r.get("raw", "")
+        if raw:
+            if not valid_url(raw) or not raw.startswith(REPO_QX) or not raw.endswith(".snippet"):
+                errors.append(f"QX raw 非法: {r.get('name')} {raw[:100]}")
+                break
+            stem = raw.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            if r.get("stem") != stem:
+                errors.append(f"QX stem 与 raw 不一致: {r.get('name')} {r.get('stem')} != {stem}")
+                break
+            if r.get("install") != qx_install_url(raw, r["tag"]):
+                errors.append(f"QX install 与规范不一致: {r.get('name')}")
+                break
+        else:
+            if r.get("install"):
+                errors.append(f"QX 无 raw 却有 install: {r.get('name')}")
+                break
+            if "https://" not in (r.get("taskLine") or ""):
+                errors.append(f"QX 既无 raw 也无 taskLine: {r.get('name')}")
+                break
+        if r.get("taskLine") and "https://" not in r["taskLine"]:
+            errors.append(f"QX taskLine 缺少脚本链接: {r.get('name')}")
+            break
+
     for p in packs:
         if not p.get("name") or not p.get("raw"):
             errors.append(f"合集记录不完整: {p.get('name')}")
@@ -127,7 +167,8 @@ def main():
     with open(os.path.join(BASE, "index.html"), encoding="utf-8") as fh:
         page = fh.read()
     for placeholder in ("__DATA__", "__PACKS__", "__CONFIG__", "__TOTAL__", "__DATE__",
-                        "%NW%", "%NF%", "%NQ%", "%DATE%"):
+                        "%NW%", "%NF%", "%NQ%", "%DATE%", "%NQX%", "%QAD%", "%QVIP%",
+                        "%QSIGN%", "%QTOOL%", "%NQRAW%"):
         if placeholder in page:
             errors.append(f"index.html 仍有未替换的占位符: {placeholder}")
     if "const DATA = " not in page or "const PACKS = " not in page or "const CONFIG = " not in page:
@@ -139,9 +180,13 @@ def main():
         if data is None or embedded_packs is None or embed_config is None:
             errors.append("index.html 内嵌数据无法解析")
         else:
-            if data.get("meta", {}).get("count") != len(wool) or data.get("meta", {}).get("countFk") != len(fk):
+            meta = data.get("meta", {})
+            if (meta.get("count") != len(wool) or meta.get("countFk") != len(fk)
+                    or meta.get("countQx") != len(qx)):
                 errors.append("index.html meta 计数与 JSON 不一致")
-            if len(data.get("rows", [])) != len(wool) + len(fk):
+            if meta.get("total") != len(wool) + len(fk) + len(qx):
+                errors.append("index.html meta.total 与 JSON 不一致")
+            if len(data.get("rows", [])) != len(wool) + len(fk) + len(qx):
                 errors.append("index.html 行数与 JSON 不一致")
             if embedded_packs != packs:
                 errors.append("index.html packs 与 packs.json 不一致")
@@ -163,14 +208,36 @@ def main():
                     if actual and rel != actual:
                         errors.append(f"index.html 行路径缺失: {row.get('name')} {field}")
                         break
-    total = len(wool) + len(fk)
+            qx_by_id = {r["id"]: r for r in qx}
+            page_qx = {row.get("id"): row for row in data.get("rows", []) if row.get("src") == "q"}
+            if len(page_qx) != len(qx):
+                errors.append("index.html QX 行数与 rules-qx.json 不一致")
+            for rid, src_row in qx_by_id.items():
+                row = page_qx.get(rid)
+                if not row:
+                    errors.append(f"index.html 缺少 QX 行: {rid}")
+                    break
+                expect_avail = ["qx"] if src_row["raw"] else []
+                if (row.get("name") != src_row["name"] or row.get("part") != src_row["section"]
+                        or row.get("file") != src_row["stem"] or row.get("raw", "") != src_row["raw"]
+                        or row.get("avail") != expect_avail or row.get("tag") != src_row["tag"]
+                        or row.get("task", "") != src_row.get("taskLine", "")):
+                    errors.append(f"index.html QX 行内容不一致: {rid}")
+                    break
+            want_sections = []
+            for src_row in qx:
+                if src_row["section"] not in want_sections:
+                    want_sections.append(src_row["section"])
+            if data.get("qxSections") != want_sections:
+                errors.append("index.html QX 分类顺序与 JSON 不一致")
+    total = len(wool) + len(fk) + len(qx)
     if 'content="%s 条代理规则模块' % format(total, ",") not in page:
         errors.append("页面 og 描述条数未同步")
 
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / packs {len(packs)} / 链接修正 {len(url_fix)}")
+    print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / QX {len(qx)} / packs {len(packs)} / 链接修正 {len(url_fix)}")
     return 0
 
 
