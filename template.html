@@ -400,7 +400,7 @@ function srcType(r){
   return c === 'qx' ? 'qx-rewrite' : c === 'loon' ? 'loon-plugin' : 'surge-module';
 }
 function shURL(r, t){
-  const raw = rawURL(r, srcClient(r));
+  const raw = rawURL(r, srcClient(r)).split('#')[0].split('?')[0];
   return CONFIG.sh + raw + '/_end_/' + encodeURIComponent(r.file) + t.ext +
     '?type=' + srcType(r) + '&target=' + t.t;
 }

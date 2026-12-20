@@ -10,9 +10,9 @@
 |---|---:|---|
 | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 735 | Loon / QuanX / Surge / Egern |
 | [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | 275 | Loon |
-| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 46 | QuanX（45 条 `.snippet` 重写规则 + 1 条纯定时任务） |
+| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 51 | QuanX（50 条 `.snippet` 重写规则 + 1 条纯定时任务） |
 
-合计 1056 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
+合计 1061 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
 
 ## 功能
 

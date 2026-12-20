@@ -4,6 +4,7 @@ import json
 import os
 import sys
 from collections import Counter
+from urllib.parse import urlsplit
 
 from common import QX_CAT_ORDER, QX_CATS, REPO_QX, qx_install_url
 
@@ -72,10 +73,13 @@ def main():
             if not raw.startswith(REPO_QX):
                 errors.append(f"{slug} 的 snippetRaw 不在 {REPO_QX} 下：{raw[:100]}")
                 continue
-            if not raw.endswith(".snippet"):
+            # 上游会给 snippetRaw 加 ?v=x.y.z 这类版本查询串做缓存刷新，
+            # 只按 URL 路径判断扩展名与文件名，查询串原样保留用于导入链。
+            raw_path = urlsplit(raw).path
+            if not raw_path.endswith(".snippet"):
                 errors.append(f"{slug} 的 snippetRaw 不是 .snippet：{raw}")
                 continue
-            stem = raw.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            stem = raw_path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
             install = qx_install_url(raw, tag)
         else:
             if not task:

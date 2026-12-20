@@ -128,10 +128,11 @@ def main():
             break
         raw = r.get("raw", "")
         if raw:
-            if not valid_url(raw) or not raw.startswith(REPO_QX) or not raw.endswith(".snippet"):
+            raw_path = urllib.parse.urlsplit(raw).path
+            if not valid_url(raw) or not raw.startswith(REPO_QX) or not raw_path.endswith(".snippet"):
                 errors.append(f"QX raw 非法: {r.get('name')} {raw[:100]}")
                 break
-            stem = raw.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            stem = raw_path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
             if r.get("stem") != stem:
                 errors.append(f"QX stem 与 raw 不一致: {r.get('name')} {r.get('stem')} != {stem}")
                 break

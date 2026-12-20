@@ -116,7 +116,10 @@ def qx_install_url(raw, tag):
 
 def sh_url(raw, stem, src_type, target):
     t, ext = TGT[target]
-    return SH_BASE + raw + "/_end_/" + enc(stem + ext) + "?type=" + src_type + "&target=" + t
+    # Script-Hub 的 _start_/<源 URL>/_end_/ 约定里源 URL 不能带查询串
+    # （上游 ZenmoFeiShi/Qx 会给 snippetRaw 加 ?v=x.y.z 版本参数），转换时去掉。
+    clean = raw.split("#", 1)[0].split("?", 1)[0]
+    return SH_BASE + clean + "/_end_/" + enc(stem + ext) + "?type=" + src_type + "&target=" + t
 
 
 def sh_install(target, link):
