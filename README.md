@@ -11,13 +11,13 @@
 |---|---:|---|
 | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 735 | Loon / QuanX / Surge / Egern |
 | [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | 275 | Loon |
-| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 53 | QuanX（52 条 `.snippet` 重写规则 + 1 条纯定时任务） |
+| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 54 | QuanX（53 条 `.snippet` 重写规则 + 1 条纯定时任务） |
 | [QingRex](https://surge.qingr.moe)（`QingRex/LoonKissSurge`） | 506 | Surge / Egern（主库 / Beta / 官方） |
 | [Son](https://son.zhiaon.top)（Surge Modules 索引） | 1867 | Surge / Egern（广告拦截、网络工具、脚本增强等） |
 | [yfamily](https://yfamilys.com/surge) | 422 | Surge / Egern（模块与面板） |
 | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 13 | Surge / Egern（去广告） |
 
-合计 3871 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
+合计 3872 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
 <!-- AUTO:STATS:END -->
 
 ## 功能
