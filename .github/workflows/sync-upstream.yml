@@ -30,17 +30,22 @@ jobs:
 
       - name: 拉取上游清单
         run: |
+          echo "fetch fmz200"
           curl -fsSL --retry 3 --max-time 90 \
             https://raw.githubusercontent.com/fmz200/wool_scripts/main/README-RULE.md \
             -o README-RULE.md
+          echo "fetch ikeLee"
           curl -fsSL --retry 3 --max-time 90 \
             https://raw.githubusercontent.com/fkingikelee/fkikelee/main/README.md \
             -o README-fkikelee.md
+          echo "fetch Qx"
           curl -fsSL --retry 3 --max-time 90 \
             https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/index.html \
             -o qx.html
+          echo "fetch QingRex"
           curl -fsSL --retry 3 --max-time 90 \
             https://surge.qingr.moe/ -o qingr.html
+          echo "fetch Son"
           curl -fsSL --retry 3 --max-time 120 \
             -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' \
             -H 'Accept: application/json, text/plain, */*' \
@@ -48,8 +53,10 @@ jobs:
             -H 'Referer: https://son.zhiaon.top/' \
             -H 'Sec-Fetch-Dest: empty' -H 'Sec-Fetch-Mode: cors' -H 'Sec-Fetch-Site: same-origin' \
             https://son.zhiaon.top/data/modules.json -o son.json
+          echo "fetch yfamily"
           curl -fsSL --retry 3 --max-time 90 \
             https://yfamilys.com/surge -o yfamily.html
+          echo "fetch Hey"
           curl -fsSL --retry 3 --max-time 120 \
             https://codeload.github.com/Hey-sayiwanna/Surge-Modules/tar.gz/refs/heads/main \
             -o hey.tar.gz
