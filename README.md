@@ -1,8 +1,8 @@
 # 规则快查 · 代理工具模块索引
 
-[![同步上游规则](https://github.com/justin0406/proxy-rule-atlas/actions/workflows/sync-upstream.yml/badge.svg)](https://github.com/justin0406/proxy-rule-atlas/actions/workflows/sync-upstream.yml)
+[![同步上游规则](https://github.com/justin0406/modules-atlas/actions/workflows/sync-upstream.yml/badge.svg)](https://github.com/justin0406/modules-atlas/actions/workflows/sync-upstream.yml)
 
-在线使用：**https://justin0406.github.io/proxy-rule-atlas/**
+在线使用：**https://justin0406.github.io/modules-atlas/**
 
 把代理规则库与 Surge 模块库整理成可搜索的索引页：按应用名找到对应模块，直接安装，或用 Script-Hub 转成别的客户端格式。
 
