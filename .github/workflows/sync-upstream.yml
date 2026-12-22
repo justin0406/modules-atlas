@@ -55,7 +55,10 @@ jobs:
             https://son.zhiaon.top/data/modules.json -o son.json
           echo "fetch yfamily"
           curl -fsSL --retry 3 --max-time 90 \
-            https://yfamilys.com/surge -o yfamily.html
+            -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' \
+            -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8' \
+            -H 'Accept-Language: zh-CN,zh;q=0.9,en;q=0.8' \
+            --compressed https://yfamilys.com/surge -o yfamily.html
           echo "fetch Hey"
           curl -fsSL --retry 3 --max-time 120 \
             https://codeload.github.com/Hey-sayiwanna/Surge-Modules/tar.gz/refs/heads/main \
