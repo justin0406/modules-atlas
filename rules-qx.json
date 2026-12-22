@@ -1,6 +1,26 @@
 [
  {
   "id": "Q1",
+  "slug": "heiliao",
+  "name": "黑料不打烊净化",
+  "cat": "ad",
+  "section": "去广告净化",
+  "kind": "snippet",
+  "desc": "黑料网 2026-12 改版适配：关闭 SSP 广告层与广告 SDK、清空 PGX 信息流与详情页广告、关闭底部弹窗和首页广告弹窗、隐藏「添加到主屏幕」横幅、屏蔽统计埋点，弹窗与广告位不再占用版面",
+  "tag": "黑料不打烊净化",
+  "file": "hlwxx_remove_ads.snippet",
+  "stem": "hlwxx_remove_ads",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/hlwxx_remove_ads.snippet",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fhlwxx_remove_ads.snippet%2C%20tag%3D%E9%BB%91%E6%96%99%E4%B8%8D%E6%89%93%E7%83%8A%E5%87%80%E5%8C%96%22%5D%7D",
+  "taskLine": "",
+  "schedule": "",
+  "update": "2026-12-22",
+  "version": "",
+  "ruleCount": 19,
+  "hostCount": 20
+ },
+ {
+  "id": "Q2",
   "slug": "cmcc",
   "name": "中国移动 App 净化",
   "cat": "ad",
@@ -20,7 +40,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q2",
+  "id": "Q3",
   "slug": "xclean",
   "name": "XClean X 网页净化与自动翻译",
   "cat": "ad",
@@ -40,7 +60,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q3",
+  "id": "Q4",
   "slug": "didi",
   "name": "滴滴出行净化",
   "cat": "ad",
@@ -60,7 +80,7 @@
   "hostCount": 19
  },
  {
-  "id": "Q4",
+  "id": "Q5",
   "slug": "hellobike",
   "name": "哈啰净化",
   "cat": "ad",
@@ -80,7 +100,7 @@
   "hostCount": 10
  },
  {
-  "id": "Q5",
+  "id": "Q6",
   "slug": "pinduoduo",
   "name": "拼多多净化",
   "cat": "ad",
@@ -100,7 +120,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q6",
+  "id": "Q7",
   "slug": "txvideo",
   "name": "腾讯视频净化",
   "cat": "ad",
@@ -120,7 +140,7 @@
   "hostCount": 4
  },
  {
-  "id": "Q7",
+  "id": "Q8",
   "slug": "txsports",
   "name": "腾讯体育净化",
   "cat": "ad",
@@ -140,7 +160,7 @@
   "hostCount": 4
  },
  {
-  "id": "Q8",
+  "id": "Q9",
   "slug": "xhey",
   "name": "今日水印相机广告净化",
   "cat": "ad",
@@ -160,7 +180,7 @@
   "hostCount": 23
  },
  {
-  "id": "Q9",
+  "id": "Q10",
   "slug": "meituan",
   "name": "美团 App 净化",
   "cat": "ad",
@@ -178,26 +198,6 @@
   "version": "",
   "ruleCount": 56,
   "hostCount": 7
- },
- {
-  "id": "Q10",
-  "slug": "heiliao",
-  "name": "黑料不打烊净化",
-  "cat": "ad",
-  "section": "去广告净化",
-  "kind": "snippet",
-  "desc": "黑料不打烊净化：开屏与播放前广告、页面元素清理（15 条规则）",
-  "tag": "黑料不打烊净化",
-  "file": "hlwxx_remove_ads.snippet",
-  "stem": "hlwxx_remove_ads",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/hlwxx_remove_ads.snippet",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fhlwxx_remove_ads.snippet%2C%20tag%3D%E9%BB%91%E6%96%99%E4%B8%8D%E6%89%93%E7%83%8A%E5%87%80%E5%8C%96%22%5D%7D",
-  "taskLine": "",
-  "schedule": "",
-  "update": "2026-10-02",
-  "version": "",
-  "ruleCount": 15,
-  "hostCount": 12
  },
  {
   "id": "Q11",
@@ -621,6 +621,26 @@
  },
  {
   "id": "Q32",
+  "slug": "wetalk",
+  "name": "WeTalk 签到与视频奖励",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "WeTalk 每日签到 + 5 次视频奖励，自动获取 CK",
+  "tag": "WeTalk 签到与视频奖励",
+  "file": "wetalk.js",
+  "stem": "wetalk",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/wetalk.snippet?v=1.0.1",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwetalk.snippet%3Fv%3D1.0.1%2C%20tag%3DWeTalk%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E8%A7%86%E9%A2%91%E5%A5%96%E5%8A%B1%22%5D%7D",
+  "taskLine": "55 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js?v=1.0.1, tag=WeTalk签到与5次视频, enabled=true",
+  "schedule": "每天 08:55",
+  "update": "2026-12-22",
+  "version": "1.0.1",
+  "ruleCount": 2,
+  "hostCount": 1
+ },
+ {
+  "id": "Q33",
   "slug": "t3cx",
   "name": "T3打车 签到与福气任务",
   "cat": "sign",
@@ -640,7 +660,47 @@
   "hostCount": 1
  },
  {
-  "id": "Q33",
+  "id": "Q34",
+  "slug": "pingme",
+  "name": "PingMe 签到+视频奖励",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "PingMe 每日签到 + 5 次视频奖励，自动获取 CK",
+  "tag": "PingMe 签到+视频奖励",
+  "file": "pingme.js",
+  "stem": "pingme",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/pingme.snippet?v=1.0.1",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fpingme.snippet%3Fv%3D1.0.1%2C%20tag%3DPingMe%20%E7%AD%BE%E5%88%B0%2B%E8%A7%86%E9%A2%91%E5%A5%96%E5%8A%B1%22%5D%7D",
+  "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js?v=1.0.1, tag=PingMe签到与5次视频, enabled=true",
+  "schedule": "每天 08:25",
+  "update": "2026-12-22",
+  "version": "1.0.1",
+  "ruleCount": 2,
+  "hostCount": 1
+ },
+ {
+  "id": "Q35",
+  "slug": "midea",
+  "name": "美的服务签到",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "美的服务小程序每日自动签到，自动获取与刷新 CK（进入会员中心一次）",
+  "tag": "美的服务签到",
+  "file": "midea.js",
+  "stem": "midea",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/midea.snippet?v=1.0.2",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmidea.snippet%3Fv%3D1.0.2%2C%20tag%3D%E7%BE%8E%E7%9A%84%E6%9C%8D%E5%8A%A1%E7%AD%BE%E5%88%B0%22%5D%7D",
+  "taskLine": "10 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/midea.js?v=1.0.2, tag=美的服务签到, enabled=true",
+  "schedule": "每天 09:10",
+  "update": "2026-12-22",
+  "version": "1.0.2",
+  "ruleCount": 3,
+  "hostCount": 2
+ },
+ {
+  "id": "Q36",
   "slug": "ymxk",
   "name": "悦马星空 签到",
   "cat": "sign",
@@ -660,7 +720,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q34",
+  "id": "Q37",
   "slug": "pdddk",
   "name": "拼多多打卡（自动获取 CK）",
   "cat": "sign",
@@ -680,27 +740,7 @@
   "hostCount": 3
  },
  {
-  "id": "Q35",
-  "slug": "midea",
-  "name": "美的服务签到",
-  "cat": "sign",
-  "section": "签到任务",
-  "kind": "script",
-  "desc": "美的服务小程序每日自动签到，自动获取与刷新 CK（进入会员中心一次）",
-  "tag": "美的服务签到",
-  "file": "midea.js",
-  "stem": "midea",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/midea.snippet?v=1.0.1",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmidea.snippet%3Fv%3D1.0.1%2C%20tag%3D%E7%BE%8E%E7%9A%84%E6%9C%8D%E5%8A%A1%E7%AD%BE%E5%88%B0%22%5D%7D",
-  "taskLine": "10 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/midea.js?v=1.0.1, tag=美的服务签到, enabled=true",
-  "schedule": "每天 09:10",
-  "update": "2026-12-20",
-  "version": "1.0.1",
-  "ruleCount": 3,
-  "hostCount": 2
- },
- {
-  "id": "Q36",
+  "id": "Q38",
   "slug": "qqmusic",
   "name": "QQ音乐 签到与金币领奖",
   "cat": "sign",
@@ -720,7 +760,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q37",
+  "id": "Q39",
   "slug": "wxnwhchd",
   "name": "皖小能/芜湖充换电 签到",
   "cat": "sign",
@@ -740,7 +780,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q38",
+  "id": "Q40",
   "slug": "wytc",
   "name": "芜优停车 签到与积分任务",
   "cat": "sign",
@@ -754,46 +794,6 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwytc.snippet%2C%20tag%3D%E8%8A%9C%E4%BC%98%E5%81%9C%E8%BD%A6%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E7%A7%AF%E5%88%86%E4%BB%BB%E5%8A%A1%22%5D%7D",
   "taskLine": "5 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wytc.js, tag=芜优停车签到与积分任务, enabled=true",
   "schedule": "每天 09:05",
-  "update": "2026-12-17",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 1
- },
- {
-  "id": "Q39",
-  "slug": "wetalk",
-  "name": "WeTalk 签到与视频奖励",
-  "cat": "sign",
-  "section": "签到任务",
-  "kind": "script",
-  "desc": "WeTalk 每日签到 + 5 次视频奖励，自动获取 CK",
-  "tag": "WeTalk 签到与视频奖励",
-  "file": "wetalk.js",
-  "stem": "wetalk",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/wetalk.snippet",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwetalk.snippet%2C%20tag%3DWeTalk%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E8%A7%86%E9%A2%91%E5%A5%96%E5%8A%B1%22%5D%7D",
-  "taskLine": "55 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js, tag=WeTalk签到与5次视频, enabled=true",
-  "schedule": "每天 08:55",
-  "update": "2026-12-17",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 1
- },
- {
-  "id": "Q40",
-  "slug": "pingme",
-  "name": "PingMe 签到+视频奖励",
-  "cat": "sign",
-  "section": "签到任务",
-  "kind": "script",
-  "desc": "PingMe 每日签到 + 5 次视频奖励，自动获取 CK",
-  "tag": "PingMe 签到+视频奖励",
-  "file": "pingme.js",
-  "stem": "pingme",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/pingme.snippet",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fpingme.snippet%2C%20tag%3DPingMe%20%E7%AD%BE%E5%88%B0%2B%E8%A7%86%E9%A2%91%E5%A5%96%E5%8A%B1%22%5D%7D",
-  "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, enabled=true",
-  "schedule": "每天 08:25",
   "update": "2026-12-17",
   "version": "",
   "ruleCount": 2,
