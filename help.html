@@ -1,6 +1,6 @@
 <div class="help">
 <h2>这份库是什么</h2>
-<p>合并三个来源：<code>fmz200/wool_scripts</code> <b>%NW% 条</b>（Loon / QuanX / Surge / Egern 四端）+ <code>fkingikelee/fkikelee</code> <b>%NF% 条</b>（Loon 插件）+ <code>ZenmoFeiShi/Qx</code> <b>%NQX% 条</b>（Quantumult X 规则库）。可按应用名、文件名、备注或序号搜索，在「来源」里切换全部 / fmz200 / ikeLee / QX 规则库。数据抓取于 %DATE%，上游更新后重跑 <code>parse.py</code>、<code>parse_fk.py</code>、<code>parse_qx.py</code>、<code>build.py</code>。</p>
+<p>合并七个来源：<code>fmz200/wool_scripts</code> <b>%NW% 条</b>（Loon / QuanX / Surge / Egern 四端）+ <code>fkingikelee/fkikelee</code> <b>%NF% 条</b>（Loon 插件）+ <code>ZenmoFeiShi/Qx</code> <b>%NQX% 条</b>（Quantumult X 规则库）+ 四个 Surge 模块库 <b>%NS% 条</b>（QingRex %NQR% / Son %NSON% / yfamily %NYF% / Hey-sayiwanna %NHEY%）。可按应用名、文件名、分类、作者、备注或序号搜索，在「来源」里切换全部 / fmz200 / ikeLee / QX 规则库 / Surge 模块（站内分类条可再按站点筛选）。数据抓取于 %DATE%，上游更新后重跑解析脚本与 <code>build.py</code>。</p>
 
 <h2>wool_scripts（fmz200）</h2>
 <ul>
@@ -29,6 +29,14 @@
 <li>不少应用同时出现在 fmz200、ikeLee 与 QX 规则库（如滴滴、美团、微博、酷安、Keep 等），同一应用建议只启用一个来源，避免重复规则互相干扰。</li>
 </ul>
 
+<h2>Surge 模块库（QingRex / Son / yfamily / Hey-sayiwanna）</h2>
+<ul>
+<li>四项共 <b>%NS% 条</b> <code>.sgmodule</code> / <code>.module</code> 模块索引：QingRex %NQR% 条（主库 / Beta / 官方）、Son %NSON% 条（广告拦截、网络工具、脚本增强、Apple 服务、流媒体等）、yfamily %NYF% 条（面板与模块）、Hey-sayiwanna %NHEY% 条（去广告模块）。</li>
+<li>都属于 Surge 模块格式，选 Surge 或 Egern 客户端时直接「安装」；其他客户端会显示「仅 Surge/Egern」，点每行 <b>⇄</b> 通过 Script-Hub 转成 Loon / Stash / Shadowrocket（源类型 <code>surge-module</code>）。</li>
+<li>QingRex 主库与 Beta 有同名模块，Beta 列在「Beta」分类；Son 汇总多方仓库，作者不同版本可能同名；yfamily 与 Hey-sayiwanna 的说明来自各自页面/模块头。同一应用建议只装一条。</li>
+<li>部分模块依赖 MITM、HTTPS 解密、脚本或特定 App 版本，需先阅读模块说明；例如 Hey-sayiwanna 去广告模块提示首次启用需卸载重装 App、开启 MITM 与屏蔽 QUIC（以模块头为准）。</li>
+</ul>
+
 <h2>通用要点</h2>
 <ul>
 <li>多数模块是 URL Rewrite / 脚本，需要开 MITM 并装证书；纯域名 REJECT 不需要。</li>
@@ -39,10 +47,10 @@
 
 <h2>多端适配（Script-Hub 转换）</h2>
 <ul>
-<li>ikeLee 只有 Loon 插件，wool 有少量条目只有 QuanX，QX 规则库均为 QuanX 来源。点每行的 <b>⇄</b> 可生成到 Surge / Egern / Loon / Stash / Shadowrocket 的转换安装链接。</li>
+<li>ikeLee 只有 Loon 插件，wool 有少量条目只有 QuanX，QX 规则库均为 QuanX 来源，Surge 模块库为 <code>surge-module</code> 来源。点每行的 <b>⇄</b> 可生成到 Surge / Egern / Loon / Stash / Shadowrocket 的转换安装链接。</li>
 <li>缺当前客户端的条目不会被隐藏，会显示「仅 QuanX」之类的标记，同样可以 ⇄ 转换。</li>
 <li>前提：<b>目标 App 先装 Script-Hub 模块</b>（「整包 / 合集」页最后 5 项）。转换由该模块在本地完成，远程链接每次更新都会重新转换。</li>
-<li>源类型按当前客户端自动判定：ikeLee 或 Loon → <code>loon-plugin</code>；Surge / Egern → <code>surge-module</code>；QuanX → <code>qx-rewrite</code>。</li>
+<li>源类型按当前客户端自动判定：ikeLee 或 Loon → <code>loon-plugin</code>；Surge / Egern（含 Surge 模块库）→ <code>surge-module</code>；QuanX → <code>qx-rewrite</code>。</li>
 <li>QuanX 只能作为来源，不能作为目标（QX 没有模块机制）。</li>
 <li><b>加密私有 .lpx 确实无法转换</b>：Script-Hub 读不到插件头（<code>#!name=</code> 等）时会直接报「判定为 Loon 加密的私有插件，无法处理」。本库 ikeLee 的 %NF% 条插件已逐条校验，全部为明文，因此都能转换。</li>
 <li>转换不保证 100%：脚本 v2、arguments、Body Rewrite 会尽量保留；个别复杂条件或加密脚本内容会在结果里提示。</li>
@@ -50,8 +58,8 @@
 </ul>
 
 <h2>命令行</h2>
-<p><code>./wool 抖音</code> 搜全部来源；<code>-s f</code> 只看 ikeLee、<code>-s w</code> 只看 fmz200、<code>-s q</code> 只看 QX 规则库；<code>-c surge|loon|egern|qx</code> 限客户端；<code>-i 133</code> / <code>-i F12</code> / <code>-i Q1</code> 按序号；<code>--install</code> 只出导入链；<code>--convert</code> 出 Script-Hub 转换链（<code>--target surge</code> 限定）；<code>--pack</code> 整包；<code>--list</code> 分类统计。</p>
+<p><code>./wool 抖音</code> 搜全部来源；<code>-s f</code> 只看 ikeLee、<code>-s w</code> 只看 fmz200、<code>-s q</code> 只看 QX 规则库、<code>-s s</code> 只看 Surge 模块库；<code>-c surge|loon|egern|qx</code> 限客户端；<code>-i 133</code> / <code>-i F12</code> / <code>-i Q1</code> / <code>-i S1</code> 按序号；<code>--install</code> 只出导入链；<code>--convert</code> 出 Script-Hub 转换链（<code>--target surge</code> 限定）；<code>--pack</code> 整包；<code>--list</code> 分类统计。</p>
 
 <h2>风险提示</h2>
-<p>规则来自第三方开源项目，可能失效或误杀；wool_scripts 作者要求不要在中国大陆平台传播其内容；ZenmoFeiShi/Qx 的规则与脚本版权归原仓库作者。使用后果自负。</p>
+<p>规则来自第三方开源项目，可能失效或误杀；wool_scripts 作者要求不要在中国大陆平台传播其内容；ZenmoFeiShi/Qx 与各 Surge 模块库的规则与脚本版权归原作者，部分模块禁止转载或商用。使用后果自负。</p>
 </div>

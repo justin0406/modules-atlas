@@ -7,6 +7,17 @@ import urllib.parse
 REPO_W = "https://github.com/fmz200/wool_scripts/raw/main/"
 REPO_F = "https://raw.githubusercontent.com/fkingikelee/fkikelee/main/"
 REPO_QX = "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/"
+REPO_HEY = "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/"
+SON_RAW = "https://son.zhiaon.top/m/"
+
+# Surge 模块聚合来源（顺序与页面分组一致）
+SURGE_SITES = [
+    {"key": "qingr", "label": "QingRex", "badge": "QR"},
+    {"key": "son", "label": "Son", "badge": "SON"},
+    {"key": "yfamily", "label": "yfamily", "badge": "YF"},
+    {"key": "hey", "label": "Hey-sayiwanna", "badge": "HEY"},
+]
+SURGE_SITE_BY_KEY = {s["key"]: s for s in SURGE_SITES}
 
 # ZenmoFeiShi/Qx 的分类（顺序与上游站点筛选条一致）
 QX_CATS = {

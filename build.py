@@ -17,6 +17,7 @@ SH_MODULES = "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/m
 rows = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
 fk_rows = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
 qx_rows = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
+surge_rows = json.load(open(os.path.join(BASE, "rules-surge.json"), encoding="utf-8"))
 URL_FIX = load_url_fix(BASE)
 fk_sections = []
 for _r in fk_rows:
@@ -26,6 +27,10 @@ qx_sections = []
 for _r in qx_rows:
     if _r["section"] not in qx_sections:
         qx_sections.append(_r["section"])
+surge_sites = []
+for _r in surge_rows:
+    if _r["site"] not in surge_sites:
+        surge_sites.append(_r["site"])
 
 parts = []
 for r in rows:
@@ -88,6 +93,23 @@ for r in qx_rows:
         rec["schedule"] = r["schedule"]
     if r.get("taskLine"):
         rec["task"] = r["taskLine"]
+    out.append(rec)
+for r in surge_rows:
+    rec = {
+        "id": r["id"],
+        "name": r["name"],
+        "part": r["site"],
+        "file": r["file"],
+        "avail": ["surge", "egern"],
+        "src": "s",
+        "note": r.get("desc", ""),
+        "category": r.get("category", ""),
+        "badge": r.get("badge", ""),
+        "raw": r["raw"],
+    }
+    for key in ("author", "slug", "version", "updated"):
+        if r.get(key):
+            rec[key] = r[key]
     out.append(rec)
 
 # 整包 / 合集：fmz200
@@ -206,7 +228,12 @@ help_html = (open(os.path.join(BASE, "help.html"), encoding="utf-8").read()
              .replace("%QVIP%", str(sum(1 for r in qx_rows if r["cat"] == "vip")))
              .replace("%QSIGN%", str(sum(1 for r in qx_rows if r["cat"] == "sign")))
              .replace("%QTOOL%", str(sum(1 for r in qx_rows if r["cat"] == "tool")))
-             .replace("%NQRAW%", str(sum(1 for r in qx_rows if r["raw"]))))
+             .replace("%NQRAW%", str(sum(1 for r in qx_rows if r["raw"])))
+             .replace("%NS%", str(len(surge_rows)))
+             .replace("%NQR%", str(sum(1 for r in surge_rows if r["site"] == "QingRex")))
+             .replace("%NSON%", str(sum(1 for r in surge_rows if r["site"] == "Son")))
+             .replace("%NYF%", str(sum(1 for r in surge_rows if r["site"] == "yfamily")))
+             .replace("%NHEY%", str(sum(1 for r in surge_rows if r["site"] == "Hey-sayiwanna"))))
 toc = []
 
 
@@ -230,19 +257,21 @@ data = {
         "count": len(rows),
         "countFk": len(fk_rows),
         "countQx": len(qx_rows),
-        "total": len(rows) + len(fk_rows) + len(qx_rows),
+        "countSurge": len(surge_rows),
+        "total": len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows),
         "date": DATE,
-        "source": "fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx",
+        "source": "fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx + Surge 模块库",
     },
     "parts": parts,
     "fkSections": fk_sections,
     "qxSections": qx_sections,
+    "surgeSites": surge_sites,
     "rows": out,
     "help": help_html,
 }
 
 tpl = open(os.path.join(BASE, "template.html"), encoding="utf-8").read()
-total = len(rows) + len(fk_rows) + len(qx_rows)
+total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows)
 page = tpl.replace("__TOTAL__", format(total, ",")).replace("__DATE__", DATE)
 page = page.replace("__DATA__", json_for_html(data))
 page = page.replace("__PACKS__", json_for_html(packs))
@@ -252,6 +281,7 @@ with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
 with open(os.path.join(BASE, "packs.json"), "w", encoding="utf-8") as f:
     json.dump(packs, f, ensure_ascii=False, indent=1)
 
-print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "total", total, "parts", len(parts),
-      "fkSections", fk_sections, "qxSections", qx_sections, "packs", len(packs),
+print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "surge", len(surge_rows),
+      "total", total, "parts", len(parts),
+      "fkSections", fk_sections, "qxSections", qx_sections, "surgeSites", surge_sites, "packs", len(packs),
       "html KB", round(len(page.encode()) / 1024, 1))

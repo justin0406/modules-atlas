@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""wool —— 规则快查 CLI（fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx）。
+"""wool —— 规则快查 CLI（fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx + Surge 模块库）。
 
 用法:
   wool 抖音                    关键词查全部来源
-  wool -s f 开屏               只看 ikeLee；-s w 只看 fmz200；-s q 只看 QX 规则库
+  wool -s f 开屏               只看 ikeLee；-s w 只看 fmz200；-s q 只看 QX 规则库；-s s 只看 Surge 模块库
   wool -c surge 抖音           限定客户端 (surge|loon|egern|qx)
-  wool -i 133 / -i F12 / -i Q1 按序号精确查
+  wool -i 133 / -i F12 / -i Q1 / -i S1 按序号精确查
   wool -c surge --install 抖音 只输出导入链
   wool --raw 抖音              只输出原始文件链
   wool --pack                  整包 / 合集 / 依赖
@@ -13,9 +13,9 @@
   wool -i F19 --convert --target surge   只输出指定目标
   wool --list                  分类统计
 """
-import json, os, sys, signal
+import json, os, re, sys, signal
 
-from common import (LABEL, ORDER, REPO_W, TGT,
+from common import (LABEL, ORDER, REPO_W, SURGE_SITES, TGT,
                     apply_url_fix, fk_raw_url, load_url_fix, wool_raw_url,
                     install_url as _install_url,
                     sh_url as _sh_url, sh_install as _sh_install,
@@ -34,6 +34,7 @@ def load():
     wool = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
     fk = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
     qx = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
+    surge = json.load(open(os.path.join(BASE, "rules-surge.json"), encoding="utf-8"))
     rows = []
     for r in wool:
         rows.append({"id": str(r["id"]), "name": r["name"], "group": r.get("part", ""),
@@ -47,12 +48,18 @@ def load():
         rows.append({"id": r["id"], "name": r["name"], "group": r["section"],
                      "file": r["file"], "stem": r["stem"],
                      "src": "q", "note": r["desc"], "q": r})
+    for r in surge:
+        rows.append({"id": r["id"], "name": r["name"], "group": r["site"],
+                     "file": r["file"], "stem": r["file"],
+                     "src": "s", "note": r.get("desc", ""), "s": r})
     return rows
 
 
 def raw_url(r, c):
     if r["src"] == "q":
         return r["q"]["raw"]
+    if r["src"] == "s":
+        return r["s"]["raw"]
     if r["src"] == "f":
         return fk_raw_url(r["stem"])
     field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
@@ -66,6 +73,8 @@ def raw_url(r, c):
 def install_url(r, c):
     if r["src"] == "q":
         return r["q"]["install"]
+    if r["src"] == "s":
+        return _install_url(raw_url(r, c), c, r["name"])
     return _install_url(raw_url(r, c), c, r["name"])
 
 
@@ -74,6 +83,8 @@ def pick_src(r):
         return "loon"
     if r["src"] == "q":
         return "qx"
+    if r["src"] == "s":
+        return "surge"
     for c in ORDER:
         if avail(r, c):
             return c
@@ -85,6 +96,8 @@ def src_type(r, c):
         c = "loon"
     elif r["src"] == "q":
         c = "qx"
+    elif r["src"] == "s":
+        c = "surge"
     return _src_type(c)
 
 
@@ -101,6 +114,8 @@ def avail(r, c):
         return c == "loon"
     if r["src"] == "q":
         return c == "qx" and bool(r["q"]["raw"])
+    if r["src"] == "s":
+        return c in ("surge", "egern")
     field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
     return bool(r["w"][field]["raw"])
 
@@ -126,11 +141,11 @@ def main(argv):
                 return 2
             i += 1
         elif a in ("-s", "--src") and i + 1 < len(argv):
-            src = {"w": "w", "f": "f", "q": "q", "all": "all", "ikelee": "f", "fmz200": "w",
-                   "qx": "q", "zenmo": "q"}.get(argv[i + 1].lower(), "all")
+            src = {"w": "w", "f": "f", "q": "q", "s": "s", "all": "all", "ikelee": "f", "fmz200": "w",
+                   "qx": "q", "zenmo": "q", "surge": "s"}.get(argv[i + 1].lower(), "all")
             i += 1
         elif a in ("-i", "--id") and i + 1 < len(argv):
-            exact = (argv[i + 1].upper() if argv[i + 1][:1].upper() in ("F", "Q")
+            exact = (argv[i + 1].upper() if re.fullmatch(r"[A-Za-z]\d+", argv[i + 1])
                      else argv[i + 1])
             i += 1
         elif a in ("--install", "--raw"):
@@ -172,6 +187,10 @@ def main(argv):
         print("ZenmoFeiShi/Qx（%d，QuanX）" % sum(qc.values()))
         for s, n in qc.most_common():
             print("  %-8s %3d" % (s, n))
+        sc = Counter(r["group"] for r in rows if r["src"] == "s")
+        print("Surge 模块库（%d，Surge/Egern）" % sum(sc.values()))
+        for site in SURGE_SITES:
+            print("  %-14s %4d" % (site["label"], sc.get(site["label"], 0)))
         print("TOTAL %d" % len(rows))
         return 0
 
@@ -192,8 +211,12 @@ def main(argv):
                 if all(k in r["name"].lower() or k in r["file"].lower()
                        or k in r["note"].lower() or k == r["id"].lower()
                        or (r["src"] == "q" and (k in r["group"].lower() or k in r["stem"].lower()))
+                       or (r["src"] == "s" and (
+                           k in r["group"].lower() or k in r["s"].get("category", "").lower()
+                           or k in r["s"].get("author", "").lower()
+                           or k in r["s"].get("slug", "").lower()))
                        for k in kws)]
-    if src in ("w", "f", "q"):
+    if src in ("w", "f", "q", "s"):
         hits = [r for r in hits if r["src"] == src]
     if client:
         hits = [r for r in hits if avail(r, client)]
@@ -229,10 +252,17 @@ def main(argv):
 
     clients = [client] if client else ORDER
     for r in hits:
-        tag = "ikeLee/" + r["group"] if r["src"] == "f" else r["group"]
+        if r["src"] == "f":
+            tag = "ikeLee/" + r["group"]
+        elif r["src"] == "s":
+            tag = r["group"] + "/" + r["s"].get("category", "?")
+        else:
+            tag = r["group"]
         print("#%s  %s  [%s]  %s" % (r["id"], r["name"], tag, r["file"]))
         if r["note"]:
             print("  说明  " + r["note"])
+        if r["src"] == "s" and r["s"].get("author"):
+            print("  作者  " + r["s"]["author"])
         for c in clients:
             if not avail(r, c):
                 if client:

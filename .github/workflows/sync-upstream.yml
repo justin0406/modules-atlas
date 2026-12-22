@@ -39,13 +39,28 @@ jobs:
           curl -fsSL --retry 3 --max-time 90 \
             https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/index.html \
             -o qx.html
-          wc -c README-RULE.md README-fkikelee.md qx.html
+          curl -fsSL --retry 3 --max-time 90 \
+            https://surge.qingr.moe/ -o qingr.html
+          curl -fsSL --retry 3 --max-time 120 \
+            -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' \
+            -H 'Accept: application/json, text/plain, */*' \
+            -H 'Accept-Language: zh-CN,zh;q=0.9' \
+            -H 'Referer: https://son.zhiaon.top/' \
+            -H 'Sec-Fetch-Dest: empty' -H 'Sec-Fetch-Mode: cors' -H 'Sec-Fetch-Site: same-origin' \
+            https://son.zhiaon.top/data/modules.json -o son.json
+          curl -fsSL --retry 3 --max-time 90 \
+            https://yfamilys.com/surge -o yfamily.html
+          curl -fsSL --retry 3 --max-time 120 \
+            https://codeload.github.com/Hey-sayiwanna/Surge-Modules/tar.gz/refs/heads/main \
+            -o hey.tar.gz
+          wc -c README-RULE.md README-fkikelee.md qx.html qingr.html son.json yfamily.html hey.tar.gz
 
       - name: 解析并重建
         run: |
           python parse.py
           python parse_fk.py
           python parse_qx.py
+          python parse_surge.py
           python build.py
           python verify.py
 
@@ -53,7 +68,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html rules.json rules-fk.json rules-qx.json packs.json
+          git add index.html rules.json rules-fk.json rules-qx.json rules-surge.json packs.json
           if git diff --cached --quiet; then
             echo "上游无变化，跳过提交"
             exit 0

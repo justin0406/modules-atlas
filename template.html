@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <title>规则快查 · 代理工具模块索引</title>
-<meta name="description" content="fmz200/wool_scripts、ikeLee、ZenmoFeiShi/Qx 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
+<meta name="description" content="fmz200/wool_scripts、ikeLee、ZenmoFeiShi/Qx、QingRex、Son、yfamily、Hey-sayiwanna 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="规则快查 · 代理工具模块索引">
 <meta property="og:description" content="__TOTAL__ 条代理规则模块，搜索即装，支持 Script-Hub 多端转换。">
@@ -126,6 +126,7 @@ a{color:var(--accent)}
   color:var(--faint);border:1px solid var(--line);border-radius:3px;padding:2px 4px}
 .is-fk .src{color:var(--red);border-color:var(--red)}
 .is-qx .src{color:var(--accent);border-color:var(--accent)}
+.is-s .src{color:var(--ink);border-color:var(--line-strong)}
 .entry-meta{margin-top:3px;font-size:12px;line-height:1.35;color:var(--muted);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
 .entry-ops{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto}
@@ -301,6 +302,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
         <button type="button" data-src="w" aria-pressed="false">fmz200</button>
         <button type="button" data-src="f" aria-pressed="false">ikeLee</button>
         <button type="button" data-src="q" aria-pressed="false">QX 规则库</button>
+        <button type="button" data-src="s" aria-pressed="false">Surge 模块</button>
       </div>
     </section>
     <section class="filter-group" id="clientbar">
@@ -313,7 +315,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
       </div>
     </section>
     <section class="filter-group" id="chips-group" hidden>
-      <h2 class="filter-title">分类</h2>
+      <h2 class="filter-title" id="chips-title">分类</h2>
       <div id="chips" class="chips"></div>
     </section>
   </aside>
@@ -322,7 +324,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
 
 <footer class="site-footer">
   <div class="foot-inner">
-    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · <a href="https://github.com/ZenmoFeiShi/Qx" target="_blank" rel="noopener">ZenmoFeiShi/Qx</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
+    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · <a href="https://github.com/ZenmoFeiShi/Qx" target="_blank" rel="noopener">ZenmoFeiShi/Qx</a> · <a href="https://surge.qingr.moe" target="_blank" rel="noopener">QingRex</a> · <a href="https://son.zhiaon.top" target="_blank" rel="noopener">Son</a> · <a href="https://yfamilys.com/surge" target="_blank" rel="noopener">yfamily</a> · <a href="https://github.com/Hey-sayiwanna/Surge-Modules" target="_blank" rel="noopener">Hey-sayiwanna</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
     <p>快照 __DATE__ · 规则可能失效或误杀，使用后果自负；请遵守上游作者的使用要求。</p>
   </div>
 </footer>
@@ -348,7 +350,7 @@ const storedSrc = lsGet('wool.src', '');
 const storedClient = lsGet('wool.client', 'surge');
 const state = {
   tab: 'mod',
-  src: ['', 'w', 'f', 'q'].indexOf(storedSrc) > -1 ? storedSrc : '',
+  src: ['', 'w', 'f', 'q', 's'].indexOf(storedSrc) > -1 ? storedSrc : '',
   client: ['surge', 'loon', 'egern', 'qx'].indexOf(storedClient) > -1 ? storedClient : 'surge',
   q: '', part: '', shown: 0, lastGroup: null, groupCounts: {}
 };
@@ -356,6 +358,7 @@ const state = {
 const listEl = document.getElementById('list');
 const chipsEl = document.getElementById('chips');
 const chipsGroup = document.getElementById('chips-group');
+const chipsTitleEl = document.getElementById('chips-title');
 const qEl = document.getElementById('q');
 const clearEl = document.getElementById('clear');
 const countEl = document.getElementById('count');
@@ -367,9 +370,11 @@ const sheet = document.getElementById('convert-dialog');
 
 function isFk(r){ return r.src === 'f'; }
 function isQx(r){ return r.src === 'q'; }
+function isS(r){ return r.src === 's'; }
 function has(r, c){ return r.avail.indexOf(c) > -1; }
 function rawURL(r, c){
   if(isQx(r)) return r.raw || '';
+  if(isS(r)) return r.raw || '';
   if(isFk(r)) return CONFIG.fk + 'lpx/' + r.file + '.lpx';
   const rel = (r.paths && r.paths[c]) || (CONFIG.dir[c] + r.part + '/' + r.file + CONFIG.ext[c]);
   return CONFIG.repo + rel;
@@ -444,12 +449,14 @@ function filtered(){
     if(state.src === 'w' && r.src !== 'w') return false;
     if(state.src === 'f' && r.src !== 'f') return false;
     if(state.src === 'q' && r.src !== 'q') return false;
+    if(state.src === 's' && r.src !== 's') return false;
     if(state.part && r.part !== state.part) return false;
     if(!q) return true;
     return String(r.id).toLowerCase() === q || r.name.toLowerCase().indexOf(q) > -1 ||
       r.file.toLowerCase().indexOf(q) > -1 || (r.note || '').toLowerCase().indexOf(q) > -1 ||
       (r.tag || '').toLowerCase().indexOf(q) > -1 || (r.slug || '').toLowerCase().indexOf(q) > -1 ||
-      (r.fileName || '').toLowerCase().indexOf(q) > -1 || r.part.toLowerCase() === q;
+      (r.fileName || '').toLowerCase().indexOf(q) > -1 || (r.category || '').toLowerCase().indexOf(q) > -1 ||
+      (r.author || '').toLowerCase().indexOf(q) > -1 || r.part.toLowerCase() === q;
   });
   if(q) arr.sort((a, b) => score(a, q) - score(b, q));
   return arr;
@@ -464,6 +471,7 @@ function chipList(){
   if(state.src === 'w') return DATA.parts.map(p => [p, partLabel(p)]);
   if(state.src === 'f') return DATA.fkSections.map(s => [s, s]);
   if(state.src === 'q') return DATA.qxSections.map(s => [s, s]);
+  if(state.src === 's') return DATA.surgeSites.map(s => [s, s]);
   return [];
 }
 function buildChips(){
@@ -494,6 +502,7 @@ function packHitsHTML(hits){
 function rowHTML(r){
   const fk = isFk(r);
   const qx = isQx(r);
+  const sg = isS(r);
   const taskOnly = qx && !r.raw;
   const usable = fk || has(r, state.client);
   const c = fk ? 'loon' : (usable ? state.client : firstAvail(r));
@@ -503,6 +512,8 @@ function rowHTML(r){
   if(fk) meta = r.part + (r.note ? ' · ' + r.note : '');
   else if(qx){
     meta = [r.part, r.schedule, r.note].filter(Boolean).join(' · ');
+  } else if(sg){
+    meta = [r.category, r.author, r.note].filter(Boolean).join(' · ');
   } else meta = r.part + ' · ' + r.file;
   const q = state.q.trim();
   let action;
@@ -515,11 +526,11 @@ function rowHTML(r){
       '" target="_blank" rel="noopener">' + (alt ? 'Loon' : '安装') + '</a>';
   }
   const canConv = !qx || !!r.raw;
-  return '<li class="entry' + (fk ? ' is-fk' : qx ? ' is-qx' : '') + '">' +
-    '<span class="idx">' + esc(fk || qx ? r.id : '#' + r.id) + '</span>' +
+  return '<li class="entry' + (fk ? ' is-fk' : qx ? ' is-qx' : sg ? ' is-s' : '') + '">' +
+    '<span class="idx">' + esc(fk || qx || sg ? r.id : '#' + r.id) + '</span>' +
     '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(r.name, q) + '</span>' +
-    '<span class="src">' + (fk ? 'ike' : qx ? 'qx' : 'fmz') + '</span></div>' +
-    '<div class="entry-meta">' + esc(meta) + '</div></div>' +
+    '<span class="src">' + (fk ? 'ike' : qx ? 'qx' : sg ? (r.badge || 'srg') : 'fmz') + '</span></div>' +
+    '<div class="entry-meta" title="' + esc(meta) + '">' + esc(meta) + '</div></div>' +
     '<div class="entry-ops">' + action +
     (canConv ? '<button type="button" class="icon-btn" data-conv="' + esc(r.id) + '" aria-label="转换 ' + esc(r.name) +
     ' 到其他客户端" title="转换">⇄</button>' : '') + '</div></li>';
@@ -704,6 +715,7 @@ function renderAll(){
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
   buildChips();
+  chipsTitleEl.textContent = state.src === 's' ? '站点' : '分类';
   if(mod) render(true);
   else if(state.tab === 'pack') renderPacks();
   else renderHelp();
