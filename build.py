@@ -281,6 +281,44 @@ with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
 with open(os.path.join(BASE, "packs.json"), "w", encoding="utf-8") as f:
     json.dump(packs, f, ensure_ascii=False, indent=1)
 
+
+def _readme_stats():
+    """README 顶部的来源统计，条数随同步自动更新。"""
+    qx_raw = sum(1 for r in qx_rows if r["raw"])
+    qx_task = len(qx_rows) - qx_raw
+    qx_note = "QuanX（%d 条 `.snippet` 重写规则 + %d 条纯定时任务）" % (qx_raw, qx_task)
+    site_counts = {}
+    for r in surge_rows:
+        site_counts[r["site"]] = site_counts.get(r["site"], 0) + 1
+    readme_total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows)
+    return "\n".join([
+        "| 来源 | 条数 | 支持的客户端 |",
+        "|---|---:|---|",
+        "| [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | %d | Loon / QuanX / Surge / Egern |" % len(rows),
+        "| [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | %d | Loon |" % len(fk_rows),
+        "| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | %d | %s |" % (len(qx_rows), qx_note),
+        "| [QingRex](https://surge.qingr.moe)（`QingRex/LoonKissSurge`） | %d | Surge / Egern（主库 / Beta / 官方） |" % site_counts.get("QingRex", 0),
+        "| [Son](https://son.zhiaon.top)（Surge Modules 索引） | %d | Surge / Egern（广告拦截、网络工具、脚本增强等） |" % site_counts.get("Son", 0),
+        "| [yfamily](https://yfamilys.com/surge) | %d | Surge / Egern（模块与面板） |" % site_counts.get("yfamily", 0),
+        "| [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | %d | Surge / Egern（去广告） |" % site_counts.get("Hey-sayiwanna", 0),
+        "",
+        "合计 %d 条，另有 %d 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。" % (readme_total, len(packs)),
+    ])
+
+
+readme_path = os.path.join(BASE, "README.md")
+with open(readme_path, encoding="utf-8") as f:
+    readme = f.read()
+new_readme, readme_hits = re.subn(
+    r"<!-- AUTO:STATS:START -->.*?<!-- AUTO:STATS:END -->",
+    lambda _m: "<!-- AUTO:STATS:START -->\n" + _readme_stats() + "\n<!-- AUTO:STATS:END -->",
+    readme, count=1, flags=re.S)
+if readme_hits != 1:
+    raise SystemExit("README.md 缺少 <!-- AUTO:STATS:START --> / <!-- AUTO:STATS:END --> 标记")
+if new_readme != readme:
+    with open(readme_path, "w", encoding="utf-8") as f:
+        f.write(new_readme)
+
 print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "surge", len(surge_rows),
       "total", total, "parts", len(parts),
       "fkSections", fk_sections, "qxSections", qx_sections, "surgeSites", surge_sites, "packs", len(packs),

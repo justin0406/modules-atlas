@@ -1,11 +1,12 @@
 # 规则快查 · 代理工具模块索引
 
-[![同步上游规则](https://github.com/justin0406/proxy-rule-quickref/actions/workflows/sync-upstream.yml/badge.svg)](https://github.com/justin0406/proxy-rule-quickref/actions/workflows/sync-upstream.yml)
+[![同步上游规则](https://github.com/justin0406/proxy-rule-atlas/actions/workflows/sync-upstream.yml/badge.svg)](https://github.com/justin0406/proxy-rule-atlas/actions/workflows/sync-upstream.yml)
 
-在线使用：**https://justin0406.github.io/proxy-rule-quickref/**
+在线使用：**https://justin0406.github.io/proxy-rule-atlas/**
 
 把代理规则库与 Surge 模块库整理成可搜索的索引页：按应用名找到对应模块，直接安装，或用 Script-Hub 转成别的客户端格式。
 
+<!-- AUTO:STATS:START -->
 | 来源 | 条数 | 支持的客户端 |
 |---|---:|---|
 | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 735 | Loon / QuanX / Surge / Egern |
@@ -17,6 +18,7 @@
 | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 13 | Surge / Egern（去广告） |
 
 合计 3871 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
+<!-- AUTO:STATS:END -->
 
 ## 功能
 
@@ -26,11 +28,11 @@
 - **⇄ 多端转换**：通过 Script-Hub 转成 Surge / Egern / Loon / Stash / Shadowrocket，QX 规则以 `qx-rewrite` 作为转换来源，Surge 模块以 `surge-module` 转 Loon / Stash / Shadowrocket
 - **整包页**：合集、前置依赖、转换器模块
 
-> 转换依赖 Script-Hub：目标 App 需先安装对应模块（页面「整包 / 合集」页有入口）。`script.hub` 是本地拦截的假域名，普通浏览器打不开属于正常现象。QuanX 只能作为转换来源，不能作为目标。加密私有 `.lpx`（没有可读 `#!` 头）无法转换；本库 ikeLee 的 275 条插件已逐条校验，全部为明文。
+> 转换依赖 Script-Hub：目标 App 需先安装对应模块（页面「整包 / 合集」页有入口）。`script.hub` 是本地拦截的假域名，普通浏览器打不开属于正常现象。QuanX 只能作为转换来源，不能作为目标。加密私有 `.lpx`（没有可读 `#!` 头）无法转换；本库 ikeLee 的全部插件已逐条校验，全部为明文。
 
 ## 自动同步
 
-每天 **02:17（北京时间）** GitHub Actions 会拉取各上游清单/站点快照（含 ZenmoFeiShi/Qx、surge.qingr.moe、son.zhiaon.top、yfamilys.com/surge、Hey-sayiwanna/Surge-Modules），重新解析、构建并校验。只有内容有变化才提交，Pages 自动重建；也可以在 Actions 页手动运行「同步上游规则」。
+每天 **02:17（北京时间）** GitHub Actions 会拉取各上游清单/站点快照（含 ZenmoFeiShi/Qx、surge.qingr.moe、son.zhiaon.top、yfamilys.com/surge、Hey-sayiwanna/Surge-Modules），重新解析、构建并校验。README 上方的来源与条数统计由 `build.py` 自动重写，随之一起提交；只有内容有变化才提交，Pages 自动重建。也可以在 Actions 页手动运行「同步上游规则」。
 
 ## 命令行
 

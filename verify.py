@@ -2,6 +2,7 @@
 """校验解析与构建结果，防止上游格式变动导致空数据或坏链接上线。"""
 import json
 import os
+import re
 import sys
 import urllib.parse
 from collections import Counter
@@ -301,6 +302,33 @@ def main():
     total = len(wool) + len(fk) + len(qx) + len(surge)
     if 'content="%s 条代理规则模块' % format(total, ",") not in page:
         errors.append("页面 og 描述条数未同步")
+
+    readme_path = os.path.join(BASE, "README.md")
+    if not os.path.exists(readme_path):
+        errors.append("缺少 README.md")
+    else:
+        readme = open(readme_path, encoding="utf-8").read()
+        m = re.search(r"<!-- AUTO:STATS:START -->(.*?)<!-- AUTO:STATS:END -->", readme, re.S)
+        if not m:
+            errors.append("README.md 缺少 AUTO:STATS 标记")
+        else:
+            block = m.group(1)
+            if f"合计 {total} 条" not in block:
+                errors.append(f"README 合计条数未同步为 {total}")
+            if f"另有 {len(packs)} 项整包" not in block:
+                errors.append(f"README 整包条数未同步为 {len(packs)}")
+            expected_rows = [
+                ("fmz200/wool_scripts", len(wool)),
+                ("fkingikelee/fkikelee", len(fk)),
+                ("ZenmoFeiShi/Qx", len(qx)),
+                ("surge.qingr.moe", surge_counts.get("QingRex", 0)),
+                ("son.zhiaon.top", surge_counts.get("Son", 0)),
+                ("yfamilys.com/surge", surge_counts.get("yfamily", 0)),
+                ("Hey-sayiwanna/Surge-Modules", surge_counts.get("Hey-sayiwanna", 0)),
+            ]
+            for key, count in expected_rows:
+                if not re.search(r"\[[^\]]*\]\([^)]*%s[^)]*\)[^\n]*\| %d \|" % (re.escape(key), count), block):
+                    errors.append(f"README 来源条数未同步: {key} != {count}")
 
     if errors:
         print("\n".join(errors), file=sys.stderr)

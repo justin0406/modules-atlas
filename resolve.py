@@ -28,7 +28,7 @@ def variants(stem):
 
 def probe(url, retries=4):
     """返回 200 / 404 / -1（网络异常，重试后仍失败）。"""
-    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "rule-quickref"})
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "proxy-rule-atlas"})
     for i in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
