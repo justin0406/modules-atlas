@@ -621,6 +621,26 @@
  },
  {
   "id": "Q32",
+  "slug": "t3cx",
+  "name": "T3打车 签到与福气任务",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "T3打车小程序每日签到、领取与完成任务、领奖，自动获取与刷新 CK；结算当前福气余额与可兑商品",
+  "tag": "T3打车 签到与福气任务",
+  "file": "t3.js",
+  "stem": "t3cx",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/t3cx.snippet?v=1.0.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Ft3cx.snippet%3Fv%3D1.0.0%2C%20tag%3DT3%E6%89%93%E8%BD%A6%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E7%A6%8F%E6%B0%94%E4%BB%BB%E5%8A%A1%22%5D%7D",
+  "taskLine": "18 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/t3.js?v=1.0.0, tag=T3打车签到与福气任务, enabled=true",
+  "schedule": "每天 09:18",
+  "update": "2026-12-22",
+  "version": "1.0.0",
+  "ruleCount": 2,
+  "hostCount": 1
+ },
+ {
+  "id": "Q33",
   "slug": "ymxk",
   "name": "悦马星空 签到",
   "cat": "sign",
@@ -640,7 +660,27 @@
   "hostCount": 1
  },
  {
-  "id": "Q33",
+  "id": "Q34",
+  "slug": "pdddk",
+  "name": "拼多多打卡（自动获取 CK）",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "拼多多每日打卡与消费券自动点亮：进入百亿补贴会员打卡页一次自动获取或刷新 CK；点亮任务按服务端返回的时长等待后自动完成，自动获取入口参数并携带 ETag 设备头，失败时通知原因",
+  "tag": "拼多多打卡（自动获取 CK）",
+  "file": "pdddk.js",
+  "stem": "pdddk",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/pdddk.snippet?v=1.2.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fpdddk.snippet%3Fv%3D1.2.0%2C%20tag%3D%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%89%93%E5%8D%A1%EF%BC%88%E8%87%AA%E5%8A%A8%E8%8E%B7%E5%8F%96%20CK%EF%BC%89%22%5D%7D",
+  "taskLine": "18 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pdddk.js?v=1.2.0, tag=拼多多打卡, enabled=true",
+  "schedule": "每天 08:18",
+  "update": "2026-12-21",
+  "version": "1.2.0",
+  "ruleCount": 3,
+  "hostCount": 3
+ },
+ {
+  "id": "Q35",
   "slug": "midea",
   "name": "美的服务签到",
   "cat": "sign",
@@ -660,7 +700,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q34",
+  "id": "Q36",
   "slug": "qqmusic",
   "name": "QQ音乐 签到与金币领奖",
   "cat": "sign",
@@ -680,27 +720,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q35",
-  "slug": "pdddk",
-  "name": "拼多多打卡（自动获取 CK）",
-  "cat": "sign",
-  "section": "签到任务",
-  "kind": "script",
-  "desc": "拼多多每日打卡，自动获取与刷新 CK（进入百亿补贴会员打卡页一次）",
-  "tag": "拼多多打卡（自动获取 CK）",
-  "file": "pdddk.js",
-  "stem": "pdddk",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/pdddk.snippet?v=1.0.0",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fpdddk.snippet%3Fv%3D1.0.0%2C%20tag%3D%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%89%93%E5%8D%A1%EF%BC%88%E8%87%AA%E5%8A%A8%E8%8E%B7%E5%8F%96%20CK%EF%BC%89%22%5D%7D",
-  "taskLine": "18 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pdddk.js?v=1.0.0, tag=拼多多打卡, enabled=true",
-  "schedule": "每天 08:18",
-  "update": "2026-12-19",
-  "version": "1.0.0",
-  "ruleCount": 3,
-  "hostCount": 3
- },
- {
-  "id": "Q36",
+  "id": "Q37",
   "slug": "wxnwhchd",
   "name": "皖小能/芜湖充换电 签到",
   "cat": "sign",
@@ -720,7 +740,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q37",
+  "id": "Q38",
   "slug": "wytc",
   "name": "芜优停车 签到与积分任务",
   "cat": "sign",
@@ -740,7 +760,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q38",
+  "id": "Q39",
   "slug": "wetalk",
   "name": "WeTalk 签到与视频奖励",
   "cat": "sign",
@@ -760,7 +780,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q39",
+  "id": "Q40",
   "slug": "pingme",
   "name": "PingMe 签到+视频奖励",
   "cat": "sign",
@@ -780,7 +800,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q40",
+  "id": "Q41",
   "slug": "laoniangjiu",
   "name": "老娘舅中式快餐 签到与积分商城",
   "cat": "sign",
@@ -800,7 +820,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q41",
+  "id": "Q42",
   "slug": "guoquan",
   "name": "锅圈食汇 签到与积分任务",
   "cat": "sign",
@@ -820,7 +840,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q42",
+  "id": "Q43",
   "slug": "xxcd",
   "name": "星星充电 签到与任务",
   "cat": "sign",
@@ -840,7 +860,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q43",
+  "id": "Q44",
   "slug": "laichong",
   "name": "莱充 签到与视频任务",
   "cat": "sign",
@@ -860,7 +880,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q44",
+  "id": "Q45",
   "slug": "nio",
   "name": "蔚来 签到与惊喜商城",
   "cat": "sign",
@@ -880,7 +900,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q45",
+  "id": "Q46",
   "slug": "hongze",
   "name": "洪泽论坛 签到（多账号）",
   "cat": "sign",
@@ -900,7 +920,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q46",
+  "id": "Q47",
   "slug": "calshot",
   "name": "CalShot 每日打卡",
   "cat": "sign",
@@ -920,7 +940,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q47",
+  "id": "Q48",
   "slug": "mixc",
   "name": "一点万象 签到",
   "cat": "sign",
@@ -940,7 +960,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q48",
+  "id": "Q49",
   "slug": "nodeseek",
   "name": "NS论坛 签到",
   "cat": "sign",
@@ -960,7 +980,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q49",
+  "id": "Q50",
   "slug": "lbx",
   "name": "老百姓大药房 签到",
   "cat": "sign",
@@ -980,7 +1000,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q50",
+  "id": "Q51",
   "slug": "suileyoo",
   "name": "随乐游 签到",
   "cat": "sign",
@@ -1000,7 +1020,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q51",
+  "id": "Q52",
   "slug": "youtube",
   "name": "YouTube 自动增强",
   "cat": "tool",
@@ -1020,7 +1040,7 @@
   "hostCount": 5
  },
  {
-  "id": "Q52",
+  "id": "Q53",
   "slug": "bilibili-rank",
   "name": "B站星榜热播通知",
   "cat": "tool",
