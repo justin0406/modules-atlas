@@ -11,7 +11,7 @@ import re
 
 TYPE_ORDER = ["去广告", "功能增强", "网络工具", "签到任务", "应用解锁", "面板", "管理工具"]
 
-SOURCE_LABELS = {"w": "fmz200", "f": "ikeLee", "q": "QX 规则库", "x": "XinG9"}
+SOURCE_LABELS = {"w": "fmz200", "f": "ikeLee", "q": "Zenmefeishi", "x": "XinG9"}
 
 # ikeLee（Loon）原有分组 → 统一类型
 FK_TYPES = {

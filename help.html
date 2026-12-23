@@ -26,7 +26,7 @@
 <li>客户端选 QuanX 时点「安装」直接走 <code>quantumult.app/x/open-app/add-resource</code> 的 <code>rewrite_remote</code>，与上游站点同款导入；选 Surge / Loon / Egern 时显示「仅 QuanX」，点 <b>⇄</b> 用 Script-Hub 把 <code>qx-rewrite</code> 转成目标端。</li>
 <li>带定时任务的脚本（多数签到 / 解锁类）在 <b>⇄</b> 弹层里有「复制定时任务（QuanX task_local）」，复制后到 QX 的 <code>[task_local]</code> 添加。%NQRAW% 条有 <code>.snippet</code> 可安装与转换；个别纯任务项（无 snippet）只在行内提供「复制任务」，不能走转换。</li>
 <li>首次使用签到 / 解锁类脚本通常要先手动打开对应 App 或小程序获取 Cookie / Token；规则与脚本随上游更新，页面与数据文件会随同步更新。</li>
-<li>不少应用同时出现在 fmz200、ikeLee 与 QX 规则库（如滴滴、美团、微博、酷安、Keep 等），同一应用建议只启用一个来源，避免重复规则互相干扰。</li>
+<li>不少应用同时出现在 fmz200、ikeLee 与 Zenmefeishi（如滴滴、美团、微博、酷安、Keep 等），同一应用建议只启用一个来源，避免重复规则互相干扰。</li>
 </ul>
 
 <h2>Surge 模块库（QingRex / Son / yfamily / Hey-sayiwanna）</h2>
@@ -65,7 +65,7 @@
 
 <h2>多端适配（Script-Hub 转换）</h2>
 <ul>
-<li>ikeLee 只有 Loon 插件，wool 有少量条目只有 QuanX，QX 规则库均为 QuanX 来源，Surge 模块库为 <code>surge-module</code> 来源。点每行的 <b>⇄</b> 可生成到 Surge / Egern / Loon / Stash / Shadowrocket 的转换安装链接。</li>
+<li>ikeLee 只有 Loon 插件，wool 有少量条目只有 QuanX，Zenmefeishi 均为 QuanX 来源，Surge 模块库为 <code>surge-module</code> 来源。点每行的 <b>⇄</b> 可生成到 Surge / Egern / Loon / Stash / Shadowrocket 的转换安装链接。</li>
 <li>缺当前客户端的条目不会被隐藏，会显示「仅 QuanX」之类的标记，同样可以 ⇄ 转换。</li>
 <li>前提：<b>目标 App 先装 Script-Hub 模块</b>（「整包 / 合集」页最后 5 项）。转换由该模块在本地完成，远程链接每次更新都会重新转换。</li>
 <li>源类型按当前客户端自动判定：ikeLee 或 Loon → <code>loon-plugin</code>；Surge / Egern（含 Surge 模块库）→ <code>surge-module</code>；QuanX → <code>qx-rewrite</code>。</li>
@@ -76,7 +76,7 @@
 </ul>
 
 <h2>命令行</h2>
-<p><code>./wool 抖音</code> 搜全部来源；<code>-s f</code> 只看 ikeLee、<code>-s w</code> 只看 fmz200、<code>-s q</code> 只看 QX 规则库、<code>-s s</code> 只看 Surge 模块库、<code>-s x</code> 只看 XinG9；<code>-c surge|loon|egern|qx</code> 限客户端；<code>-i 133</code> / <code>-i F12</code> / <code>-i Q1</code> / <code>-i S1</code> / <code>-i X1</code> 按序号；<code>--install</code> 只出导入链；<code>--convert</code> 出 Script-Hub 转换链（<code>--target surge</code> 限定）；<code>--pack</code> 整包；<code>--list</code> 分类统计。</p>
+<p><code>./wool 抖音</code> 搜全部来源；<code>-s f</code> 只看 ikeLee、<code>-s w</code> 只看 fmz200、<code>-s q</code> 只看 Zenmefeishi、<code>-s s</code> 只看 Surge 模块库、<code>-s x</code> 只看 XinG9；<code>-c surge|loon|egern|qx</code> 限客户端；<code>-i 133</code> / <code>-i F12</code> / <code>-i Q1</code> / <code>-i S1</code> / <code>-i X1</code> 按序号；<code>--install</code> 只出导入链；<code>--convert</code> 出 Script-Hub 转换链（<code>--target surge</code> 限定）；<code>--pack</code> 整包；<code>--list</code> 分类统计。</p>
 
 <h2>风险提示</h2>
 <p>规则来自第三方开源项目，可能失效或误杀；wool_scripts 作者要求不要在中国大陆平台传播其内容；ZenmoFeiShi/Qx 与各 Surge 模块库的规则与脚本版权归原作者，部分模块禁止转载或商用。使用后果自负。</p>
