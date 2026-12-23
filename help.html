@@ -1,6 +1,6 @@
 <div class="help">
 <h2>这份库是什么</h2>
-<p>合并七个来源：<code>fmz200/wool_scripts</code> <b>%NW% 条</b>（Loon / QuanX / Surge / Egern 四端）+ <code>fkingikelee/fkikelee</code> <b>%NF% 条</b>（Loon 插件）+ <code>ZenmoFeiShi/Qx</code> <b>%NQX% 条</b>（Quantumult X 规则库）+ 四个 Surge 模块库 <b>%NS% 条</b>（QingRex %NQR% / Son %NSON% / yfamily %NYF% / Hey-sayiwanna %NHEY%）。可按应用名、文件名、分类、作者、备注或序号搜索，在「来源」里切换全部 / fmz200 / ikeLee / QX 规则库 / Surge 模块（站内分类条可再按站点筛选）。数据抓取于 %DATE%，上游更新后重跑解析脚本与 <code>build.py</code>。</p>
+<p>合并八个来源：<code>fmz200/wool_scripts</code> <b>%NW% 条</b>（Loon / QuanX / Surge / Egern 四端）+ <code>fkingikelee/fkikelee</code> <b>%NF% 条</b>（Loon 插件）+ <code>ZenmoFeiShi/Qx</code> <b>%NQX% 条</b>（Quantumult X 规则库）+ 四个 Surge 模块库 <b>%NS% 条</b>（QingRex %NQR% / Son %NSON% / yfamily %NYF% / Hey-sayiwanna %NHEY%）+ <code>XinG9</code>（杏九の仓库）<b>%NX% 条</b>（Loon / Surge / QuanX）。可按应用名、文件名、分类、作者、备注或序号搜索，在「来源」里切换全部 / fmz200 / ikeLee / QX 规则库 / Surge 模块 / XinG9（站内分类条可再按站点或分类筛选）。数据抓取于 %DATE%，上游更新后重跑解析脚本与 <code>build.py</code>。</p>
 
 <h2>wool_scripts（fmz200）</h2>
 <ul>
@@ -35,6 +35,13 @@
 <li>都属于 Surge 模块格式，选 Surge 或 Egern 客户端时直接「安装」；其他客户端会显示「仅 Surge/Egern」，点每行 <b>⇄</b> 通过 Script-Hub 转成 Loon / Stash / Shadowrocket（源类型 <code>surge-module</code>）。</li>
 <li>QingRex 主库与 Beta 有同名模块，Beta 列在「Beta」分类；Son 汇总多方仓库，作者不同版本可能同名；yfamily 与 Hey-sayiwanna 的说明来自各自页面/模块头。同一应用建议只装一条。</li>
 <li>部分模块依赖 MITM、HTTPS 解密、脚本或特定 App 版本，需先阅读模块说明；例如 Hey-sayiwanna 去广告模块提示首次启用需卸载重装 App、开启 MITM 与屏蔽 QUIC（以模块头为准）。</li>
+</ul>
+
+<h2>XinG9（杏九の仓库）</h2>
+<ul>
+<li>共 <b>%NX% 条</b>去广告插件，来自 <code>https://xingjiu29.github.io/XinG9/</code> 的 <code>data/plugins.json</code>：Loon %NXLOON% 条、Surge %NXSG% 条、QuanX %NXQX% 条，其中 %NXLOONONLY% 条仅 Loon。选当前客户端时，可用条目直接「安装」，不可用条目显示「仅 …」，仍可点 ⇄ 转换。</li>
+<li>Loon 走作者同款 <code>nsloon.com/openloon/import?plugin=</code> 一键导入；Surge 走通用 <code>api.boxjs.app/surge/install-module</code>；QuanX 的 <code>.snippet</code> 走 <code>add-resource</code> 的 <code>rewrite_remote</code>（tag 用模块名，不加额外参数）。个别条目另带 <code>.list</code> 分流链接，可在 ⇄ 弹层复制。</li>
+<li>⇄ 多端转换时：Loon 源为 <code>loon-plugin</code>、Surge 源为 <code>surge-module</code>、QuanX 源为 <code>qx-rewrite</code>，经 Script-Hub 转成目标端格式。插件普遍依赖 MITM、脚本与自定义设置，详见各自说明；与 fmz200 等其它来源的同名应用建议只启用一条。</li>
 </ul>
 
 <h2>通用要点</h2>

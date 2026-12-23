@@ -45,6 +45,7 @@ def main():
     packs = load("packs.json")
     qx = load("rules-qx.json")
     surge = load("rules-surge.json")
+    xing = load("rules-xingjiu.json")
     errors = []
     url_fix = load_url_fix(BASE)
     for rid, fixes in url_fix.items():
@@ -68,6 +69,8 @@ def main():
             errors.append(f"Surge 来源 {site['label']} 条数异常: {surge_counts.get(site['label'], 0)}")
     if len(surge) < 1000:
         errors.append(f"Surge 模块库条数异常: {len(surge)}")
+    if len(xing) < 5:
+        errors.append(f"XinG9 条数异常: {len(xing)}")
     if len(packs) < 20:
         errors.append(f"合集条数异常: {len(packs)}")
 
@@ -75,7 +78,8 @@ def main():
     fk_ids = [r.get("id") for r in fk]
     qx_ids = [r.get("id") for r in qx]
     surge_ids = [r.get("id") for r in surge]
-    for label, ids in (("wool", wool_ids), ("ikeLee", fk_ids), ("QX", qx_ids), ("Surge", surge_ids)):
+    xing_ids = [r.get("id") for r in xing]
+    for label, ids in (("wool", wool_ids), ("ikeLee", fk_ids), ("QX", qx_ids), ("Surge", surge_ids), ("XinG9", xing_ids)):
         dupes = [k for k, v in Counter(ids).items() if v > 1]
         if dupes:
             errors.append(f"{label} 重复 id: {dupes[:10]}")
@@ -190,6 +194,43 @@ def main():
                 errors.append(f"Hey raw 异常: {r.get('name')} {raw[:100]}")
                 break
 
+    x_ext = {"loon": "plugin", "surge": "sgmodule", "qx": "snippet"}
+    for r in xing:
+        if not (r.get("id") and r.get("slug") and r.get("name") and r.get("stem")
+                and r.get("category") and r.get("author") and r.get("updated")):
+            errors.append(f"XinG9 记录不完整: {r.get('name') or r.get('id')}")
+            break
+        if not re.fullmatch(r"X\d+", str(r["id"])):
+            errors.append(f"XinG9 id 非法: {r.get('id')}")
+            break
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["updated"]):
+            errors.append(f"XinG9 updated 非法: {r.get('name')} {r['updated']!r}")
+            break
+        urls = r.get("urls")
+        if not isinstance(urls, dict) or not urls or any(c not in x_ext for c in urls):
+            errors.append(f"XinG9 urls 非法: {r.get('name')} {urls!r}")
+            break
+        bad = False
+        for c, raw in urls.items():
+            if not valid_url(raw) or not raw.startswith("https://raw.githubusercontent.com/xingjiu29/"):
+                errors.append(f"XinG9 raw 异常: {r.get('name')} {c} {str(raw)[:100]}")
+                bad = True
+                break
+            name = urllib.parse.unquote(urllib.parse.urlsplit(raw).path.rsplit("/", 1)[-1])
+            if name != f"{r['stem']}.{x_ext[c]}":
+                errors.append(f"XinG9 文件名与 stem 不一致: {r.get('name')} {c} {name}")
+                bad = True
+                break
+        if bad:
+            break
+        if r.get("list"):
+            raw = r["list"]
+            name = urllib.parse.unquote(urllib.parse.urlsplit(raw).path.rsplit("/", 1)[-1])
+            if (not valid_url(raw) or not raw.startswith("https://raw.githubusercontent.com/xingjiu29/")
+                    or not name.endswith(".list")):
+                errors.append(f"XinG9 list 异常: {r.get('name')} {str(raw)[:100]}")
+                break
+
     for p in packs:
         if not p.get("name") or not p.get("raw"):
             errors.append(f"合集记录不完整: {p.get('name')}")
@@ -209,7 +250,8 @@ def main():
         page = fh.read()
     for placeholder in ("__DATA__", "__PACKS__", "__CONFIG__", "__TOTAL__", "__DATE__",
                         "%NW%", "%NF%", "%NQ%", "%DATE%", "%NQX%", "%QAD%", "%QVIP%",
-                        "%QSIGN%", "%QTOOL%", "%NQRAW%", "%NS%", "%NQR%", "%NSON%", "%NYF%", "%NHEY%"):
+                        "%QSIGN%", "%QTOOL%", "%NQRAW%", "%NS%", "%NQR%", "%NSON%", "%NYF%", "%NHEY%",
+                        "%NX%", "%NXLOON%", "%NXSG%", "%NXQX%", "%NXLOONONLY%"):
         if placeholder in page:
             errors.append(f"index.html 仍有未替换的占位符: {placeholder}")
     if "const DATA = " not in page or "const PACKS = " not in page or "const CONFIG = " not in page:
@@ -223,11 +265,12 @@ def main():
         else:
             meta = data.get("meta", {})
             if (meta.get("count") != len(wool) or meta.get("countFk") != len(fk)
-                    or meta.get("countQx") != len(qx) or meta.get("countSurge") != len(surge)):
+                    or meta.get("countQx") != len(qx) or meta.get("countSurge") != len(surge)
+                    or meta.get("countXin") != len(xing)):
                 errors.append("index.html meta 计数与 JSON 不一致")
-            if meta.get("total") != len(wool) + len(fk) + len(qx) + len(surge):
+            if meta.get("total") != len(wool) + len(fk) + len(qx) + len(surge) + len(xing):
                 errors.append("index.html meta.total 与 JSON 不一致")
-            if len(data.get("rows", [])) != len(wool) + len(fk) + len(qx) + len(surge):
+            if len(data.get("rows", [])) != len(wool) + len(fk) + len(qx) + len(surge) + len(xing):
                 errors.append("index.html 行数与 JSON 不一致")
             if embedded_packs != packs:
                 errors.append("index.html packs 与 packs.json 不一致")
@@ -299,7 +342,36 @@ def main():
                     want_sites.append(src_row["site"])
             if data.get("surgeSites") != want_sites:
                 errors.append("index.html Surge 站点顺序与 JSON 不一致")
-    total = len(wool) + len(fk) + len(qx) + len(surge)
+            xing_by_id = {r["id"]: r for r in xing}
+            page_x = {row.get("id"): row for row in data.get("rows", []) if row.get("src") == "x"}
+            if len(page_x) != len(xing):
+                errors.append("index.html XinG9 行数与 rules-xingjiu.json 不一致")
+            else:
+                for xid, src_row in xing_by_id.items():
+                    row = page_x.get(xid)
+                    if not row:
+                        errors.append(f"index.html 缺少 XinG9 行: {xid}")
+                        break
+                    expect = {
+                        "id": src_row["id"], "name": src_row["name"], "part": src_row["category"],
+                        "file": src_row["stem"],
+                        "avail": [c for c in ("loon", "surge", "qx") if c in src_row["urls"]],
+                        "src": "x", "note": src_row.get("desc", ""), "slug": src_row["slug"],
+                        "author": src_row.get("author", ""), "updated": src_row.get("updated", ""),
+                        "category": src_row.get("category", ""), "urls": src_row["urls"],
+                    }
+                    if src_row.get("list"):
+                        expect["list"] = src_row["list"]
+                    if any(row.get(k) != v for k, v in expect.items()):
+                        errors.append(f"index.html XinG9 行内容不一致: {xid}")
+                        break
+            want_xcats = []
+            for src_row in xing:
+                if src_row["category"] not in want_xcats:
+                    want_xcats.append(src_row["category"])
+            if data.get("xCats") != want_xcats:
+                errors.append("index.html XinG9 分类顺序与 JSON 不一致")
+    total = len(wool) + len(fk) + len(qx) + len(surge) + len(xing)
     if 'content="%s 条代理规则模块' % format(total, ",") not in page:
         errors.append("页面 og 描述条数未同步")
 
@@ -325,6 +397,7 @@ def main():
                 ("son.zhiaon.top", surge_counts.get("Son", 0)),
                 ("yfamilys.com/surge", surge_counts.get("yfamily", 0)),
                 ("Hey-sayiwanna/Surge-Modules", surge_counts.get("Hey-sayiwanna", 0)),
+                ("XinG9", len(xing)),
             ]
             for key, count in expected_rows:
                 if not re.search(r"\[[^\]]*\]\([^)]*%s[^)]*\)[^\n]*\| %d \|" % (re.escape(key), count), block):
@@ -333,7 +406,7 @@ def main():
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / QX {len(qx)} / Surge {len(surge)} / packs {len(packs)} / 链接修正 {len(url_fix)}")
+    print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / QX {len(qx)} / Surge {len(surge)} / XinG9 {len(xing)} / packs {len(packs)} / 链接修正 {len(url_fix)}")
     return 0
 
 

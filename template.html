@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <title>规则快查 · 代理工具模块索引</title>
-<meta name="description" content="fmz200/wool_scripts、ikeLee、ZenmoFeiShi/Qx、QingRex、Son、yfamily、Hey-sayiwanna 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
+<meta name="description" content="fmz200/wool_scripts、ikeLee、ZenmoFeiShi/Qx、XinG9（杏九）、QingRex、Son、yfamily、Hey-sayiwanna 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="规则快查 · 代理工具模块索引">
 <meta property="og:description" content="__TOTAL__ 条代理规则模块，搜索即装，支持 Script-Hub 多端转换。">
@@ -127,6 +127,7 @@ a{color:var(--accent)}
 .is-fk .src{color:var(--red);border-color:var(--red)}
 .is-qx .src{color:var(--accent);border-color:var(--accent)}
 .is-s .src{color:var(--ink);border-color:var(--line-strong)}
+.is-x .src{color:var(--accent);border-color:var(--accent);background:var(--mark)}
 .entry-meta{margin-top:3px;font-size:12px;line-height:1.35;color:var(--muted);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
 .entry-ops{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto}
@@ -303,6 +304,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
         <button type="button" data-src="f" aria-pressed="false">ikeLee</button>
         <button type="button" data-src="q" aria-pressed="false">QX 规则库</button>
         <button type="button" data-src="s" aria-pressed="false">Surge 模块</button>
+        <button type="button" data-src="x" aria-pressed="false">XinG9</button>
       </div>
     </section>
     <section class="filter-group" id="clientbar">
@@ -324,7 +326,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
 
 <footer class="site-footer">
   <div class="foot-inner">
-    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · <a href="https://github.com/ZenmoFeiShi/Qx" target="_blank" rel="noopener">ZenmoFeiShi/Qx</a> · <a href="https://surge.qingr.moe" target="_blank" rel="noopener">QingRex</a> · <a href="https://son.zhiaon.top" target="_blank" rel="noopener">Son</a> · <a href="https://yfamilys.com/surge" target="_blank" rel="noopener">yfamily</a> · <a href="https://github.com/Hey-sayiwanna/Surge-Modules" target="_blank" rel="noopener">Hey-sayiwanna</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
+    <p>数据来源 <a href="https://github.com/fmz200/wool_scripts" target="_blank" rel="noopener">fmz200/wool_scripts</a> · <a href="https://github.com/fkingikelee/fkikelee" target="_blank" rel="noopener">ikeLee</a> · <a href="https://github.com/ZenmoFeiShi/Qx" target="_blank" rel="noopener">ZenmoFeiShi/Qx</a> · <a href="https://xingjiu29.github.io/XinG9/" target="_blank" rel="noopener">XinG9（杏九）</a> · <a href="https://surge.qingr.moe" target="_blank" rel="noopener">QingRex</a> · <a href="https://son.zhiaon.top" target="_blank" rel="noopener">Son</a> · <a href="https://yfamilys.com/surge" target="_blank" rel="noopener">yfamily</a> · <a href="https://github.com/Hey-sayiwanna/Surge-Modules" target="_blank" rel="noopener">Hey-sayiwanna</a> · 转换由 <a href="https://github.com/Script-Hub-Org/Script-Hub" target="_blank" rel="noopener">Script-Hub</a> 提供</p>
     <p>快照 __DATE__ · 规则可能失效或误杀，使用后果自负；请遵守上游作者的使用要求。</p>
   </div>
 </footer>
@@ -350,7 +352,7 @@ const storedSrc = lsGet('wool.src', '');
 const storedClient = lsGet('wool.client', 'surge');
 const state = {
   tab: 'mod',
-  src: ['', 'w', 'f', 'q', 's'].indexOf(storedSrc) > -1 ? storedSrc : '',
+  src: ['', 'w', 'f', 'q', 's', 'x'].indexOf(storedSrc) > -1 ? storedSrc : '',
   client: ['surge', 'loon', 'egern', 'qx'].indexOf(storedClient) > -1 ? storedClient : 'surge',
   q: '', part: '', shown: 0, lastGroup: null, groupCounts: {}
 };
@@ -371,8 +373,10 @@ const sheet = document.getElementById('convert-dialog');
 function isFk(r){ return r.src === 'f'; }
 function isQx(r){ return r.src === 'q'; }
 function isS(r){ return r.src === 's'; }
+function isX(r){ return r.src === 'x'; }
 function has(r, c){ return r.avail.indexOf(c) > -1; }
 function rawURL(r, c){
+  if(isX(r)) return (r.urls && r.urls[c]) || '';
   if(isQx(r)) return r.raw || '';
   if(isS(r)) return r.raw || '';
   if(isFk(r)) return CONFIG.fk + 'lpx/' + r.file + '.lpx';
@@ -381,6 +385,16 @@ function rawURL(r, c){
 }
 function installURL(r, c){
   const raw = rawURL(r, c);
+  if(isX(r)){
+    if(!raw) return '';
+    if(c === 'qx'){
+      const item = raw + ', tag=' + r.name;
+      return CONFIG.install.qx + encodeURIComponent(JSON.stringify({rewrite_remote: [item]}));
+    }
+    if(c === 'loon') return CONFIG.install.loon + encodeURIComponent(raw);
+    if(c === 'surge') return CONFIG.install.surge + encodeURIComponent(raw);
+    return CONFIG.install.egern + encodeURIComponent(raw);
+  }
   if(isQx(r)){
     const item = raw + ', tag=' + (r.tag || r.name);
     return CONFIG.install.qx + encodeURIComponent(JSON.stringify({rewrite_remote: [item]}));
@@ -450,6 +464,7 @@ function filtered(){
     if(state.src === 'f' && r.src !== 'f') return false;
     if(state.src === 'q' && r.src !== 'q') return false;
     if(state.src === 's' && r.src !== 's') return false;
+    if(state.src === 'x' && r.src !== 'x') return false;
     if(state.part && r.part !== state.part) return false;
     if(!q) return true;
     return String(r.id).toLowerCase() === q || r.name.toLowerCase().indexOf(q) > -1 ||
@@ -472,6 +487,7 @@ function chipList(){
   if(state.src === 'f') return DATA.fkSections.map(s => [s, s]);
   if(state.src === 'q') return DATA.qxSections.map(s => [s, s]);
   if(state.src === 's') return DATA.surgeSites.map(s => [s, s]);
+  if(state.src === 'x') return DATA.xCats.map(s => [s, s]);
   return [];
 }
 function buildChips(){
@@ -503,6 +519,7 @@ function rowHTML(r){
   const fk = isFk(r);
   const qx = isQx(r);
   const sg = isS(r);
+  const xg = isX(r);
   const taskOnly = qx && !r.raw;
   const usable = fk || has(r, state.client);
   const c = fk ? 'loon' : (usable ? state.client : firstAvail(r));
@@ -514,6 +531,8 @@ function rowHTML(r){
     meta = [r.part, r.schedule, r.note].filter(Boolean).join(' · ');
   } else if(sg){
     meta = [r.category, r.author, r.note].filter(Boolean).join(' · ');
+  } else if(xg){
+    meta = [r.category, r.author, r.updated, r.note].filter(Boolean).join(' · ');
   } else meta = r.part + ' · ' + r.file;
   const q = state.q.trim();
   let action;
@@ -526,10 +545,10 @@ function rowHTML(r){
       '" target="_blank" rel="noopener">' + (alt ? 'Loon' : '安装') + '</a>';
   }
   const canConv = !qx || !!r.raw;
-  return '<li class="entry' + (fk ? ' is-fk' : qx ? ' is-qx' : sg ? ' is-s' : '') + '">' +
-    '<span class="idx">' + esc(fk || qx || sg ? r.id : '#' + r.id) + '</span>' +
+  return '<li class="entry' + (fk ? ' is-fk' : qx ? ' is-qx' : sg ? ' is-s' : xg ? ' is-x' : '') + '">' +
+    '<span class="idx">' + esc(fk || qx || sg || xg ? r.id : '#' + r.id) + '</span>' +
     '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(r.name, q) + '</span>' +
-    '<span class="src">' + (fk ? 'ike' : qx ? 'qx' : sg ? (r.badge || 'srg') : 'fmz') + '</span></div>' +
+    '<span class="src">' + (fk ? 'ike' : qx ? 'qx' : sg ? (r.badge || 'srg') : xg ? 'XG' : 'fmz') + '</span></div>' +
     '<div class="entry-meta" title="' + esc(meta) + '">' + esc(meta) + '</div></div>' +
     '<div class="entry-ops">' + action +
     (canConv ? '<button type="button" class="icon-btn" data-conv="' + esc(r.id) + '" aria-label="转换 ' + esc(r.name) +
@@ -670,7 +689,7 @@ function openConv(id){
   if(!r) return;
   const list = targetsFor(r);
   const c = srcClient(r);
-  const srcLabel = isFk(r) ? 'ikeLee Loon 插件' : NAME[c] + ' 模块';
+  const srcLabel = isFk(r) ? 'ikeLee Loon 插件' : (isX(r) ? 'XinG9 · ' : '') + NAME[c] + ' 模块';
   const conv = list.length ? shURL(r, list[0]) : '';
   const raw = rawURL(r, c);
   sheet.innerHTML = '<div class="sheet-body">' +
@@ -684,6 +703,7 @@ function openConv(id){
     '<button type="button" class="copyline" data-copy="' + esc(conv) + '">复制转换链接（' +
     esc(list[0] ? list[0].label : '') + '）</button>' +
     '<button type="button" class="copyline" data-copy="' + esc(raw) + '">复制源文件链接</button>' +
+    (r.list ? '<button type="button" class="copyline" data-copy="' + esc(r.list) + '">复制 QuanX 分流链接（.list）</button>' : '') +
     '<p class="sheet-note">目标 App 需先安装 Script-Hub 模块（「整包 / 合集」页），转换由该模块在本地完成。QuanX 只能作为来源，不能作为目标。</p>' +
     '</div>';
   if(typeof sheet.showModal === 'function'){

@@ -18,6 +18,7 @@ rows = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
 fk_rows = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
 qx_rows = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
 surge_rows = json.load(open(os.path.join(BASE, "rules-surge.json"), encoding="utf-8"))
+xing_rows = json.load(open(os.path.join(BASE, "rules-xingjiu.json"), encoding="utf-8"))
 URL_FIX = load_url_fix(BASE)
 fk_sections = []
 for _r in fk_rows:
@@ -31,6 +32,10 @@ surge_sites = []
 for _r in surge_rows:
     if _r["site"] not in surge_sites:
         surge_sites.append(_r["site"])
+x_cats = []
+for _r in xing_rows:
+    if _r["category"] not in x_cats:
+        x_cats.append(_r["category"])
 
 parts = []
 for r in rows:
@@ -62,6 +67,25 @@ for r in rows:
             paths[client] = actual
     if paths:
         rec["paths"] = paths
+    out.append(rec)
+for r in xing_rows:
+    urls = r["urls"]
+    rec = {
+        "id": r["id"],
+        "name": r["name"],
+        "part": r["category"],
+        "file": r["stem"],
+        "avail": [c for c in ("loon", "surge", "qx") if c in urls],
+        "src": "x",
+        "note": r.get("desc", ""),
+        "slug": r["slug"],
+        "author": r.get("author", ""),
+        "updated": r.get("updated", ""),
+        "category": r.get("category", ""),
+        "urls": urls,
+    }
+    if r.get("list"):
+        rec["list"] = r["list"]
     out.append(rec)
 for r in fk_rows:
     out.append({
@@ -233,7 +257,12 @@ help_html = (open(os.path.join(BASE, "help.html"), encoding="utf-8").read()
              .replace("%NQR%", str(sum(1 for r in surge_rows if r["site"] == "QingRex")))
              .replace("%NSON%", str(sum(1 for r in surge_rows if r["site"] == "Son")))
              .replace("%NYF%", str(sum(1 for r in surge_rows if r["site"] == "yfamily")))
-             .replace("%NHEY%", str(sum(1 for r in surge_rows if r["site"] == "Hey-sayiwanna"))))
+             .replace("%NHEY%", str(sum(1 for r in surge_rows if r["site"] == "Hey-sayiwanna")))
+             .replace("%NX%", str(len(xing_rows)))
+             .replace("%NXLOON%", str(sum(1 for r in xing_rows if "loon" in r["urls"])))
+             .replace("%NXSG%", str(sum(1 for r in xing_rows if "surge" in r["urls"])))
+             .replace("%NXQX%", str(sum(1 for r in xing_rows if "qx" in r["urls"])))
+             .replace("%NXLOONONLY%", str(sum(1 for r in xing_rows if list(r["urls"]) == ["loon"]))))
 toc = []
 
 
@@ -258,20 +287,22 @@ data = {
         "countFk": len(fk_rows),
         "countQx": len(qx_rows),
         "countSurge": len(surge_rows),
-        "total": len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows),
+        "countXin": len(xing_rows),
+        "total": len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows) + len(xing_rows),
         "date": DATE,
-        "source": "fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx + Surge 模块库",
+        "source": "fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx + Surge 模块库 + XinG9（杏九）",
     },
     "parts": parts,
     "fkSections": fk_sections,
     "qxSections": qx_sections,
     "surgeSites": surge_sites,
+    "xCats": x_cats,
     "rows": out,
     "help": help_html,
 }
 
 tpl = open(os.path.join(BASE, "template.html"), encoding="utf-8").read()
-total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows)
+total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows) + len(xing_rows)
 page = tpl.replace("__TOTAL__", format(total, ",")).replace("__DATE__", DATE)
 page = page.replace("__DATA__", json_for_html(data))
 page = page.replace("__PACKS__", json_for_html(packs))
@@ -290,7 +321,10 @@ def _readme_stats():
     site_counts = {}
     for r in surge_rows:
         site_counts[r["site"]] = site_counts.get(r["site"], 0) + 1
-    readme_total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows)
+    readme_total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows) + len(xing_rows)
+    x_sg = sum(1 for r in xing_rows if "surge" in r["urls"])
+    x_qx = sum(1 for r in xing_rows if "qx" in r["urls"])
+    x_note = "Loon / Surge / QuanX（Loon %d、Surge %d、QuanX %d）" % (len(xing_rows), x_sg, x_qx)
     return "\n".join([
         "| 来源 | 条数 | 支持的客户端 |",
         "|---|---:|---|",
@@ -301,6 +335,7 @@ def _readme_stats():
         "| [Son](https://son.zhiaon.top)（Surge Modules 索引） | %d | Surge / Egern（广告拦截、网络工具、脚本增强等） |" % site_counts.get("Son", 0),
         "| [yfamily](https://yfamilys.com/surge) | %d | Surge / Egern（模块与面板） |" % site_counts.get("yfamily", 0),
         "| [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | %d | Surge / Egern（去广告） |" % site_counts.get("Hey-sayiwanna", 0),
+        "| [XinG9](https://xingjiu29.github.io/XinG9/)（杏九の仓库） | %d | %s |" % (len(xing_rows), x_note),
         "",
         "合计 %d 条，另有 %d 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。" % (readme_total, len(packs)),
     ])
@@ -320,6 +355,6 @@ if new_readme != readme:
         f.write(new_readme)
 
 print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "surge", len(surge_rows),
-      "total", total, "parts", len(parts),
-      "fkSections", fk_sections, "qxSections", qx_sections, "surgeSites", surge_sites, "packs", len(packs),
+      "xin", len(xing_rows), "total", total, "parts", len(parts),
+      "fkSections", fk_sections, "qxSections", qx_sections, "surgeSites", surge_sites, "xCats", x_cats, "packs", len(packs),
       "html KB", round(len(page.encode()) / 1024, 1))
