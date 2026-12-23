@@ -4,7 +4,7 @@
 
 在线使用：**https://justin0406.github.io/modules-atlas/**
 
-把代理规则库、Surge 模块库与 XinG9 插件库整理成可搜索的索引页：按应用名找到对应模块，直接安装，或用 Script-Hub 转成别的客户端格式。
+把代理规则库、Surge 模块库与 XinG9 插件库整理成可搜索的索引页：全部模块按统一的「模块类型」分组和筛选，来源只在模块介绍中简注；按应用名找到对应模块，直接安装，或用 Script-Hub 转成别的客户端格式。
 
 <!-- AUTO:STATS:START -->
 | 来源 | 条数 | 支持的客户端 |
@@ -23,11 +23,11 @@
 
 ## 功能
 
-- **搜索**：应用名、模块文件名、分类、作者、备注、序号（`133` / `F19` / `Q1` / `S1` / `X1`）都能搜
-- **筛选**：来源（全部 / fmz200 / ikeLee / QX 规则库 / Surge 模块 / XinG9）、客户端（Surge / Loon / Egern / QuanX）；Surge 模块可选站点（QingRex / Son / yfamily / Hey-sayiwanna），XinG9 可选分类
+- **搜索**：应用名、模块类型、文件名、作者、备注、序号（`133` / `F19` / `Q1` / `S1` / `X1`）都能搜；搜索结果的介绍行同时带类型与来源
+- **按类型区分**：类型（去广告 / 功能增强 / 网络工具 / 签到任务 / 应用解锁 / 面板 / 管理工具）+ 客户端（Surge / Loon / Egern / QuanX）；默认按类型分组，来源不再单独筛选或显示徽标，只在每条模块介绍行首简注「来源 xxx」
 - **一键安装**：按当前客户端生成对应导入链接；QX 规则库选 QuanX 时走 `add-resource` 原生导入，带定时任务的脚本可在 ⇄ 弹层复制定时任务行；Surge 模块可选 Surge / Egern 直接安装；XinG9 按插件实际提供的端安装（Loon 走 nsloon 官方链接、Surge 走 `install-module`、QuanX 走 `add-resource`），未提供的端显示「仅 …」
 - **⇄ 多端转换**：通过 Script-Hub 转成 Surge / Egern / Loon / Stash / Shadowrocket，QX 规则以 `qx-rewrite` 作为转换来源，Surge 模块以 `surge-module` 转 Loon / Stash / Shadowrocket；XinG9 按可用端自动选定 `loon-plugin` / `surge-module` / `qx-rewrite`，另带 `.list` 分流链接的条目可在弹层复制
-- **整包页**：合集、前置依赖、转换器模块
+- **整包页**：合集、前置依赖、转换器模块；平铺展示，来源标注在介绍行
 
 > 转换依赖 Script-Hub：目标 App 需先安装对应模块（页面「整包 / 合集」页有入口）。`script.hub` 是本地拦截的假域名，普通浏览器打不开属于正常现象。QuanX 只能作为转换来源，不能作为目标。加密私有 `.lpx`（没有可读 `#!` 头）无法转换；本库 ikeLee 的全部插件已逐条校验，全部为明文。
 
@@ -69,6 +69,7 @@ parse_qx.py       解析 ZenmoFeiShi/Qx 站点页内嵌 ITEMS（qx.html）
 parse_surge.py    解析 qingr.html / son.json / yfamily.html / hey.tar.gz
 parse_xingjiu.py  解析 XinG9 的 data/plugins.json（xingjiu.json）
 common.py         共享常量与安装 / 转换链接构造
+classify.py       统一模块类型分类规则（去广告 / 功能增强 / 网络工具 / 签到任务 / 应用解锁 / 面板 / 管理工具）
 resolve.py        HEAD 实测上游文件名并生成 rules-urls.json
 rules-urls.json   实测文件名修正表（构建与 CLI 优先使用）
 build.py          生成 index.html / packs.json

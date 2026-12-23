@@ -5,7 +5,10 @@ import html
 import json
 import os
 import re
+from collections import Counter
 
+from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
+                      xingjiu_type)
 from common import (CLIENT_FIELDS, DIR, EXT, REPO_F, REPO_W, apply_url_fix, install_url,
                     json_for_html, js_config, load_url_fix)
 
@@ -20,28 +23,6 @@ qx_rows = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
 surge_rows = json.load(open(os.path.join(BASE, "rules-surge.json"), encoding="utf-8"))
 xing_rows = json.load(open(os.path.join(BASE, "rules-xingjiu.json"), encoding="utf-8"))
 URL_FIX = load_url_fix(BASE)
-fk_sections = []
-for _r in fk_rows:
-    if _r["section"] not in fk_sections:
-        fk_sections.append(_r["section"])
-qx_sections = []
-for _r in qx_rows:
-    if _r["section"] not in qx_sections:
-        qx_sections.append(_r["section"])
-surge_sites = []
-for _r in surge_rows:
-    if _r["site"] not in surge_sites:
-        surge_sites.append(_r["site"])
-x_cats = []
-for _r in xing_rows:
-    if _r["category"] not in x_cats:
-        x_cats.append(_r["category"])
-
-parts = []
-for r in rows:
-    p = r.get("part", "")
-    if p not in parts:
-        parts.append(p)
 
 out = []
 for r in rows:
@@ -54,6 +35,8 @@ for r in rows:
         "file": stem,
         "avail": avail,
         "src": "w",
+        "source": SOURCE_LABELS["w"],
+        "type": wool_type(r),
         "note": "",
     }
     paths = {}
@@ -77,6 +60,8 @@ for r in xing_rows:
         "file": r["stem"],
         "avail": [c for c in ("loon", "surge", "qx") if c in urls],
         "src": "x",
+        "source": SOURCE_LABELS["x"],
+        "type": xingjiu_type(r),
         "note": r.get("desc", ""),
         "slug": r["slug"],
         "author": r.get("author", ""),
@@ -95,6 +80,8 @@ for r in fk_rows:
         "file": r["file"].rsplit(".", 1)[0],
         "avail": ["loon"],
         "src": "f",
+        "source": SOURCE_LABELS["f"],
+        "type": fk_type(r),
         "note": r["note"],
     })
 for r in qx_rows:
@@ -105,6 +92,8 @@ for r in qx_rows:
         "file": r["stem"],
         "avail": ["qx"] if r["raw"] else [],
         "src": "q",
+        "source": SOURCE_LABELS["q"],
+        "type": qx_type(r),
         "note": r["desc"],
         "slug": r["slug"],
         "fileName": r["file"],
@@ -126,6 +115,8 @@ for r in surge_rows:
         "file": r["file"],
         "avail": ["surge", "egern"],
         "src": "s",
+        "source": r["site"],
+        "type": surge_type(r),
         "note": r.get("desc", ""),
         "category": r.get("category", ""),
         "badge": r.get("badge", ""),
@@ -135,6 +126,11 @@ for r in surge_rows:
         if r.get(key):
             rec[key] = r[key]
     out.append(rec)
+
+# 页面只按模块类型区分：rows 按统一类型顺序排列，同类型内保留各来源原有顺序。
+type_rank = {name: i for i, name in enumerate(TYPE_ORDER)}
+out.sort(key=lambda rec: type_rank[rec["type"]])
+used_types = [name for name in TYPE_ORDER if any(rec["type"] == name for rec in out)]
 
 # 整包 / 合集：fmz200
 w = REPO_W
@@ -292,11 +288,7 @@ data = {
         "date": DATE,
         "source": "fmz200/wool_scripts + fkingikelee/fkikelee + ZenmoFeiShi/Qx + Surge 模块库 + XinG9（杏九）",
     },
-    "parts": parts,
-    "fkSections": fk_sections,
-    "qxSections": qx_sections,
-    "surgeSites": surge_sites,
-    "xCats": x_cats,
+    "types": used_types,
     "rows": out,
     "help": help_html,
 }
@@ -355,6 +347,6 @@ if new_readme != readme:
         f.write(new_readme)
 
 print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "surge", len(surge_rows),
-      "xin", len(xing_rows), "total", total, "parts", len(parts),
-      "fkSections", fk_sections, "qxSections", qx_sections, "surgeSites", surge_sites, "xCats", x_cats, "packs", len(packs),
+      "xin", len(xing_rows), "total", total, "packs", len(packs),
+      "types", dict(Counter(rec["type"] for rec in out)),
       "html KB", round(len(page.encode()) / 1024, 1))

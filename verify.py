@@ -7,6 +7,8 @@ import sys
 import urllib.parse
 from collections import Counter
 
+from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
+                      xingjiu_type)
 from common import (CLIENT_FIELDS, DIR, EXT, LABEL, QX_CATS, REPO_HEY, REPO_QX, REPO_W, SON_RAW,
                     SURGE_SITES, TARGETS,
                     apply_url_fix, fk_raw_url, install_url, load_url_fix, qx_install_url)
@@ -276,6 +278,22 @@ def main():
                 errors.append("index.html packs 与 packs.json 不一致")
             if embed_config.get("targets") != TARGETS:
                 errors.append("index.html CONFIG.targets 异常")
+            page_rows = data.get("rows", [])
+            # 统一类型：所有行都有合法 type / source；rows 按 TYPE_ORDER 排列
+            type_rank = {name: i for i, name in enumerate(TYPE_ORDER)}
+            bad_types = [row.get("id") for row in page_rows if row.get("type") not in type_rank]
+            if bad_types:
+                errors.append(f"index.html 存在未知模块类型: {bad_types[:5]}")
+            bad_sources = [row.get("id") for row in page_rows if not row.get("source")]
+            if bad_sources:
+                errors.append(f"index.html 存在缺少来源标注的行: {bad_sources[:5]}")
+            ranks = [type_rank.get(row.get("type"), 999) for row in page_rows]
+            if ranks != sorted(ranks):
+                errors.append("index.html rows 未按统一类型顺序排列")
+            want_types = [name for name in TYPE_ORDER
+                          if any(row.get("type") == name for row in page_rows)]
+            if data.get("types") != want_types:
+                errors.append("index.html types 与 rows 类型不一致或顺序异常")
             # 页面内嵌行必须保留每个客户端的真实路径（个别行 Loon/QuanX 文件名不一致）
             by_id = {r["id"]: r for r in wool}
             for row in data.get("rows", []):
@@ -284,6 +302,9 @@ def main():
                 src_row = by_id.get(row.get("id"))
                 if not src_row:
                     continue
+                if row.get("type") != wool_type(src_row) or row.get("source") != SOURCE_LABELS["w"]:
+                    errors.append(f"index.html wool 类型/来源标注异常: {row.get('name')}")
+                    break
                 fixes = url_fix.get(str(src_row.get("id")), {})
                 for field, client in CLIENT_FIELDS:
                     rel = (row.get("paths") or {}).get(client) or (
@@ -292,8 +313,23 @@ def main():
                     if actual and rel != actual:
                         errors.append(f"index.html 行路径缺失: {row.get('name')} {field}")
                         break
+            fk_by_id = {r["id"]: r for r in fk}
+            page_fk = {row.get("id"): row for row in page_rows if row.get("src") == "f"}
+            if len(page_fk) != len(fk):
+                errors.append("index.html ikeLee 行数与 rules-fk.json 不一致")
+            else:
+                for fid, src_row in fk_by_id.items():
+                    row = page_fk.get(fid)
+                    if not row:
+                        errors.append(f"index.html 缺少 ikeLee 行: {fid}")
+                        break
+                    if (row.get("name") != src_row["name"] or row.get("note", "") != src_row.get("note", "")
+                            or row.get("type") != fk_type(src_row)
+                            or row.get("source") != SOURCE_LABELS["f"]):
+                        errors.append(f"index.html ikeLee 行内容不一致: {fid}")
+                        break
             qx_by_id = {r["id"]: r for r in qx}
-            page_qx = {row.get("id"): row for row in data.get("rows", []) if row.get("src") == "q"}
+            page_qx = {row.get("id"): row for row in page_rows if row.get("src") == "q"}
             if len(page_qx) != len(qx):
                 errors.append("index.html QX 行数与 rules-qx.json 不一致")
             for rid, src_row in qx_by_id.items():
@@ -305,17 +341,13 @@ def main():
                 if (row.get("name") != src_row["name"] or row.get("part") != src_row["section"]
                         or row.get("file") != src_row["stem"] or row.get("raw", "") != src_row["raw"]
                         or row.get("avail") != expect_avail or row.get("tag") != src_row["tag"]
-                        or row.get("task", "") != src_row.get("taskLine", "")):
+                        or row.get("task", "") != src_row.get("taskLine", "")
+                        or row.get("type") != qx_type(src_row)
+                        or row.get("source") != SOURCE_LABELS["q"]):
                     errors.append(f"index.html QX 行内容不一致: {rid}")
                     break
-            want_sections = []
-            for src_row in qx:
-                if src_row["section"] not in want_sections:
-                    want_sections.append(src_row["section"])
-            if data.get("qxSections") != want_sections:
-                errors.append("index.html QX 分类顺序与 JSON 不一致")
             surge_by_id = {r["id"]: r for r in surge}
-            page_surge = {row.get("id"): row for row in data.get("rows", []) if row.get("src") == "s"}
+            page_surge = {row.get("id"): row for row in page_rows if row.get("src") == "s"}
             if len(page_surge) != len(surge):
                 errors.append("index.html Surge 行数与 rules-surge.json 不一致")
             else:
@@ -329,6 +361,7 @@ def main():
                         "file": src_row["file"], "avail": ["surge", "egern"], "src": "s",
                         "note": src_row.get("desc", ""), "category": src_row.get("category", ""),
                         "badge": src_row.get("badge", ""), "raw": src_row["raw"],
+                        "type": surge_type(src_row), "source": src_row["site"],
                     }
                     for key in ("author", "slug", "version", "updated"):
                         if src_row.get(key):
@@ -336,14 +369,8 @@ def main():
                     if any(row.get(k) != v for k, v in expect.items()):
                         errors.append(f"index.html Surge 行内容不一致: {sid}")
                         break
-            want_sites = []
-            for src_row in surge:
-                if src_row["site"] not in want_sites:
-                    want_sites.append(src_row["site"])
-            if data.get("surgeSites") != want_sites:
-                errors.append("index.html Surge 站点顺序与 JSON 不一致")
             xing_by_id = {r["id"]: r for r in xing}
-            page_x = {row.get("id"): row for row in data.get("rows", []) if row.get("src") == "x"}
+            page_x = {row.get("id"): row for row in page_rows if row.get("src") == "x"}
             if len(page_x) != len(xing):
                 errors.append("index.html XinG9 行数与 rules-xingjiu.json 不一致")
             else:
@@ -359,18 +386,13 @@ def main():
                         "src": "x", "note": src_row.get("desc", ""), "slug": src_row["slug"],
                         "author": src_row.get("author", ""), "updated": src_row.get("updated", ""),
                         "category": src_row.get("category", ""), "urls": src_row["urls"],
+                        "type": xingjiu_type(src_row), "source": SOURCE_LABELS["x"],
                     }
                     if src_row.get("list"):
                         expect["list"] = src_row["list"]
                     if any(row.get(k) != v for k, v in expect.items()):
                         errors.append(f"index.html XinG9 行内容不一致: {xid}")
                         break
-            want_xcats = []
-            for src_row in xing:
-                if src_row["category"] not in want_xcats:
-                    want_xcats.append(src_row["category"])
-            if data.get("xCats") != want_xcats:
-                errors.append("index.html XinG9 分类顺序与 JSON 不一致")
     total = len(wool) + len(fk) + len(qx) + len(surge) + len(xing)
     if 'content="%s 条代理规则模块' % format(total, ",") not in page:
         errors.append("页面 og 描述条数未同步")

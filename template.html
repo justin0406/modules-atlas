@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <title>规则快查 · 代理工具模块索引</title>
-<meta name="description" content="fmz200/wool_scripts、ikeLee、ZenmoFeiShi/Qx、XinG9（杏九）、QingRex、Son、yfamily、Hey-sayiwanna 与 Script-Hub 的代理规则模块索引：搜索应用，直接安装或转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
+<meta name="description" content="代理工具模块索引：按模块类型（去广告、功能增强、网络工具、签到任务、应用解锁、面板、管理工具）查找，直接安装或经 Script-Hub 转换到 Surge / Loon / Egern / QuanX / Stash / Shadowrocket。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="规则快查 · 代理工具模块索引">
 <meta property="og:description" content="__TOTAL__ 条代理规则模块，搜索即装，支持 Script-Hub 多端转换。">
@@ -90,22 +90,18 @@ a{color:var(--accent)}
 .filter-title{margin:0 0 9px;font-size:11px;line-height:1;font-weight:700;letter-spacing:.1em;
   text-transform:uppercase;color:var(--faint)}
 .filter-list{display:flex;flex-direction:column;gap:2px}
-.filter-list button{border:0;background:transparent;text-align:left;padding:7px 9px;border-radius:5px;
+.filter-list button{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;
+  border:0;background:transparent;text-align:left;padding:7px 9px;border-radius:5px;
   font-size:13.5px;color:var(--muted);transition:background .12s ease,color .12s ease}
 .filter-list button:hover{background:var(--hover);color:var(--ink)}
 .filter-list button.on{color:var(--ink);font-weight:700;background:var(--hover)}
+.filter-list .n{font-size:11px;font-weight:600;color:var(--faint);font-variant-numeric:tabular-nums;letter-spacing:0}
+.filter-list button.on .n{color:var(--muted)}
 .seg-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .seg{height:34px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--muted);
   font-size:12.5px;font-weight:600;white-space:nowrap;transition:background .12s ease,color .12s ease,border-color .12s ease}
 .seg:hover{border-color:var(--line-strong);color:var(--ink)}
 .seg.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.chips{display:flex;flex-wrap:wrap;gap:4px}
-.chip{height:28px;min-width:30px;padding:0 7px;border:1px solid var(--line);border-radius:4px;
-  background:transparent;color:var(--muted);font-size:11.5px;font-weight:600;white-space:nowrap;
-  transition:background .12s ease,color .12s ease,border-color .12s ease}
-.chip:hover{border-color:var(--line-strong);color:var(--ink)}
-.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-
 /* —— 索引列表 —— */
 .group-head{display:flex;align-items:baseline;gap:8px;margin:28px 0 0;padding:0 4px 7px;
   border-bottom:1px solid var(--line-strong);font-size:13px;line-height:1.2;font-weight:700;
@@ -120,14 +116,8 @@ a{color:var(--accent)}
 .idx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;
   color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
 .entry-main{min-width:0}
-.entry-name{display:flex;align-items:center;gap:7px;min-width:0;font-size:15px;line-height:1.3;font-weight:650;letter-spacing:-.1px}
-.entry-name .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.src{flex:0 0 auto;font-size:9.5px;line-height:1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
-  color:var(--faint);border:1px solid var(--line);border-radius:3px;padding:2px 4px}
-.is-fk .src{color:var(--red);border-color:var(--red)}
-.is-qx .src{color:var(--accent);border-color:var(--accent)}
-.is-s .src{color:var(--ink);border-color:var(--line-strong)}
-.is-x .src{color:var(--accent);border-color:var(--accent);background:var(--mark)}
+.entry-name{min-width:0;font-size:15px;line-height:1.3;font-weight:650;letter-spacing:-.1px}
+.entry-name .nm{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .entry-meta{margin-top:3px;font-size:12px;line-height:1.35;color:var(--muted);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
 .entry-ops{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto}
@@ -231,12 +221,10 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
   .shell{grid-template-columns:minmax(0,1fr);gap:18px;padding:16px 16px 56px}
   .rail{position:static;display:grid;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
   .filter-list{flex-direction:row;flex-wrap:wrap;gap:6px}
-  .filter-list button{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:12.5px}
+  .filter-list button{width:auto;gap:5px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:12.5px}
   .filter-list button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .filter-list button.on .n{color:var(--bg);opacity:.75}
   .seg-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-  .chips::-webkit-scrollbar{display:none}
-  .chip{flex:0 0 auto}
   .article-layout{grid-template-columns:minmax(0,1fr);gap:12px}
   .toc{position:static;padding-bottom:12px;border-bottom:1px solid var(--line)}
   .toc ol{flex-direction:row;flex-wrap:wrap;gap:4px 14px}
@@ -286,7 +274,7 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
       <div class="search" id="search-box">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
         <label class="sr-only" for="q">搜索应用模块</label>
-        <input id="q" type="search" placeholder="应用名 / 文件名 / 备注 / 序号" autocomplete="off" autocapitalize="off" spellcheck="false" title="按 / 聚焦搜索">
+        <input id="q" type="search" placeholder="应用 / 类型 / 文件 / 备注 / 序号" autocomplete="off" autocapitalize="off" spellcheck="false" title="按 / 聚焦搜索">
         <button id="clear" type="button" aria-label="清空搜索">×</button>
       </div>
       <div class="result-stat" aria-live="polite"><b id="count">—</b><span id="hint">条</span></div>
@@ -295,17 +283,10 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
 </header>
 
 <div class="shell" id="layout">
-  <aside class="rail" id="rail" aria-label="筛选与分类">
-    <section class="filter-group" id="srcbar">
-      <h2 class="filter-title">来源</h2>
-      <div class="filter-list">
-        <button type="button" data-src="" class="on" aria-pressed="true">全部</button>
-        <button type="button" data-src="w" aria-pressed="false">fmz200</button>
-        <button type="button" data-src="f" aria-pressed="false">ikeLee</button>
-        <button type="button" data-src="q" aria-pressed="false">QX 规则库</button>
-        <button type="button" data-src="s" aria-pressed="false">Surge 模块</button>
-        <button type="button" data-src="x" aria-pressed="false">XinG9</button>
-      </div>
+  <aside class="rail" id="rail" aria-label="筛选">
+    <section class="filter-group" id="typebar-group">
+      <h2 class="filter-title">类型</h2>
+      <div class="filter-list" id="typebar" role="group" aria-label="模块类型"></div>
     </section>
     <section class="filter-group" id="clientbar">
       <h2 class="filter-title">客户端</h2>
@@ -315,10 +296,6 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
         <button type="button" class="seg" data-client="egern" aria-pressed="false">Egern</button>
         <button type="button" class="seg" data-client="qx" aria-pressed="false">QuanX</button>
       </div>
-    </section>
-    <section class="filter-group" id="chips-group" hidden>
-      <h2 class="filter-title" id="chips-title">分类</h2>
-      <div id="chips" class="chips"></div>
     </section>
   </aside>
   <main id="list" tabindex="-1"></main>
@@ -348,19 +325,17 @@ function lsSet(key, value){
   try{ localStorage.setItem(key, value); }catch(e){}
 }
 
-const storedSrc = lsGet('wool.src', '');
+const storedType = lsGet('wool.type', '');
 const storedClient = lsGet('wool.client', 'surge');
 const state = {
   tab: 'mod',
-  src: ['', 'w', 'f', 'q', 's', 'x'].indexOf(storedSrc) > -1 ? storedSrc : '',
+  type: DATA.types.indexOf(storedType) > -1 ? storedType : '',
   client: ['surge', 'loon', 'egern', 'qx'].indexOf(storedClient) > -1 ? storedClient : 'surge',
-  q: '', part: '', shown: 0, lastGroup: null, groupCounts: {}
+  q: '', shown: 0, lastGroup: null, groupCounts: {}
 };
 
 const listEl = document.getElementById('list');
-const chipsEl = document.getElementById('chips');
-const chipsGroup = document.getElementById('chips-group');
-const chipsTitleEl = document.getElementById('chips-title');
+const typebarEl = document.getElementById('typebar');
 const qEl = document.getElementById('q');
 const clearEl = document.getElementById('clear');
 const countEl = document.getElementById('count');
@@ -441,10 +416,8 @@ function highlight(text, q){
   return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' +
     esc(text.slice(idx + q.length));
 }
-function partLabel(p){
-  if(!p) return '';
-  if(p === 'part!!') return '!!';
-  return p.indexOf('part') === 0 ? p.slice(4) : p;
+function packSource(p){
+  return p.src === 'f' ? 'ikeLee' : p.src === 'sh' ? 'Script-Hub' : 'fmz200';
 }
 function score(r, q){
   const n = r.name.toLowerCase(), f = r.file.toLowerCase();
@@ -460,18 +433,14 @@ function score(r, q){
 function filtered(){
   const q = state.q.trim().toLowerCase();
   const arr = DATA.rows.filter(r => {
-    if(state.src === 'w' && r.src !== 'w') return false;
-    if(state.src === 'f' && r.src !== 'f') return false;
-    if(state.src === 'q' && r.src !== 'q') return false;
-    if(state.src === 's' && r.src !== 's') return false;
-    if(state.src === 'x' && r.src !== 'x') return false;
-    if(state.part && r.part !== state.part) return false;
+    if(state.type && r.type !== state.type) return false;
     if(!q) return true;
     return String(r.id).toLowerCase() === q || r.name.toLowerCase().indexOf(q) > -1 ||
       r.file.toLowerCase().indexOf(q) > -1 || (r.note || '').toLowerCase().indexOf(q) > -1 ||
       (r.tag || '').toLowerCase().indexOf(q) > -1 || (r.slug || '').toLowerCase().indexOf(q) > -1 ||
       (r.fileName || '').toLowerCase().indexOf(q) > -1 || (r.category || '').toLowerCase().indexOf(q) > -1 ||
-      (r.author || '').toLowerCase().indexOf(q) > -1 || r.part.toLowerCase() === q;
+      (r.author || '').toLowerCase().indexOf(q) > -1 || (r.type || '').toLowerCase().indexOf(q) > -1 ||
+      (r.source || '').toLowerCase().indexOf(q) > -1 || r.part.toLowerCase() === q;
   });
   if(q) arr.sort((a, b) => score(a, q) - score(b, q));
   return arr;
@@ -480,23 +449,15 @@ function packMatches(){
   const q = state.q.trim().toLowerCase();
   if(!q) return [];
   return PACKS.filter(p => (!p.c || p.c.indexOf(state.client) > -1) &&
-    (p.name + ' ' + (p.note || '')).toLowerCase().indexOf(q) > -1);
+    (packSource(p) + ' ' + p.name + ' ' + (p.note || '')).toLowerCase().indexOf(q) > -1);
 }
-function chipList(){
-  if(state.src === 'w') return DATA.parts.map(p => [p, partLabel(p)]);
-  if(state.src === 'f') return DATA.fkSections.map(s => [s, s]);
-  if(state.src === 'q') return DATA.qxSections.map(s => [s, s]);
-  if(state.src === 's') return DATA.surgeSites.map(s => [s, s]);
-  if(state.src === 'x') return DATA.xCats.map(s => [s, s]);
-  return [];
-}
-function buildChips(){
-  const chips = chipList();
-  if(!chips.length){ chipsEl.innerHTML = ''; chipsGroup.hidden = true; return; }
-  chipsGroup.hidden = false;
-  chipsEl.innerHTML = [['', '全部'], ...chips].map(([p, label]) =>
-    '<button type="button" class="chip' + (state.part === p ? ' on' : '') + '" data-part="' + esc(p) +
-    '" aria-pressed="' + (state.part === p ? 'true' : 'false') + '">' + esc(label) + '</button>'
+function buildTypebar(){
+  const counts = {};
+  for(const r of DATA.rows) counts[r.type] = (counts[r.type] || 0) + 1;
+  const items = [['', '全部', DATA.rows.length], ...DATA.types.map(t => [t, t, counts[t] || 0])];
+  typebarEl.innerHTML = items.map(([t, label, n]) =>
+    '<button type="button" data-type="' + esc(t) + '" aria-pressed="false"><span>' + esc(label) +
+    '</span><span class="n">' + Number(n).toLocaleString() + '</span></button>'
   ).join('');
 }
 function groupHeadHTML(label, count){
@@ -507,11 +468,12 @@ function updateCount(n, unit){
   hintEl.textContent = unit;
 }
 function packHitsHTML(hits){
+  const q = state.q.trim();
   return groupHeadHTML('相关整包', hits.length) +
     '<ul class="entries pack-hits">' + hits.map(p => '<li class="entry">' +
       '<span class="idx">包</span>' +
-      '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(p.name, state.q.trim()) + '</span></div>' +
-      '<div class="entry-meta">' + esc(p.note || '') + '</div></div>' +
+      '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(p.name, q) + '</span></div>' +
+      '<div class="entry-meta">' + esc(['来源 ' + packSource(p), p.note].filter(Boolean).join(' · ')) + '</div></div>' +
       '<div class="entry-ops"><a class="go" href="' + esc(p.install || p.raw) + '" target="_blank" rel="noopener">' +
       (p.install ? '导入' : '打开') + '</a></div></li>').join('') + '</ul>';
 }
@@ -525,16 +487,18 @@ function rowHTML(r){
   const c = fk ? 'loon' : (usable ? state.client : firstAvail(r));
   const only = usable ? '' : CONFIG.order.filter(x => has(r, x)).map(x => NAME[x]).join('/');
   const alt = fk && state.client !== 'loon';
-  let meta;
-  if(fk) meta = r.part + (r.note ? ' · ' + r.note : '');
-  else if(qx){
-    meta = [r.part, r.schedule, r.note].filter(Boolean).join(' · ');
-  } else if(sg){
-    meta = [r.category, r.author, r.note].filter(Boolean).join(' · ');
-  } else if(xg){
-    meta = [r.category, r.author, r.updated, r.note].filter(Boolean).join(' · ');
-  } else meta = r.part + ' · ' + r.file;
   const q = state.q.trim();
+  const prefix = q ? [r.type] : [];
+  const src = '来源 ' + (r.source || '');
+  let meta;
+  if(fk) meta = [...prefix, src, r.note].filter(Boolean).join(' · ');
+  else if(qx){
+    meta = [...prefix, src, r.schedule, r.note].filter(Boolean).join(' · ');
+  } else if(sg){
+    meta = [...prefix, src, r.author, r.note].filter(Boolean).join(' · ');
+  } else if(xg){
+    meta = [...prefix, src, r.author, r.updated, r.note].filter(Boolean).join(' · ');
+  } else meta = [...prefix, src, r.file].filter(Boolean).join(' · ');
   let action;
   if(taskOnly){
     action = '<button type="button" class="go ghost" data-copy="' + esc(r.task || '') + '">复制任务</button>';
@@ -545,10 +509,10 @@ function rowHTML(r){
       '" target="_blank" rel="noopener">' + (alt ? 'Loon' : '安装') + '</a>';
   }
   const canConv = !qx || !!r.raw;
-  return '<li class="entry' + (fk ? ' is-fk' : qx ? ' is-qx' : sg ? ' is-s' : xg ? ' is-x' : '') + '">' +
+  return '<li class="entry">' +
     '<span class="idx">' + esc(fk || qx || sg || xg ? r.id : '#' + r.id) + '</span>' +
     '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(r.name, q) + '</span>' +
-    '<span class="src">' + (fk ? 'ike' : qx ? 'qx' : sg ? (r.badge || 'srg') : xg ? 'XG' : 'fmz') + '</span></div>' +
+    '</div>' +
     '<div class="entry-meta" title="' + esc(meta) + '">' + esc(meta) + '</div></div>' +
     '<div class="entry-ops">' + action +
     (canConv ? '<button type="button" class="icon-btn" data-conv="' + esc(r.id) + '" aria-label="转换 ' + esc(r.name) +
@@ -563,7 +527,7 @@ function render(reset = true){
     state.groupCounts = {};
     if(!q){
       for(const r of current){
-        const key = r.src + '\u0000' + r.part;
+        const key = r.type;
         state.groupCounts[key] = (state.groupCounts[key] || 0) + 1;
       }
     }
@@ -592,11 +556,11 @@ function render(reset = true){
     const slice = current.slice(state.shown, state.shown + PAGE_SIZE);
     let openKey = null;
     for(const r of slice){
-      const key = r.src + '\u0000' + r.part;
+      const key = r.type;
       if(key !== openKey){
         if(openKey !== null) html += '</ul>';
         if(key !== state.lastGroup){
-          html += groupHeadHTML(partLabel(r.part), state.groupCounts[key] || 0);
+          html += groupHeadHTML(r.type, state.groupCounts[key] || 0);
           state.lastGroup = key;
         }
         html += '<ul class="entries">';
@@ -621,7 +585,7 @@ let current = [];
 
 function packHTML(p){
   const clients = (p.c || []).map(c => NAME[c]).join(' / ');
-  const meta = (clients ? clients : '') + (p.note ? (clients ? ' · ' : '') + p.note : '');
+  const meta = ['来源 ' + packSource(p), clients, p.note].filter(Boolean).join(' · ');
   return '<li class="pack-row"><div class="pack-main">' +
     '<div class="pack-name">' + highlight(p.name, '') + '</div>' +
     '<div class="pack-meta">' + esc(meta) + '</div></div>' +
@@ -632,16 +596,7 @@ function packHTML(p){
     '</div></li>';
 }
 function renderPacks(){
-  const defs = [
-    {label: 'fmz200', test: p => !p.src},
-    {label: 'ikeLee', test: p => p.src === 'f'},
-    {label: 'Script-Hub', test: p => p.src === 'sh'}
-  ];
-  listEl.innerHTML = defs.map(d => {
-    const arr = PACKS.filter(d.test);
-    if(!arr.length) return '';
-    return groupHeadHTML(d.label, arr.length) + '<ul class="pack-list">' + arr.map(packHTML).join('') + '</ul>';
-  }).join('');
+  listEl.innerHTML = '<ul class="pack-list">' + PACKS.map(packHTML).join('') + '</ul>';
   updateCount(PACKS.length, '项');
 }
 function renderHelp(){
@@ -689,7 +644,7 @@ function openConv(id){
   if(!r) return;
   const list = targetsFor(r);
   const c = srcClient(r);
-  const srcLabel = isFk(r) ? 'ikeLee Loon 插件' : (isX(r) ? 'XinG9 · ' : '') + NAME[c] + ' 模块';
+  const srcLabel = NAME[c] + ' 模块';
   const conv = list.length ? shURL(r, list[0]) : '';
   const raw = rawURL(r, c);
   sheet.innerHTML = '<div class="sheet-body">' +
@@ -718,14 +673,13 @@ function renderAll(){
   layoutEl.classList.toggle('no-rail', !mod);
   railEl.hidden = !mod;
   searchBoxEl.hidden = !mod;
-  document.getElementById('clientbar').hidden = state.src === 'f';
   document.querySelectorAll('.view-tabs button').forEach(b => {
     const on = b.dataset.tab === state.tab;
     b.classList.toggle('on', on);
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
-  document.querySelectorAll('#srcbar button').forEach(b => {
-    const on = (b.dataset.src || '') === state.src;
+  typebarEl.querySelectorAll('button[data-type]').forEach(b => {
+    const on = (b.dataset.type || '') === state.type;
     b.classList.toggle('on', on);
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
@@ -734,8 +688,6 @@ function renderAll(){
     b.classList.toggle('on', on);
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
-  buildChips();
-  chipsTitleEl.textContent = state.src === 's' ? '站点' : '分类';
   if(mod) render(true);
   else if(state.tab === 'pack') renderPacks();
   else renderHelp();
@@ -746,12 +698,13 @@ document.querySelectorAll('.view-tabs button').forEach(b => b.addEventListener('
   renderAll();
   window.scrollTo({top: 0});
 }));
-document.querySelectorAll('#srcbar button').forEach(b => b.addEventListener('click', () => {
-  state.src = b.dataset.src || '';
-  state.part = '';
-  lsSet('wool.src', state.src);
+typebarEl.addEventListener('click', e => {
+  const btn = e.target.closest('button[data-type]');
+  if(!btn) return;
+  state.type = btn.dataset.type || '';
+  lsSet('wool.type', state.type);
   renderAll();
-}));
+});
 document.querySelectorAll('.seg').forEach(b => b.addEventListener('click', () => {
   state.client = b.dataset.client;
   lsSet('wool.client', state.client);
@@ -775,17 +728,6 @@ function clearSearch(){
   qEl.focus();
 }
 clearEl.addEventListener('click', clearSearch);
-chipsEl.addEventListener('click', e => {
-  const chip = e.target.closest('.chip');
-  if(!chip) return;
-  state.part = chip.dataset.part || '';
-  chipsEl.querySelectorAll('.chip').forEach(x => {
-    const on = x === chip;
-    x.classList.toggle('on', on);
-    x.setAttribute('aria-pressed', on ? 'true' : 'false');
-  });
-  render(true);
-});
 listEl.addEventListener('click', e => {
   const cv = e.target.closest('[data-conv]');
   if(cv){ openConv(cv.dataset.conv); return; }
@@ -811,6 +753,7 @@ document.addEventListener('keydown', e => {
   e.preventDefault();
   qEl.focus();
 });
+buildTypebar();
 renderAll();
 </script>
 </body>
