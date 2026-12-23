@@ -621,26 +621,46 @@
  },
  {
   "id": "Q32",
+  "slug": "teld",
+  "name": "特来电签到",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "特来电小程序每日签到，自动获取并刷新登录态（20 分钟访问令牌自动续期）；只签已在小程序开始打卡的奖品，未开始打卡时通知可选奖品（进入特来电小程序「我的 → 签到」一次即可捕获）",
+  "tag": "特来电签到",
+  "file": "teld.js",
+  "stem": "teld",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/teld.snippet?v=1.0.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fteld.snippet%3Fv%3D1.0.0%2C%20tag%3D%E7%89%B9%E6%9D%A5%E7%94%B5%E7%AD%BE%E5%88%B0%22%5D%7D",
+  "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/teld.js?v=1.0.0, tag=特来电签到与CK刷新, enabled=true",
+  "schedule": "每天 08:25",
+  "update": "2026-12-24",
+  "version": "1.0.0",
+  "ruleCount": 1,
+  "hostCount": 2
+ },
+ {
+  "id": "Q33",
   "slug": "cmcc-sign",
   "name": "中国移动签到",
   "cat": "sign",
   "section": "签到任务",
   "kind": "script",
-  "desc": "中国移动 App 签到有礼每日自动签到并领取累计任务奖励，自动获取与刷新 App CK（打开中国移动 App → 我的 → 签到有礼 进入签到页一次即可捕获）",
+  "desc": "中国移动 App 签到有礼每日先用已保存的 CK 签到，只有 CK 失效时才刷新并重试，自动领取累计任务奖励（打开中国移动 App → 我的 → 签到有礼 进入签到页一次即可捕获）",
   "tag": "中国移动签到",
   "file": "cmcc_sign.js",
   "stem": "cmcc-sign",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/cmcc-sign.snippet?v=1.0.0",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fcmcc-sign.snippet%3Fv%3D1.0.0%2C%20tag%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E7%AD%BE%E5%88%B0%22%5D%7D",
-  "taskLine": "5 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.0, tag=中国移动签到, enabled=true",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/cmcc-sign.snippet?v=1.0.1",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fcmcc-sign.snippet%3Fv%3D1.0.1%2C%20tag%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E7%AD%BE%E5%88%B0%22%5D%7D",
+  "taskLine": "5 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.1, tag=中国移动签到, enabled=true",
   "schedule": "每天 08:05",
   "update": "2026-12-23",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "ruleCount": 6,
   "hostCount": 2
  },
  {
-  "id": "Q33",
+  "id": "Q34",
   "slug": "wetalk",
   "name": "WeTalk 签到与视频奖励",
   "cat": "sign",
@@ -660,7 +680,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q34",
+  "id": "Q35",
   "slug": "t3cx",
   "name": "T3打车 签到与福气任务",
   "cat": "sign",
@@ -680,7 +700,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q35",
+  "id": "Q36",
   "slug": "pingme",
   "name": "PingMe 签到+视频奖励",
   "cat": "sign",
@@ -700,7 +720,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q36",
+  "id": "Q37",
   "slug": "midea",
   "name": "美的服务签到",
   "cat": "sign",
@@ -720,7 +740,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q37",
+  "id": "Q38",
   "slug": "ymxk",
   "name": "悦马星空 签到",
   "cat": "sign",
@@ -740,7 +760,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q38",
+  "id": "Q39",
   "slug": "pdddk",
   "name": "拼多多打卡（自动获取 CK）",
   "cat": "sign",
@@ -760,7 +780,7 @@
   "hostCount": 3
  },
  {
-  "id": "Q39",
+  "id": "Q40",
   "slug": "qqmusic",
   "name": "QQ音乐 签到与金币领奖",
   "cat": "sign",
@@ -780,7 +800,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q40",
+  "id": "Q41",
   "slug": "wxnwhchd",
   "name": "皖小能/芜湖充换电 签到",
   "cat": "sign",
@@ -800,7 +820,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q41",
+  "id": "Q42",
   "slug": "wytc",
   "name": "芜优停车 签到与积分任务",
   "cat": "sign",
@@ -820,7 +840,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q42",
+  "id": "Q43",
   "slug": "laoniangjiu",
   "name": "老娘舅中式快餐 签到与积分商城",
   "cat": "sign",
@@ -840,7 +860,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q43",
+  "id": "Q44",
   "slug": "guoquan",
   "name": "锅圈食汇 签到与积分任务",
   "cat": "sign",
@@ -860,7 +880,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q44",
+  "id": "Q45",
   "slug": "xxcd",
   "name": "星星充电 签到与任务",
   "cat": "sign",
@@ -880,7 +900,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q45",
+  "id": "Q46",
   "slug": "laichong",
   "name": "莱充 签到与视频任务",
   "cat": "sign",
@@ -900,7 +920,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q46",
+  "id": "Q47",
   "slug": "nio",
   "name": "蔚来 签到与惊喜商城",
   "cat": "sign",
@@ -920,7 +940,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q47",
+  "id": "Q48",
   "slug": "hongze",
   "name": "洪泽论坛 签到（多账号）",
   "cat": "sign",
@@ -940,7 +960,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q48",
+  "id": "Q49",
   "slug": "calshot",
   "name": "CalShot 每日打卡",
   "cat": "sign",
@@ -960,7 +980,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q49",
+  "id": "Q50",
   "slug": "mixc",
   "name": "一点万象 签到",
   "cat": "sign",
@@ -980,7 +1000,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q50",
+  "id": "Q51",
   "slug": "nodeseek",
   "name": "NS论坛 签到",
   "cat": "sign",
@@ -1000,7 +1020,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q51",
+  "id": "Q52",
   "slug": "lbx",
   "name": "老百姓大药房 签到",
   "cat": "sign",
@@ -1020,7 +1040,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q52",
+  "id": "Q53",
   "slug": "suileyoo",
   "name": "随乐游 签到",
   "cat": "sign",
@@ -1040,27 +1060,27 @@
   "hostCount": 1
  },
  {
-  "id": "Q53",
+  "id": "Q54",
   "slug": "youtube",
   "name": "YouTube 自动增强",
   "cat": "tool",
   "section": "视频与工具",
   "kind": "snippet",
-  "desc": "去广告、自动最高画质、Shorts 与首页推荐过滤；原生简体字幕与 AI 字幕翻译（百度优先 / GLM 兜底、后台补全长字幕、缓存断点续翻；需按详情添加每分钟后台任务）",
+  "desc": "去广告、自动最高画质、Shorts 与首页推荐过滤、原生简体字幕与独立翻译",
   "tag": "YouTube 自动增强",
   "file": "Youtube.snippet",
   "stem": "Youtube",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Youtube.snippet?v=1.2.0",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FYoutube.snippet%3Fv%3D1.2.0%2C%20tag%3DYouTube%20%E8%87%AA%E5%8A%A8%E5%A2%9E%E5%BC%BA%22%5D%7D",
-  "taskLine": "* * * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/yt-caption-worker.js?v=1.0.0, tag=YouTube字幕后台翻译, enabled=true",
-  "schedule": "每分钟自动补全未翻字幕",
-  "update": "2026-12-23",
-  "version": "1.2.0",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Youtube.snippet",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FYoutube.snippet%2C%20tag%3DYouTube%20%E8%87%AA%E5%8A%A8%E5%A2%9E%E5%BC%BA%22%5D%7D",
+  "taskLine": "",
+  "schedule": "",
+  "update": "2026-12-16",
+  "version": "",
   "ruleCount": 13,
   "hostCount": 5
  },
  {
-  "id": "Q54",
+  "id": "Q55",
   "slug": "bilibili-rank",
   "name": "B站星榜热播通知",
   "cat": "tool",
