@@ -6,7 +6,7 @@
   "cat": "ad",
   "section": "去广告净化",
   "kind": "snippet",
-  "desc": "黑料网 2026-12 改版适配：关闭 SSP 广告层与广告 SDK、清空 PGX 信息流与详情页广告、关闭底部弹窗和首页广告弹窗、隐藏「添加到主屏幕」横幅、清空播放器前贴/后贴与暂停广告、屏蔽统计埋点，弹窗与广告位不再占用版面",
+  "desc": "黑料网净化：关闭 SSP 广告层与广告 SDK、清空 PGX 广告位、关闭底部/首页弹窗与双旦活动浮窗、清空播放器前后贴与暂停广告，去除底部 FAQ/官方入口文案及文章页官网入口推荐块",
   "tag": "黑料不打烊净化",
   "file": "hlwxx_remove_ads.snippet",
   "stem": "hlwxx_remove_ads",
@@ -14,7 +14,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fhlwxx_remove_ads.snippet%2C%20tag%3D%E9%BB%91%E6%96%99%E4%B8%8D%E6%89%93%E7%83%8A%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-12-22",
+  "update": "2026-12-24",
   "version": "",
   "ruleCount": 19,
   "hostCount": 20
@@ -621,6 +621,26 @@
  },
  {
   "id": "Q32",
+  "slug": "mlnb",
+  "name": "茉莉奶白",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "茉莉奶白小程序每日自动签到，天数阶梯奖励随签到自动发放并核对今日已领记录与下一档进度；活动 ID 按月自动获取，跨月不失效；自动捕获并刷新登录态，定时校验 CK、发现新 token 自动切换（打开茉莉奶白小程序一次即可自动获取或恢复 CK）",
+  "tag": "茉莉奶白",
+  "file": "mlnb.js",
+  "stem": "mlnb",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/mlnb.snippet?v=1.0.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmlnb.snippet%3Fv%3D1.0.0%2C%20tag%3D%E8%8C%89%E8%8E%89%E5%A5%B6%E7%99%BD%22%5D%7D",
+  "taskLine": "25 8,12,20 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mlnb.js?v=1.0.0, tag=茉莉奶白, enabled=true",
+  "schedule": "每天 08:25、12:25、20:25",
+  "update": "2026-12-25",
+  "version": "1.0.0",
+  "ruleCount": 2,
+  "hostCount": 1
+ },
+ {
+  "id": "Q33",
   "slug": "teld",
   "name": "特来电签到",
   "cat": "sign",
@@ -640,7 +660,27 @@
   "hostCount": 2
  },
  {
-  "id": "Q33",
+  "id": "Q34",
+  "slug": "alittle",
+  "name": "一点点奶茶签到",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "一点点奶茶（alittleTea+）小程序每日签到与连签天数奖励核对、自动补签（默认开启，仅消耗已有次数、不自动下单）、订阅保持50积分自动领取与分享积分任务（每周上限100积分），自动捕获并用 openid+unionid 自动刷新 CK（无需 wx.login code）；支持配置首次自动补全资料参数",
+  "tag": "一点点奶茶签到",
+  "file": "alittle_sign.js",
+  "stem": "alittle",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/alittle.snippet?v=1.0.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Falittle.snippet%3Fv%3D1.0.0%2C%20tag%3D%E4%B8%80%E7%82%B9%E7%82%B9%E5%A5%B6%E8%8C%B6%E7%AD%BE%E5%88%B0%22%5D%7D",
+  "taskLine": "38 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/alittle_sign.js?v=1.0.0, tag=一点点奶茶签到, enabled=true",
+  "schedule": "每天 08:38",
+  "update": "2026-12-24",
+  "version": "1.0.0",
+  "ruleCount": 1,
+  "hostCount": 1
+ },
+ {
+  "id": "Q35",
   "slug": "cmcc-sign",
   "name": "中国移动签到",
   "cat": "sign",
@@ -660,7 +700,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q34",
+  "id": "Q36",
   "slug": "wetalk",
   "name": "WeTalk 签到与视频奖励",
   "cat": "sign",
@@ -680,7 +720,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q35",
+  "id": "Q37",
   "slug": "t3cx",
   "name": "T3打车 签到与福气任务",
   "cat": "sign",
@@ -700,7 +740,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q36",
+  "id": "Q38",
   "slug": "pingme",
   "name": "PingMe 签到+视频奖励",
   "cat": "sign",
@@ -720,7 +760,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q37",
+  "id": "Q39",
   "slug": "midea",
   "name": "美的服务签到",
   "cat": "sign",
@@ -740,7 +780,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q38",
+  "id": "Q40",
   "slug": "ymxk",
   "name": "悦马星空 签到",
   "cat": "sign",
@@ -760,7 +800,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q39",
+  "id": "Q41",
   "slug": "pdddk",
   "name": "拼多多打卡（自动获取 CK）",
   "cat": "sign",
@@ -780,7 +820,7 @@
   "hostCount": 3
  },
  {
-  "id": "Q40",
+  "id": "Q42",
   "slug": "qqmusic",
   "name": "QQ音乐 签到与金币领奖",
   "cat": "sign",
@@ -800,7 +840,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q41",
+  "id": "Q43",
   "slug": "wxnwhchd",
   "name": "皖小能/芜湖充换电 签到",
   "cat": "sign",
@@ -820,7 +860,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q42",
+  "id": "Q44",
   "slug": "wytc",
   "name": "芜优停车 签到与积分任务",
   "cat": "sign",
@@ -840,7 +880,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q43",
+  "id": "Q45",
   "slug": "laoniangjiu",
   "name": "老娘舅中式快餐 签到与积分商城",
   "cat": "sign",
@@ -860,7 +900,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q44",
+  "id": "Q46",
   "slug": "guoquan",
   "name": "锅圈食汇 签到与积分任务",
   "cat": "sign",
@@ -880,7 +920,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q45",
+  "id": "Q47",
   "slug": "xxcd",
   "name": "星星充电 签到与任务",
   "cat": "sign",
@@ -900,7 +940,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q46",
+  "id": "Q48",
   "slug": "laichong",
   "name": "莱充 签到与视频任务",
   "cat": "sign",
@@ -920,7 +960,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q47",
+  "id": "Q49",
   "slug": "nio",
   "name": "蔚来 签到与惊喜商城",
   "cat": "sign",
@@ -940,7 +980,7 @@
   "hostCount": 2
  },
  {
-  "id": "Q48",
+  "id": "Q50",
   "slug": "hongze",
   "name": "洪泽论坛 签到（多账号）",
   "cat": "sign",
@@ -960,7 +1000,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q49",
+  "id": "Q51",
   "slug": "calshot",
   "name": "CalShot 每日打卡",
   "cat": "sign",
@@ -980,7 +1020,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q50",
+  "id": "Q52",
   "slug": "mixc",
   "name": "一点万象 签到",
   "cat": "sign",
@@ -1000,7 +1040,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q51",
+  "id": "Q53",
   "slug": "nodeseek",
   "name": "NS论坛 签到",
   "cat": "sign",
@@ -1020,7 +1060,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q52",
+  "id": "Q54",
   "slug": "lbx",
   "name": "老百姓大药房 签到",
   "cat": "sign",
@@ -1040,7 +1080,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q53",
+  "id": "Q55",
   "slug": "suileyoo",
   "name": "随乐游 签到",
   "cat": "sign",
@@ -1060,7 +1100,7 @@
   "hostCount": 1
  },
  {
-  "id": "Q54",
+  "id": "Q56",
   "slug": "youtube",
   "name": "YouTube 自动增强",
   "cat": "tool",
@@ -1080,7 +1120,7 @@
   "hostCount": 5
  },
  {
-  "id": "Q55",
+  "id": "Q57",
   "slug": "bilibili-rank",
   "name": "B站星榜热播通知",
   "cat": "tool",

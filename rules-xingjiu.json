@@ -1,6 +1,20 @@
 [
  {
   "id": "X1",
+  "slug": "1688",
+  "name": "阿里巴巴去广告",
+  "stem": "1688",
+  "category": "去广告",
+  "desc": "移除开屏广告、弹窗广告、首页与搜索P4P推广广告、大促横幅广告、埋点上报以及消息/采购车/商详看了又看/订单/我的页全部底部推荐瀑布流 支持自定义首页顶栏与分类频道、新人专享卡片、信息流你可能喜欢的、搜索框热词/发现/热搜榜、我的页限时福利及找工厂/工业品顶部卡片",
+  "author": "杏九",
+  "updated": "2026-12-24",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/1688/main/1688.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/1688/main/1688.sgmodule"
+  }
+ },
+ {
+  "id": "X2",
   "slug": "PizzaHut",
   "name": "必胜客去广告",
   "stem": "PizzaHut",
@@ -15,7 +29,7 @@
   }
  },
  {
-  "id": "X2",
+  "id": "X3",
   "slug": "Damai",
   "name": "大麦去广告",
   "stem": "Damai",
@@ -28,7 +42,7 @@
   }
  },
  {
-  "id": "X3",
+  "id": "X4",
   "slug": "Dianping",
   "name": "大众点评去广告",
   "stem": "Dianping",
@@ -41,7 +55,7 @@
   }
  },
  {
-  "id": "X4",
+  "id": "X5",
   "slug": "Poizon",
   "name": "得物去广告",
   "stem": "Poizon",
@@ -54,7 +68,7 @@
   }
  },
  {
-  "id": "X5",
+  "id": "X6",
   "slug": "Fliggy",
   "name": "飞猪去广告",
   "stem": "Fliggy",
@@ -67,7 +81,7 @@
   }
  },
  {
-  "id": "X6",
+  "id": "X7",
   "slug": "foodpanda",
   "name": "foodpanda去广告",
   "stem": "foodpanda",
@@ -80,7 +94,7 @@
   }
  },
  {
-  "id": "X7",
+  "id": "X8",
   "slug": "Haidilao",
   "name": "海底捞去广告",
   "stem": "Haidilao",
@@ -93,7 +107,7 @@
   }
  },
  {
-  "id": "X8",
+  "id": "X9",
   "slug": "Umetrip",
   "name": "航旅纵横去广告",
   "stem": "umetrip",
@@ -106,7 +120,7 @@
   }
  },
  {
-  "id": "X9",
+  "id": "X10",
   "slug": "Freshippo",
   "name": "盒马去广告",
   "stem": "Freshippo",
@@ -121,7 +135,7 @@
   }
  },
  {
-  "id": "X10",
+  "id": "X11",
   "slug": "H-Would-Group",
   "name": "华住会去广告",
   "stem": "H Would Group",
@@ -136,7 +150,7 @@
   }
  },
  {
-  "id": "X11",
+  "id": "X12",
   "slug": "Jin-Jiang-Hotels",
   "name": "锦江荟去广告",
   "stem": "Jin Jiang Hotels",
@@ -151,7 +165,7 @@
   }
  },
  {
-  "id": "X12",
+  "id": "X13",
   "slug": "KFC",
   "name": "肯德基去广告",
   "stem": "KFC",
@@ -166,7 +180,7 @@
   }
  },
  {
-  "id": "X13",
+  "id": "X14",
   "slug": "McDonalds",
   "name": "麦当劳去广告",
   "stem": "McDonalds",
@@ -179,7 +193,7 @@
   }
  },
  {
-  "id": "X14",
+  "id": "X15",
   "slug": "Maoyan",
   "name": "猫眼去广告",
   "stem": "Maoyan",
@@ -195,7 +209,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.list"
  },
  {
-  "id": "X15",
+  "id": "X16",
   "slug": "Paijitang",
   "name": "拍机堂去广告",
   "stem": "Paijitang",
@@ -208,7 +222,7 @@
   }
  },
  {
-  "id": "X16",
+  "id": "X17",
   "slug": "LuckinCoffee",
   "name": "瑞幸咖啡去广告",
   "stem": "LuckinCoffee",
@@ -224,7 +238,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.list"
  },
  {
-  "id": "X17",
+  "id": "X18",
   "slug": "SamsClub",
   "name": "山姆去广告",
   "stem": "SamsClub",
@@ -237,7 +251,7 @@
   }
  },
  {
-  "id": "X18",
+  "id": "X19",
   "slug": "Taobao",
   "name": "淘宝去广告",
   "stem": "Taobao",
@@ -251,7 +265,7 @@
   }
  },
  {
-  "id": "X19",
+  "id": "X20",
   "slug": "Tmall",
   "name": "天猫去广告",
   "stem": "Tmall",
@@ -264,7 +278,7 @@
   }
  },
  {
-  "id": "X20",
+  "id": "X21",
   "slug": "Meruki",
   "name": "挖煤姬去广告",
   "stem": "Meruki",
@@ -277,7 +291,7 @@
   }
  },
  {
-  "id": "X21",
+  "id": "X22",
   "slug": "Walmart",
   "name": "沃尔玛去广告",
   "stem": "Walmart",
@@ -290,7 +304,7 @@
   }
  },
  {
-  "id": "X22",
+  "id": "X23",
   "slug": "Hilton",
   "name": "希尔顿荣誉客会去广告",
   "stem": "Hilton",
@@ -305,7 +319,7 @@
   }
  },
  {
-  "id": "X23",
+  "id": "X24",
   "slug": "Starbucks",
   "name": "星巴克中国去广告",
   "stem": "Starbucks",
@@ -318,7 +332,7 @@
   }
  },
  {
-  "id": "X24",
+  "id": "X25",
   "slug": "Atour",
   "name": "亚朵去广告",
   "stem": "Atour",
@@ -333,7 +347,7 @@
   }
  },
  {
-  "id": "X25",
+  "id": "X26",
   "slug": "Youku",
   "name": "优酷去广告",
   "stem": "Youku",
@@ -347,7 +361,7 @@
   }
  },
  {
-  "id": "X26",
+  "id": "X27",
   "slug": "Zhihu",
   "name": "知乎去广告",
   "stem": "Zhihu",
@@ -362,7 +376,7 @@
   }
  },
  {
-  "id": "X27",
+  "id": "X28",
   "slug": "3HK",
   "name": "3HK去广告",
   "stem": "3HK",
