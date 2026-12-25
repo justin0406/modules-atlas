@@ -30,6 +30,20 @@
  },
  {
   "id": "X3",
+  "slug": "Cainiao",
+  "name": "菜鸟去广告",
+  "stem": "Cainiao",
+  "category": "去广告",
+  "desc": "已同步适配微信/支付宝小程序（菜鸟、菜鸟裹裹寄件、菜鸟集运、菜鸟驿站）；移除开屏广告、穿山甲/优量汇广告、首页信息流广告瀑布流、首页/寄件/同城闪送/裹酱全屏弹窗、首页营销图标与活动卡片、我的页推广模块、搜索页推荐卡片、寄件页横幅/悬浮挂件/AI入口/营销角标与订单列表推广",
+  "author": "杏九",
+  "updated": "2026-12-25",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/Cainiao/main/Cainiao.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/Cainiao/main/Cainiao.sgmodule"
+  }
+ },
+ {
+  "id": "X4",
   "slug": "Damai",
   "name": "大麦去广告",
   "stem": "Damai",
@@ -42,7 +56,22 @@
   }
  },
  {
-  "id": "X4",
+  "id": "X5",
+  "slug": "RT-MART",
+  "name": "大润发优鲜去广告",
+  "stem": "RT-MART",
+  "category": "去广告",
+  "desc": "移除弹窗广告 移除首页悬浮球/底部横条/低价风暴/爆款限时抢/发哥厨房等营销楼层、首页瀑布流广告插卡、全部搜索框轮播词/搜索发现/榜单/大家都在搜/结果页广告与热卖榜插卡、全部分类页顶部推广横幅、会员中心横幅与固定广告位、我的页营销图标/气泡/底部推荐瀑布流；支持自定义首页新人专享、我的页顶部省钱卡与大润发电子购物卡",
+  "author": "杏九",
+  "updated": "2026-12-25",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/RT-MART/main/RT-MART.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/RT-MART/main/RT-MART.sgmodule",
+   "qx": "https://raw.githubusercontent.com/xingjiu29/RT-MART/main/RT-MART.snippet"
+  }
+ },
+ {
+  "id": "X6",
   "slug": "Dianping",
   "name": "大众点评去广告",
   "stem": "Dianping",
@@ -55,7 +84,7 @@
   }
  },
  {
-  "id": "X5",
+  "id": "X7",
   "slug": "Poizon",
   "name": "得物去广告",
   "stem": "Poizon",
@@ -68,7 +97,7 @@
   }
  },
  {
-  "id": "X6",
+  "id": "X8",
   "slug": "Fliggy",
   "name": "飞猪去广告",
   "stem": "Fliggy",
@@ -81,7 +110,7 @@
   }
  },
  {
-  "id": "X7",
+  "id": "X9",
   "slug": "foodpanda",
   "name": "foodpanda去广告",
   "stem": "foodpanda",
@@ -94,7 +123,7 @@
   }
  },
  {
-  "id": "X8",
+  "id": "X10",
   "slug": "Haidilao",
   "name": "海底捞去广告",
   "stem": "Haidilao",
@@ -107,7 +136,7 @@
   }
  },
  {
-  "id": "X9",
+  "id": "X11",
   "slug": "Umetrip",
   "name": "航旅纵横去广告",
   "stem": "umetrip",
@@ -120,7 +149,7 @@
   }
  },
  {
-  "id": "X10",
+  "id": "X12",
   "slug": "Freshippo",
   "name": "盒马去广告",
   "stem": "Freshippo",
@@ -135,7 +164,7 @@
   }
  },
  {
-  "id": "X11",
+  "id": "X13",
   "slug": "H-Would-Group",
   "name": "华住会去广告",
   "stem": "H Would Group",
@@ -150,7 +179,7 @@
   }
  },
  {
-  "id": "X12",
+  "id": "X14",
   "slug": "Jin-Jiang-Hotels",
   "name": "锦江荟去广告",
   "stem": "Jin Jiang Hotels",
@@ -165,7 +194,7 @@
   }
  },
  {
-  "id": "X13",
+  "id": "X15",
   "slug": "KFC",
   "name": "肯德基去广告",
   "stem": "KFC",
@@ -180,7 +209,7 @@
   }
  },
  {
-  "id": "X14",
+  "id": "X16",
   "slug": "McDonalds",
   "name": "麦当劳去广告",
   "stem": "McDonalds",
@@ -193,7 +222,7 @@
   }
  },
  {
-  "id": "X15",
+  "id": "X17",
   "slug": "Maoyan",
   "name": "猫眼去广告",
   "stem": "Maoyan",
@@ -209,7 +238,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.list"
  },
  {
-  "id": "X16",
+  "id": "X18",
   "slug": "Paijitang",
   "name": "拍机堂去广告",
   "stem": "Paijitang",
@@ -222,7 +251,7 @@
   }
  },
  {
-  "id": "X17",
+  "id": "X19",
   "slug": "LuckinCoffee",
   "name": "瑞幸咖啡去广告",
   "stem": "LuckinCoffee",
@@ -238,7 +267,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.list"
  },
  {
-  "id": "X18",
+  "id": "X20",
   "slug": "SamsClub",
   "name": "山姆去广告",
   "stem": "SamsClub",
@@ -251,7 +280,22 @@
   }
  },
  {
-  "id": "X19",
+  "id": "X21",
+  "slug": "BTG-Homeinns",
+  "name": "首旅如家去广告",
+  "stem": "BTG-Homeinns",
+  "category": "去广告",
+  "desc": "移除弹窗广告 移除如盒商城弹窗、首页顶部营销轮播、腰部跨界推广横幅、酒店列表榜单插卡、酒店详情周边软广/房型横幅、我的页生活卡广告与下拉二楼及第三方统计埋点",
+  "author": "杏九",
+  "updated": "2026-12-25",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/main/BTG-Homeinns.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/main/BTG-Homeinns.sgmodule",
+   "qx": "https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/main/BTG-Homeinns.snippet"
+  }
+ },
+ {
+  "id": "X22",
   "slug": "Taobao",
   "name": "淘宝去广告",
   "stem": "Taobao",
@@ -265,7 +309,7 @@
   }
  },
  {
-  "id": "X20",
+  "id": "X23",
   "slug": "Tmall",
   "name": "天猫去广告",
   "stem": "Tmall",
@@ -278,7 +322,7 @@
   }
  },
  {
-  "id": "X21",
+  "id": "X24",
   "slug": "Meruki",
   "name": "挖煤姬去广告",
   "stem": "Meruki",
@@ -291,7 +335,7 @@
   }
  },
  {
-  "id": "X22",
+  "id": "X25",
   "slug": "Walmart",
   "name": "沃尔玛去广告",
   "stem": "Walmart",
@@ -304,7 +348,7 @@
   }
  },
  {
-  "id": "X23",
+  "id": "X26",
   "slug": "Hilton",
   "name": "希尔顿荣誉客会去广告",
   "stem": "Hilton",
@@ -319,7 +363,7 @@
   }
  },
  {
-  "id": "X24",
+  "id": "X27",
   "slug": "Starbucks",
   "name": "星巴克中国去广告",
   "stem": "Starbucks",
@@ -332,7 +376,7 @@
   }
  },
  {
-  "id": "X25",
+  "id": "X28",
   "slug": "Atour",
   "name": "亚朵去广告",
   "stem": "Atour",
@@ -347,21 +391,21 @@
   }
  },
  {
-  "id": "X26",
+  "id": "X29",
   "slug": "Youku",
   "name": "优酷去广告",
   "stem": "Youku",
   "category": "去广告",
-  "desc": "移除优酷全场景广告（开屏、前贴片、暂停、悬浮弹窗、搜索、我的页、播放页与讨论区广告） 内置 46 项精细独立开关 并在 App「我的 → 资产 · 服务 → Youku」内置开关面板 卸载重装后冷启动至少2次后生效",
+  "desc": "移除优酷全场景广告（开屏、前贴片、暂停、悬浮弹窗、搜索、我的页、播放页与讨论区广告） 内置 67 项精细独立开关 并在 App「我的 → 资产 · 服务 → Youku」内置开关面板 卸载重装后冷启动至少2次后生效",
   "author": "杏九",
-  "updated": "2026-12-20",
+  "updated": "2026-12-25",
   "urls": {
    "loon": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.plugin",
    "surge": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule"
   }
  },
  {
-  "id": "X27",
+  "id": "X30",
   "slug": "Zhihu",
   "name": "知乎去广告",
   "stem": "Zhihu",
@@ -376,7 +420,7 @@
   }
  },
  {
-  "id": "X28",
+  "id": "X31",
   "slug": "3HK",
   "name": "3HK去广告",
   "stem": "3HK",
