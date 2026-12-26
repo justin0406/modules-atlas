@@ -15,6 +15,21 @@
  },
  {
   "id": "X2",
+  "slug": "BaiduMap",
+  "name": "百度地图去广告",
+  "stem": "BaiduMap",
+  "category": "去广告",
+  "desc": "移除开屏广告、首页横幅广告、底栏想出门先问我、底栏打车首页横幅广告、底栏打车「六折起」/详情页底部「特惠」角标与「一键打车立享优惠/酒店预订7折起」浮条/搜索联想「特惠打车领券」横条/路线「车道级焕新/AI副驾进化」气泡/打车页「超划算」/搜索「双旦」/我的店铺「抄底价」角标、登录有好礼与打车页弹窗、地点详情页头部「上古王冠」等游戏与酒店横幅广告及 CPC 广告、路线规划页「司乘安全保障」保险与「终点附近优惠酒店推荐」广告、我的页签到/天天领钱/出行保/借钱/热门活动/皮肤浮窗；非广告模块提供 15 个独立开关 关闭即可恢复",
+  "author": "杏九",
+  "updated": "2026-12-26",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/BaiduMap/main/BaiduMap.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/BaiduMap/main/BaiduMap.sgmodule",
+   "qx": "https://raw.githubusercontent.com/xingjiu29/BaiduMap/main/BaiduMap.snippet"
+  }
+ },
+ {
+  "id": "X3",
   "slug": "PizzaHut",
   "name": "必胜客去广告",
   "stem": "PizzaHut",
@@ -29,7 +44,7 @@
   }
  },
  {
-  "id": "X3",
+  "id": "X4",
   "slug": "Cainiao",
   "name": "菜鸟去广告",
   "stem": "Cainiao",
@@ -43,7 +58,7 @@
   }
  },
  {
-  "id": "X4",
+  "id": "X5",
   "slug": "Damai",
   "name": "大麦去广告",
   "stem": "Damai",
@@ -56,7 +71,7 @@
   }
  },
  {
-  "id": "X5",
+  "id": "X6",
   "slug": "RT-MART",
   "name": "大润发优鲜去广告",
   "stem": "RT-MART",
@@ -71,20 +86,21 @@
   }
  },
  {
-  "id": "X6",
+  "id": "X7",
   "slug": "Dianping",
   "name": "大众点评去广告",
   "stem": "Dianping",
   "category": "去广告",
-  "desc": "此插件需搭配 @Zenmofishi 的美团去广告才可使用；移除开屏广告、精简首页、支持自定义首页、精简我的页、支持自定义我的页、精简搜索页、移除搜索框填充词",
+  "desc": "移除开屏广告、精简首页、支持自定义首页、精简我的页、支持自定义我的页、精简搜索页、移除搜索框填充词",
   "author": "SummerSun",
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
   "urls": {
-   "loon": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.plugin"
+   "loon": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule"
   }
  },
  {
-  "id": "X7",
+  "id": "X8",
   "slug": "Poizon",
   "name": "得物去广告",
   "stem": "Poizon",
@@ -97,7 +113,7 @@
   }
  },
  {
-  "id": "X8",
+  "id": "X9",
   "slug": "Fliggy",
   "name": "飞猪去广告",
   "stem": "Fliggy",
@@ -110,7 +126,7 @@
   }
  },
  {
-  "id": "X9",
+  "id": "X10",
   "slug": "foodpanda",
   "name": "foodpanda去广告",
   "stem": "foodpanda",
@@ -123,7 +139,7 @@
   }
  },
  {
-  "id": "X10",
+  "id": "X11",
   "slug": "Haidilao",
   "name": "海底捞去广告",
   "stem": "Haidilao",
@@ -136,7 +152,7 @@
   }
  },
  {
-  "id": "X11",
+  "id": "X12",
   "slug": "Umetrip",
   "name": "航旅纵横去广告",
   "stem": "umetrip",
@@ -149,7 +165,7 @@
   }
  },
  {
-  "id": "X12",
+  "id": "X13",
   "slug": "Freshippo",
   "name": "盒马去广告",
   "stem": "Freshippo",
@@ -164,7 +180,7 @@
   }
  },
  {
-  "id": "X13",
+  "id": "X14",
   "slug": "H-Would-Group",
   "name": "华住会去广告",
   "stem": "H Would Group",
@@ -179,7 +195,7 @@
   }
  },
  {
-  "id": "X14",
+  "id": "X15",
   "slug": "Jin-Jiang-Hotels",
   "name": "锦江荟去广告",
   "stem": "Jin Jiang Hotels",
@@ -194,7 +210,7 @@
   }
  },
  {
-  "id": "X15",
+  "id": "X16",
   "slug": "KFC",
   "name": "肯德基去广告",
   "stem": "KFC",
@@ -209,7 +225,7 @@
   }
  },
  {
-  "id": "X16",
+  "id": "X17",
   "slug": "McDonalds",
   "name": "麦当劳去广告",
   "stem": "McDonalds",
@@ -222,7 +238,7 @@
   }
  },
  {
-  "id": "X17",
+  "id": "X18",
   "slug": "Maoyan",
   "name": "猫眼去广告",
   "stem": "Maoyan",
@@ -238,7 +254,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.list"
  },
  {
-  "id": "X18",
+  "id": "X19",
   "slug": "Paijitang",
   "name": "拍机堂去广告",
   "stem": "Paijitang",
@@ -251,7 +267,7 @@
   }
  },
  {
-  "id": "X19",
+  "id": "X20",
   "slug": "LuckinCoffee",
   "name": "瑞幸咖啡去广告",
   "stem": "LuckinCoffee",
@@ -267,7 +283,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.list"
  },
  {
-  "id": "X20",
+  "id": "X21",
   "slug": "SamsClub",
   "name": "山姆去广告",
   "stem": "SamsClub",
@@ -280,7 +296,7 @@
   }
  },
  {
-  "id": "X21",
+  "id": "X22",
   "slug": "BTG-Homeinns",
   "name": "首旅如家去广告",
   "stem": "BTG-Homeinns",
@@ -295,12 +311,12 @@
   }
  },
  {
-  "id": "X22",
+  "id": "X23",
   "slug": "Taobao",
   "name": "淘宝去广告",
   "stem": "Taobao",
   "category": "去广告",
-  "desc": "移除开屏广告与弹窗广告 移除「首页」金刚区图标栏、信息流广告与营销卡片、支持自定义顶栏频道 移除底栏视频角标 移除「消息页」AI购物助手、移除购物车底部瀑布流 精简「我的」页面 移除「搜索页」搜索发现、热搜榜与搜索框滚动热词 移除商详页底部促销词条、SKU顶部保障等浮条、顶部搜索框滚动词及底部看了又看瀑布流 移除下单确认页顶部轮播与顺手买 精简闪购页 移除菜鸟驿站底部瀑布流、服务调研悬浮球与身份码页面横幅广告及底部引流条 移除订单列表(全部/待付款/待发货/待收货)、待付款详情页、支付成功页、收藏底部你可能还喜欢商品瀑布流",
+  "desc": "移除开屏广告与弹窗广告 移除「首页」金刚区图标栏、信息流广告与营销卡片、支持自定义顶栏频道 移除底栏视频角标 移除「消息页」AI购物助手、移除购物车底部瀑布流 精简「我的」页面 移除「搜索页」搜索发现、热搜榜与搜索框滚动热词 移除商详页底部促销词条、SKU顶部保障等浮条、顶部搜索框滚动词及底部看了又看瀑布流 移除下单确认页顶部轮播与顺手买 精简闪购页 移除菜鸟驿站底部瀑布流、服务调研悬浮球与身份码页面横幅广告及底部引流条 移除订单列表(全部/待付款/待发货/待收货)、待付款详情页、支付成功页、收藏底部你可能还喜欢商品瀑布流；已兼容淘宝全球版",
   "author": "杏九",
   "updated": "2026-12-09",
   "urls": {
@@ -309,7 +325,7 @@
   }
  },
  {
-  "id": "X23",
+  "id": "X24",
   "slug": "Tmall",
   "name": "天猫去广告",
   "stem": "Tmall",
@@ -322,7 +338,7 @@
   }
  },
  {
-  "id": "X24",
+  "id": "X25",
   "slug": "Meruki",
   "name": "挖煤姬去广告",
   "stem": "Meruki",
@@ -335,7 +351,7 @@
   }
  },
  {
-  "id": "X25",
+  "id": "X26",
   "slug": "Walmart",
   "name": "沃尔玛去广告",
   "stem": "Walmart",
@@ -348,7 +364,7 @@
   }
  },
  {
-  "id": "X26",
+  "id": "X27",
   "slug": "Hilton",
   "name": "希尔顿荣誉客会去广告",
   "stem": "Hilton",
@@ -363,7 +379,7 @@
   }
  },
  {
-  "id": "X27",
+  "id": "X28",
   "slug": "Starbucks",
   "name": "星巴克中国去广告",
   "stem": "Starbucks",
@@ -376,7 +392,7 @@
   }
  },
  {
-  "id": "X28",
+  "id": "X29",
   "slug": "Atour",
   "name": "亚朵去广告",
   "stem": "Atour",
@@ -391,7 +407,7 @@
   }
  },
  {
-  "id": "X29",
+  "id": "X30",
   "slug": "Youku",
   "name": "优酷去广告",
   "stem": "Youku",
@@ -405,7 +421,7 @@
   }
  },
  {
-  "id": "X30",
+  "id": "X31",
   "slug": "Zhihu",
   "name": "知乎去广告",
   "stem": "Zhihu",
@@ -420,7 +436,7 @@
   }
  },
  {
-  "id": "X31",
+  "id": "X32",
   "slug": "3HK",
   "name": "3HK去广告",
   "stem": "3HK",
