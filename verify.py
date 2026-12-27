@@ -10,8 +10,8 @@ from collections import Counter
 
 from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
                       xingjiu_type)
-from common import (CLIENT_FIELDS, DIR, EXT, LABEL, QX_CATS, REPO_HEY, REPO_QX, REPO_W, SON_RAW,
-                    SURGE_SITES, TARGETS,
+from common import (CLIENT_FIELDS, DIR, EXT, LABEL, MIN_COUNTS, QX_CATS, REPO_HEY, REPO_QX,
+                    REPO_W, SON_RAW, SURGE_SITES, TARGETS, VERIFY_SITE_MIN_COUNT,
                     apply_url_fix, fk_raw_url, load_url_fix, qx_install_url, wool_rel_path)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -31,15 +31,22 @@ def valid_url(value, schemes=("http", "https")):
 
 
 def extract_const(page, name):
+    """用 JSONDecoder 直接从页面提取 const NAME = <json>;，不依赖换行/压缩格式。"""
     marker = "const %s = " % name
     start = page.find(marker)
     if start < 0:
         return None
     start += len(marker)
-    end = page.find(";\n", start)
-    if end < 0:
-        end = len(page)
-    return json.loads(page[start:end])
+    try:
+        obj, end = json.JSONDecoder().raw_decode(page, start)
+    except json.JSONDecodeError:
+        return None
+    pos = end
+    while pos < len(page) and page[pos] in " \t\r\n":
+        pos += 1
+    if pos >= len(page) or page[pos] != ";":
+        return None
+    return obj
 
 
 def main():
@@ -60,22 +67,17 @@ def main():
             errors.append(f"rules-urls.json 含有未知客户端标记: {rid} {bad}")
             break
 
-    if len(wool) < 600:
-        errors.append(f"wool 条数异常: {len(wool)}")
-    if len(fk) < 250:
-        errors.append(f"ikeLee 条数异常: {len(fk)}")
-    if len(qx) < 20:
-        errors.append(f"QX 规则库条数异常: {len(qx)}")
+    for label, actual, key in (("wool", len(wool), "wool"), ("ikeLee", len(fk), "fk"),
+                               ("QX 规则库", len(qx), "qx"), ("XinG9", len(xing), "xingjiu"),
+                               ("合集", len(packs), "packs")):
+        if actual < MIN_COUNTS[key]:
+            errors.append(f"{label} 条数异常: {actual} < {MIN_COUNTS[key]}")
     surge_counts = Counter(r.get("site") for r in surge)
     for site in SURGE_SITES:
-        if surge_counts.get(site["label"], 0) < 8:
+        if surge_counts.get(site["label"], 0) < VERIFY_SITE_MIN_COUNT:
             errors.append(f"Surge 来源 {site['label']} 条数异常: {surge_counts.get(site['label'], 0)}")
-    if len(surge) < 1000:
-        errors.append(f"Surge 模块库条数异常: {len(surge)}")
-    if len(xing) < 5:
-        errors.append(f"XinG9 条数异常: {len(xing)}")
-    if len(packs) < 20:
-        errors.append(f"合集条数异常: {len(packs)}")
+    if len(surge) < MIN_COUNTS["surge"]:
+        errors.append(f"Surge 模块库条数异常: {len(surge)} < {MIN_COUNTS['surge']}")
 
     wool_ids = [r.get("id") for r in wool]
     fk_ids = [r.get("id") for r in fk]
@@ -262,6 +264,7 @@ def main():
                         "%NX%", "%NXLOON%", "%NXSG%", "%NXQX%", "%NXLOONONLY%"):
         if placeholder in page:
             errors.append(f"index.html 仍有未替换的占位符: {placeholder}")
+    dup_summary = None
     if "const DATA = " not in page or "const PACKS = " not in page or "const CONFIG = " not in page:
         errors.append("index.html 未注入数据")
     else:
@@ -305,6 +308,30 @@ def main():
                     if any(k in row for k in ("badge", "version", "kind", "update"))]
             if dead:
                 errors.append(f"index.html rows 仍含模板未引用的死字段: {dead[:5]}")
+            # 同应用提示分组独立重算：dup = [组内总数, 来源数, 类型数]；唯一名称不得带 dup
+            groups = {}
+            for row in page_rows:
+                key = " ".join(str(row.get("name") or "").split()).lower()
+                groups.setdefault(key, []).append(row)
+            dup_bad = 0
+            for row in page_rows:
+                key = " ".join(str(row.get("name") or "").split()).lower()
+                group = groups[key]
+                want_dup = ([len(group), len({r.get("src") for r in group}),
+                             len({r.get("type") for r in group})] if len(group) > 1 else None)
+                if want_dup is None:
+                    if "dup" in row:
+                        errors.append(f"index.html 唯一名称行不应带 dup: {row.get('name')}")
+                        dup_bad += 1
+                elif row.get("dup") != want_dup:
+                    errors.append(f"index.html 同应用分组 dup 字段不一致: {row.get('name')}")
+                    dup_bad += 1
+                if dup_bad >= 5:
+                    break
+            multi = [g for g in groups.values() if len(g) > 1]
+            cross = [g for g in multi if len({r.get("src") for r in g}) > 1]
+            conflict = [g for g in multi if len({r.get("type") for r in g}) > 1]
+            dup_summary = (len(multi), len(cross), len(conflict))
             by_id = {r["id"]: r for r in wool}
             for row in data.get("rows", []):
                 if row.get("src") != "w":
@@ -342,20 +369,21 @@ def main():
             page_qx = {row.get("id"): row for row in page_rows if row.get("src") == "q"}
             if len(page_qx) != len(qx):
                 errors.append("index.html QX 行数与 rules-qx.json 不一致")
-            for rid, src_row in qx_by_id.items():
-                row = page_qx.get(rid)
-                if not row:
-                    errors.append(f"index.html 缺少 QX 行: {rid}")
-                    break
-                expect_avail = ["qx"] if src_row["raw"] else []
-                if (row.get("name") != src_row["name"] or row.get("part") != src_row["section"]
-                        or row.get("file") != src_row["stem"] or row.get("raw", "") != src_row["raw"]
-                        or row.get("avail") != expect_avail or row.get("tag") != src_row["tag"]
-                        or row.get("task", "") != src_row.get("taskLine", "")
-                        or row.get("type") != qx_type(src_row)
-                        or row.get("source") != SOURCE_LABELS["q"]):
-                    errors.append(f"index.html QX 行内容不一致: {rid}")
-                    break
+            else:
+                for rid, src_row in qx_by_id.items():
+                    row = page_qx.get(rid)
+                    if not row:
+                        errors.append(f"index.html 缺少 QX 行: {rid}")
+                        break
+                    expect_avail = ["qx"] if src_row["raw"] else []
+                    if (row.get("name") != src_row["name"] or row.get("part") != src_row["section"]
+                            or row.get("file") != src_row["stem"] or row.get("raw", "") != src_row["raw"]
+                            or row.get("avail") != expect_avail or row.get("tag") != src_row["tag"]
+                            or row.get("task", "") != src_row.get("taskLine", "")
+                            or row.get("type") != qx_type(src_row)
+                            or row.get("source") != SOURCE_LABELS["q"]):
+                        errors.append(f"index.html QX 行内容不一致: {rid}")
+                        break
             surge_by_id = {r["id"]: r for r in surge}
             page_surge = {row.get("id"): row for row in page_rows if row.get("src") == "s"}
             if len(page_surge) != len(surge):
@@ -444,6 +472,8 @@ def main():
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
+    if dup_summary is not None:
+        print("同应用分组（仅提示，不合并）: 多行 %d 组 / 跨来源 %d 组 / 跨类型 %d 组" % dup_summary)
     print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / QX {len(qx)} / Surge {len(surge)} / XinG9 {len(xing)} / packs {len(packs)} / 链接修正 {len(url_fix)}")
     return 0
 

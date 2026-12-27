@@ -6,10 +6,8 @@ import sys
 from collections import Counter
 from urllib.parse import urlsplit
 
-from common import QX_CAT_ORDER, QX_CATS, REPO_QX, qx_install_url
-
-BASE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(BASE, "qx.html")
+from common import MIN_COUNTS, QX_CAT_ORDER, QX_CATS, REPO_QX, qx_install_url
+from parse_common import run_parser
 
 
 def extract_items(text):
@@ -27,17 +25,14 @@ def extract_items(text):
     return items
 
 
-def main():
-    if not os.path.exists(SRC):
-        print(f"缺少 {os.path.basename(SRC)}，请先下载上游站点页", file=sys.stderr)
-        return 1
-    with open(SRC, encoding="utf-8") as fh:
+def parse(base):
+    """解析 qx.html 内嵌 ITEMS → (recs, errors, report_lines)。"""
+    with open(os.path.join(base, "qx.html"), encoding="utf-8") as fh:
         text = fh.read()
     try:
         items = extract_items(text)
     except ValueError as exc:
-        print(str(exc), file=sys.stderr)
-        return 1
+        return [], [str(exc)], []
 
     errors = []
     recs = []
@@ -107,31 +102,27 @@ def main():
             "update": update,
         })
 
-    if not recs:
-        errors.append("未解析到任何条目")
-    if len(recs) < 20:
-        errors.append(f"解析条数异常：{len(recs)}")
-
     order = {c: n for n, c in enumerate(QX_CAT_ORDER)}
     recs.sort(key=lambda r: (order.get(r["cat"], 99), r["_order"]))
     for n, rec in enumerate(recs, 1):
         rec["id"] = "Q%d" % n
         rec.pop("_order", None)
 
-    print("items", len(recs), "from", len(items))
-    print("sections", Counter(r["section"] for r in recs))
-    print("kinds", Counter(r["kind"] for r in recs))
-    print("with raw", sum(1 for r in recs if r["raw"]),
-          "with task", sum(1 for r in recs if r["taskLine"]),
-          "task only", [r["slug"] for r in recs if not r["raw"]])
+    report = [
+        "items %d from %d" % (len(recs), len(items)),
+        "sections %s" % Counter(r["section"] for r in recs),
+        "kinds %s" % Counter(r["kind"] for r in recs),
+        "with raw %d with task %d task only %s" % (
+            sum(1 for r in recs if r["raw"]), sum(1 for r in recs if r["taskLine"]),
+            [r["slug"] for r in recs if not r["raw"]]),
+    ]
+    return recs, errors, report
 
-    if errors:
-        print("\n".join(errors), file=sys.stderr)
-        return 1
 
-    with open(os.path.join(BASE, "rules-qx.json"), "w", encoding="utf-8") as fh:
-        json.dump(recs, fh, ensure_ascii=False, indent=1)
-    return 0
+def main():
+    return run_parser("qx", "rules-qx.json", parse, inputs=["qx.html"],
+                      missing_hint="缺少 qx.html，请先下载上游站点页",
+                      min_count=MIN_COUNTS["qx"])
 
 
 if __name__ == "__main__":

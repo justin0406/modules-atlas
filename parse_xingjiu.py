@@ -14,16 +14,12 @@ import sys
 import urllib.parse
 from collections import Counter
 
-BASE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(BASE, "xingjiu.json")
+from common import MIN_COUNTS, clean_text
+from parse_common import run_parser
+
 CLIENT_EXT = {"loon": "plugin", "surge": "sgmodule", "qx": "snippet"}
 CLIENT_ORDER = ("loon", "surge", "qx")
 LIST_EXT = "list"
-MIN_COUNT = 5
-
-
-def clean_text(value):
-    return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
 def check_url(url, repo, branch, clients_key):
@@ -48,7 +44,7 @@ def check_url(url, repo, branch, clients_key):
 
 
 def parse(data):
-    """返回 (records, errors)。"""
+    """校验并归一化上游 plugins.json → (records, errors)。"""
     recs = []
     errors = []
     if not isinstance(data, dict):
@@ -141,35 +137,34 @@ def parse(data):
         if list_url:
             rec["list"] = list_url
         recs.append(rec)
-    if len(recs) < MIN_COUNT:
-        errors.append(f"条数异常：{len(recs)} < {MIN_COUNT}")
     return recs, errors
 
 
-def main():
-    if not os.path.exists(SRC):
-        print("缺少 xingjiu.json，请先下载上游 data/plugins.json", file=sys.stderr)
-        return 1
+def parse_file(base):
+    """读取 xingjiu.json → (recs, errors, report_lines)。"""
+    path = os.path.join(base, "xingjiu.json")
     try:
-        with open(SRC, encoding="utf-8") as fh:
+        with open(path, encoding="utf-8") as fh:
             data = json.load(fh)
     except (OSError, ValueError) as exc:
-        print(f"xingjiu.json 读取失败：{type(exc).__name__}: {exc}", file=sys.stderr)
-        return 1
+        return [], [f"xingjiu.json 读取失败：{type(exc).__name__}: {exc}"], []
     recs, errors = parse(data)
-    if errors:
-        print("\n".join(errors), file=sys.stderr)
-        return 1
-    with open(os.path.join(BASE, "rules-xingjiu.json"), "w", encoding="utf-8") as fh:
-        json.dump(recs, fh, ensure_ascii=False, indent=1)
-    print("xingjiu", len(recs), "from", len(data.get("plugins", [])), "items")
-    print("categories", dict(Counter(r["category"] for r in recs)))
-    print("clients",
-          "loon", sum(1 for r in recs if "loon" in r["urls"]),
-          "surge", sum(1 for r in recs if "surge" in r["urls"]),
-          "qx", sum(1 for r in recs if "qx" in r["urls"]),
-          "list", sum(1 for r in recs if r.get("list")))
-    return 0
+    report = [
+        "xingjiu %d from %d items" % (len(recs), len(data.get("plugins", []))),
+        "categories %s" % dict(Counter(r["category"] for r in recs)),
+        "clients loon %d surge %d qx %d list %d" % (
+            sum(1 for r in recs if "loon" in r["urls"]),
+            sum(1 for r in recs if "surge" in r["urls"]),
+            sum(1 for r in recs if "qx" in r["urls"]),
+            sum(1 for r in recs if r.get("list"))),
+    ]
+    return recs, errors, report
+
+
+def main():
+    return run_parser("xingjiu", "rules-xingjiu.json", parse_file, inputs=["xingjiu.json"],
+                      missing_hint="缺少 xingjiu.json，请先下载上游 data/plugins.json",
+                      min_count=MIN_COUNTS["xingjiu"])
 
 
 if __name__ == "__main__":

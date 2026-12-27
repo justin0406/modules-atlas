@@ -31,13 +31,25 @@ except (AttributeError, ValueError):
 BASE = os.path.dirname(os.path.abspath(__file__))
 URL_FIX = load_url_fix(BASE)
 
+# -s / --src 取值别名；未知值直接报错（不再静默回退 all）。
+SRC_ALIASES = {
+    "w": "w", "f": "f", "q": "q", "s": "s", "x": "x", "all": "all",
+    "ikelee": "f", "fmz200": "w", "qx": "q", "zenmo": "q", "surge": "s",
+    "xingjiu": "x", "xing": "x", "xg": "x", "x9": "x",
+}
+
+
+def _load_json(name):
+    with open(os.path.join(BASE, name), encoding="utf-8") as fh:
+        return json.load(fh)
+
 
 def load():
-    wool = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
-    fk = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
-    qx = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
-    surge = json.load(open(os.path.join(BASE, "rules-surge.json"), encoding="utf-8"))
-    xing = json.load(open(os.path.join(BASE, "rules-xingjiu.json"), encoding="utf-8"))
+    wool = _load_json("rules.json")
+    fk = _load_json("rules-fk.json")
+    qx = _load_json("rules-qx.json")
+    surge = _load_json("rules-surge.json")
+    xing = _load_json("rules-xingjiu.json")
     rows = []
     for r in wool:
         rows.append({"id": str(r["id"]), "name": r["name"], "group": r.get("part", ""),
@@ -159,9 +171,12 @@ def main(argv):
                 return 2
             i += 1
         elif a in ("-s", "--src") and i + 1 < len(argv):
-            src = {"w": "w", "f": "f", "q": "q", "s": "s", "all": "all", "ikelee": "f", "fmz200": "w",
-                   "qx": "q", "zenmo": "q", "surge": "s",
-                   "x": "x", "xingjiu": "x", "xing": "x", "xg": "x", "x9": "x"}.get(argv[i + 1].lower(), "all")
+            src_key = argv[i + 1].lower()
+            if src_key not in SRC_ALIASES:
+                print("来源只支持 w|f|q|s|x|all（或别名 ikelee/fmz200/qx/zenmo/surge/xingjiu/xing/xg/x9）",
+                      file=sys.stderr)
+                return 2
+            src = SRC_ALIASES[src_key]
             i += 1
         elif a in ("-i", "--id") and i + 1 < len(argv):
             exact = (argv[i + 1].upper() if re.fullmatch(r"[A-Za-z]\d+", argv[i + 1])
@@ -182,9 +197,13 @@ def main(argv):
             words.append(a)
         i += 1
 
-    if target is not None and target not in TGT:
-        print("目标只支持 " + "|".join(TGT), file=sys.stderr)
-        return 2
+    if target is not None:
+        if target not in TGT:
+            print("目标只支持 " + "|".join(TGT), file=sys.stderr)
+            return 2
+        if mode != "convert":
+            print("--target 只能与 --convert 一起使用", file=sys.stderr)
+            return 2
 
     rows = load()
 

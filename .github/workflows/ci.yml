@@ -31,5 +31,8 @@ jobs:
       - name: 校验数据与产物一致性
         run: python3 verify.py
 
+      - name: 分类快照与单元测试
+        run: python3 test_build.py
+
       - name: 链接 / 安装 / 转换三实现黄金对拍
         run: python3 test_links.py

@@ -18,13 +18,8 @@ import tarfile
 import urllib.parse
 from collections import Counter
 
-from common import REPO_HEY, SON_RAW, SURGE_SITES
-
-BASE = os.path.dirname(os.path.abspath(__file__))
-
-
-def clean_text(value):
-    return re.sub(r"\s+", " ", html.unescape(str(value or ""))).strip()
+from common import MIN_COUNTS, REPO_HEY, SON_RAW, SURGE_SITES, clean_text
+from parse_common import run_parser
 
 
 def parse_qingr(path):
@@ -34,7 +29,7 @@ def parse_qingr(path):
     errors = []
     for m in re.finditer(r'<a class="file" href="([^"]+)"[^>]*>([^<]+)<', text):
         raw = html.unescape(m.group(1)).strip()
-        label = clean_text(m.group(2))
+        label = clean_text(m.group(2), unescape=True)
         path_part = urllib.parse.unquote(urllib.parse.urlsplit(raw).path)
         if not path_part.endswith(".sgmodule"):
             continue
@@ -80,7 +75,7 @@ def parse_son(path):
             errors.append(f"Son 第 {i + 1} 项不是对象")
             continue
         slug = str(it.get("slug") or "").strip()
-        name = clean_text(it.get("name"))
+        name = clean_text(it.get("name"), unescape=True)
         if not slug or not name:
             errors.append(f"Son 第 {i + 1} 项缺少 slug/name")
             continue
@@ -92,14 +87,14 @@ def parse_son(path):
             continue
         seen.add(slug)
         cat = it.get("category") or {}
-        category = clean_text(cat.get("name") if isinstance(cat, dict) else "") or "其他"
+        category = clean_text(cat.get("name") if isinstance(cat, dict) else "", unescape=True) or "其他"
         raw = str(it.get("rawUrl") or (SON_RAW + slug + ".sgmodule")).strip()
         recs.append({
             "siteKey": "son",
             "name": name,
             "category": category,
-            "desc": clean_text(it.get("description")),
-            "author": clean_text(it.get("author")),
+            "desc": clean_text(it.get("description"), unescape=True),
+            "author": clean_text(it.get("author"), unescape=True),
             "slug": slug,
             "version": str(it.get("version") or "").strip(),
             "updated": str(it.get("updatedAt") or "")[:10],
@@ -120,7 +115,7 @@ def parse_yfamily(path):
     seen = set()
     for href, label in re.findall(r'<a href="([^"]+)"><button[^>]*>(.*?)</button></a>', body, re.S):
         raw = html.unescape(href).strip()
-        name = clean_text(re.sub(r"<[^>]+>", "", label))
+        name = clean_text(re.sub(r"<[^>]+>", "", label), unescape=True)
         path_part = urllib.parse.urlsplit(raw).path
         ext = path_part.rsplit(".", 1)[-1].lower() if "." in path_part else ""
         if ext not in ("module", "sgmodule"):
@@ -164,7 +159,7 @@ def parse_hey(path):
             for line in text.splitlines()[:60]:
                 mm = re.match(r"^#!\s*([A-Za-z0-9_-]+)\s*=\s*(.*?)\s*$", line)
                 if mm:
-                    head[mm.group(1).lower()] = clean_text(mm.group(2))
+                    head[mm.group(1).lower()] = clean_text(mm.group(2), unescape=True)
             stem = os.path.basename(rel).rsplit(".", 1)[0]
             name = head.get("name") or stem
             recs.append({
@@ -182,21 +177,23 @@ def parse_hey(path):
     return recs, errors
 
 
-MIN_COUNTS = {"qingr": 200, "son": 800, "yfamily": 100, "hey": 5}
+JOBS = [
+    ("qingr", parse_qingr, "qingr.html"),
+    ("son", parse_son, "son.json"),
+    ("yfamily", parse_yfamily, "yfamily.html"),
+    ("hey", parse_hey, "hey.tar.gz"),
+]
 PREFIX = {"qingr": "R", "son": "S", "yfamily": "Y", "hey": "H"}
+SURGE_SITES_BY_KEY_LABEL = {s["key"]: s["label"] for s in SURGE_SITES}
 
 
-def main():
-    jobs = [
-        ("qingr", parse_qingr, "qingr.html"),
-        ("son", parse_son, "son.json"),
-        ("yfamily", parse_yfamily, "yfamily.html"),
-        ("hey", parse_hey, "hey.tar.gz"),
-    ]
+def parse_all(base):
+    """聚合四个快照 → (all_recs, errors, report_lines)。"""
     all_recs = []
     errors = []
-    for key, fn, filename in jobs:
-        path = os.path.join(BASE, filename)
+    report = []
+    for key, fn, filename in JOBS:
+        path = os.path.join(base, filename)
         if not os.path.exists(path):
             errors.append(f"缺少快照文件 {filename}（{SURGE_SITES_BY_KEY_LABEL[key]}）")
             continue
@@ -214,18 +211,14 @@ def main():
             rec["site"] = site["label"]
             rec["badge"] = site["badge"]
         all_recs.extend(recs)
-        print(key, site["label"], len(recs), dict(Counter(r["category"] for r in recs).most_common()))
-
-    if errors:
-        print("\n".join(errors), file=sys.stderr)
-        return 1
-    with open(os.path.join(BASE, "rules-surge.json"), "w", encoding="utf-8") as fh:
-        json.dump(all_recs, fh, ensure_ascii=False, indent=1)
-    print("total", len(all_recs))
-    return 0
+        report.append("%s %s %d %s" % (
+            key, site["label"], len(recs), dict(Counter(r["category"] for r in recs).most_common())))
+    report.append("total %d" % len(all_recs))
+    return all_recs, errors, report
 
 
-SURGE_SITES_BY_KEY_LABEL = {s["key"]: s["label"] for s in SURGE_SITES}
+def main():
+    return run_parser("surge", "rules-surge.json", parse_all, min_count=MIN_COUNTS["surge"])
 
 
 if __name__ == "__main__":

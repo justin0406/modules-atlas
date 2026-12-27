@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """共享常量与链接构造：parse.py / build.py / wool.py 共用。"""
+import html
 import json
 import os
+import re
 import urllib.parse
 
 REPO_W = "https://github.com/fmz200/wool_scripts/raw/main/"
@@ -71,6 +73,30 @@ INSTALL_BASE = {
 }
 TAG_SUFFIX = "@奶思"
 QX_OPTS = ", update-interval=172800, opt-parser=false, inserted-resource=false, enabled=true"
+
+# 最低条数门槛单点定义：解析器用严格门槛拦住上游结构变动，verify.py 用同一组下限（来源分组另有保守下限）。
+MIN_COUNTS = {
+    "wool": 600,
+    "fk": 250,
+    "qx": 20,
+    "surge": 1000,
+    "qingr": 200,
+    "son": 800,
+    "yfamily": 100,
+    "hey": 5,
+    "xingjiu": 5,
+    "packs": 20,
+}
+VERIFY_SITE_MIN_COUNT = 8
+
+
+def clean_text(value, unescape=False):
+    """折叠空白并去首尾空白；unescape=True 时先做 HTML 实体解码（HTML / 模块头来源用）。"""
+    text = str(value or "")
+    if unescape:
+        text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
 
 # 与浏览器 encodeURIComponent 的保留字符集合一致；Python quote 默认会多编码 !'()*。
 _JS_SAFE = "!'()*-._~"
