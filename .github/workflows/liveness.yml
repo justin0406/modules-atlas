@@ -1,0 +1,47 @@
+name: 上游链接活性抽查
+
+on:
+  schedule:
+    # 每周一 11:23 Asia/Shanghai（UTC 03:23），避开同步任务与整点高峰
+    - cron: "23 3 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: liveness
+  cancel-in-progress: false
+
+jobs:
+  liveness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: 准备 Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: 探测未记录修正的条目（只读报告）
+        run: |
+          set -o pipefail
+          python3 resolve.py --only-new --report | tee liveness-report.txt
+
+      - name: 写入运行摘要
+        if: always()
+        run: |
+          if [ -f liveness-report.txt ]; then
+            {
+              echo '### 上游链接活性抽查（只读，不写回 rules-urls.json）'
+              echo '```'
+              cat liveness-report.txt
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi

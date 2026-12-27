@@ -17,6 +17,7 @@ import json, os, re, sys, signal
 
 from common import (LABEL, ORDER, REPO_W, SURGE_SITES, TGT,
                     apply_url_fix, fk_raw_url, load_url_fix, wool_raw_url,
+                    wool_rel_path,
                     install_url as _install_url,
                     qx_install_url,
                     sh_url as _sh_url, sh_install as _sh_install,
@@ -71,7 +72,7 @@ def raw_url(r, c):
     if r["src"] == "f":
         return fk_raw_url(r["stem"])
     field = {"loon": "Loon", "qx": "QuanX", "surge": "Surge", "egern": "Egern"}[c]
-    path = (r["w"].get("path") or {}).get(field)
+    path = wool_rel_path(r["w"][field]["raw"])
     if path:
         path = apply_url_fix(path, URL_FIX.get(str(r["w"]["id"])), c)
         return REPO_W + path

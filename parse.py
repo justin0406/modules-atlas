@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""把 wool_scripts 的 README-RULE.md 解析成结构化快查库。"""
+"""把 wool_scripts 的 README-RULE.md 解析成结构化快查库。
+
+用法：python3 parse.py [--csv]   # 默认只写 rules.json；--csv 额外写出 rules.csv（仅本地查看）
+"""
 import csv
 import json
 import os
@@ -40,14 +43,13 @@ with open(SRC, encoding="utf-8") as fh:
                 if "Raw" in label:
                     raw = url
                     break
-            rec[field] = {"raw": raw, "install": install_url(raw, client, name) if raw else ""}
+            rec[field] = {"raw": raw}
             if raw:
                 mm = re.search(r"/raw/main/(.+)$", raw)
                 if not mm:
                     errors.append(f"第 {lineno} 行 {field}：无法从 raw 链接反推路径：{raw}")
                     continue
                 path = mm.group(1)
-                rec.setdefault("path", {})[field] = path
                 parts = path.split("/")
                 rec["file"] = parts[-1]
                 rec["part"] = parts[-2] if len(parts) >= 2 else ""
@@ -73,8 +75,7 @@ print("dupe ids:", dupe_ids[:10])
 print("dupe names:", [k for k, v in Counter(r["name"] for r in rows).items() if v > 1][:20])
 print("parts:", Counter(r.get("part", "?") for r in rows).most_common())
 for field, _ in CLIENT_FIELDS:
-    print(field, "missing raw:", sum(1 for r in rows if not r[field]["raw"]),
-          "missing install:", sum(1 for r in rows if not r[field]["install"]))
+    print(field, "missing raw:", sum(1 for r in rows if not r[field]["raw"]))
 lverm = [r for r in rows if r.get("file") and r["Loon"]["raw"] and r["Surge"]["raw"]
          and r["Loon"]["raw"].rsplit("/", 1)[-1].rsplit(".", 1)[0]
          != r["Surge"]["raw"].rsplit("/", 1)[-1].rsplit(".", 1)[0]]
@@ -87,11 +88,16 @@ if errors:
 with open(os.path.join(BASE, "rules.json"), "w", encoding="utf-8") as f:
     json.dump(rows, f, ensure_ascii=False, indent=1)
 
-with open(os.path.join(BASE, "rules.csv"), "w", encoding="utf-8-sig", newline="") as f:
-    w = csv.writer(f)
-    w.writerow(["序号", "名称", "分区", "文件名(不带扩展名)",
-                "Loon_Raw", "Loon_导入", "QuanX_Raw", "QuanX_导入",
-                "Surge_Raw", "Surge_导入", "Egern_Raw", "Egern_导入"])
-    for r in rows:
-        w.writerow([r["id"], r["name"], r.get("part", ""), r.get("file", "").rsplit(".", 1)[0]] +
-                   [r[field][key] for field, _ in CLIENT_FIELDS for key in ("raw", "install")])
+if "--csv" in sys.argv[1:]:
+    # rules.csv 仅本地排查用，默认不生成（避免每次解析白写 ~940KB）；install 列按需现算。
+    with open(os.path.join(BASE, "rules.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["序号", "名称", "分区", "文件名(不带扩展名)",
+                    "Loon_Raw", "Loon_导入", "QuanX_Raw", "QuanX_导入",
+                    "Surge_Raw", "Surge_导入", "Egern_Raw", "Egern_导入"])
+        for r in rows:
+            cells = []
+            for field, client in CLIENT_FIELDS:
+                raw = r[field]["raw"]
+                cells.extend([raw, install_url(raw, client, r["name"]) if raw else ""])
+            w.writerow([r["id"], r["name"], r.get("part", ""), r.get("file", "").rsplit(".", 1)[0]] + cells)

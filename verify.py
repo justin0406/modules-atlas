@@ -12,7 +12,7 @@ from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, w
                       xingjiu_type)
 from common import (CLIENT_FIELDS, DIR, EXT, LABEL, QX_CATS, REPO_HEY, REPO_QX, REPO_W, SON_RAW,
                     SURGE_SITES, TARGETS,
-                    apply_url_fix, fk_raw_url, install_url, load_url_fix, qx_install_url)
+                    apply_url_fix, fk_raw_url, load_url_fix, qx_install_url, wool_rel_path)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
@@ -95,24 +95,26 @@ def main():
         if not any(r[field]["raw"] for field, _ in CLIENT_FIELDS):
             errors.append(f"wool 记录没有可用 raw: {r.get('name')}")
             break
+        if "path" in r:
+            errors.append(f"wool 仍含冗余 path 字段（应由 raw 推导）: {r.get('name')}")
+            break
         for field, client in CLIENT_FIELDS:
             item = r.get(field) or {}
-            raw, imp = item.get("raw", ""), item.get("install", "")
+            raw = item.get("raw", "")
+            if "install" in item:
+                errors.append(f"wool {field} 仍含冗余 install 字段（应由安装链规范推导）: {r.get('name')}")
+                break
             if not raw:
-                if imp:
-                    errors.append(f"wool 有 install 但无 raw: {r.get('name')} {field}")
-                    break
                 continue
             if not valid_url(raw):
                 errors.append(f"wool raw 非法: {r.get('name')} {field} {raw[:80]}")
                 break
-            path = (r.get("path") or {}).get(field, "")
-            if not path or raw != REPO_W + path:
+            if not raw.startswith(REPO_W) or not wool_rel_path(raw):
                 errors.append(f"wool raw 路径异常: {r.get('name')} {field} {raw[:80]}")
                 break
-            expected = install_url(raw, client, r["name"])
-            if imp != expected:
-                errors.append(f"wool install 与规范不一致: {r.get('name')} {field}")
+            path = wool_rel_path(raw)
+            if len(path.split("/")) < 2:
+                errors.append(f"wool raw 缺少分区/文件名: {r.get('name')} {field} {raw[:80]}")
                 break
 
     for r in fk:
@@ -126,8 +128,8 @@ def main():
         if not valid_url(r["raw"]):
             errors.append(f"ikeLee raw 非法: {r.get('name')}")
             break
-        if r.get("install") != install_url(r["raw"], "loon", r["name"]):
-            errors.append(f"ikeLee install 与规范不一致: {r.get('name')}")
+        if "install" in r:
+            errors.append(f"ikeLee 仍含冗余 install 字段（应由安装链规范推导）: {r.get('name')}")
             break
 
     for r in qx:
@@ -139,6 +141,9 @@ def main():
             break
         if r.get("kind") not in ("snippet", "script"):
             errors.append(f"QX kind 异常: {r.get('name')} {r.get('kind')}")
+            break
+        if any(k in r for k in ("version", "ruleCount", "hostCount")):
+            errors.append(f"QX 仍含未消费字段（version/ruleCount/hostCount）: {r.get('name')}")
             break
         if not r.get("tag"):
             errors.append(f"QX 记录缺少 tag: {r.get('name')}")
@@ -296,6 +301,10 @@ def main():
             if data.get("types") != want_types:
                 errors.append("index.html types 与 rows 类型不一致或顺序异常")
             # 页面内嵌行必须保留每个客户端的真实路径（个别行 Loon/QuanX 文件名不一致）
+            dead = [row.get("id") for row in page_rows
+                    if any(k in row for k in ("badge", "version", "kind", "update"))]
+            if dead:
+                errors.append(f"index.html rows 仍含模板未引用的死字段: {dead[:5]}")
             by_id = {r["id"]: r for r in wool}
             for row in data.get("rows", []):
                 if row.get("src") != "w":
@@ -310,8 +319,8 @@ def main():
                 for field, client in CLIENT_FIELDS:
                     rel = (row.get("paths") or {}).get(client) or (
                         DIR[client] + row.get("part", "") + "/" + row.get("file", "") + EXT[client])
-                    actual = apply_url_fix((src_row.get("path") or {}).get(field), fixes, client)
-                    if actual and rel != actual:
+                    actual = apply_url_fix(wool_rel_path(src_row[field]["raw"]), fixes, client)
+                    if actual and actual != rel:
                         errors.append(f"index.html 行路径缺失: {row.get('name')} {field}")
                         break
             fk_by_id = {r["id"]: r for r in fk}
@@ -361,10 +370,9 @@ def main():
                         "id": src_row["id"], "name": src_row["name"], "part": src_row["site"],
                         "file": src_row["file"], "avail": ["surge", "egern"], "src": "s",
                         "note": src_row.get("desc", ""), "category": src_row.get("category", ""),
-                        "badge": src_row.get("badge", ""), "raw": src_row["raw"],
-                        "type": surge_type(src_row), "source": src_row["site"],
+                        "raw": src_row["raw"], "type": surge_type(src_row), "source": src_row["site"],
                     }
-                    for key in ("author", "slug", "version", "updated"):
+                    for key in ("author", "slug", "updated"):
                         if src_row.get(key):
                             expect[key] = src_row[key]
                     if any(row.get(k) != v for k, v in expect.items()):
