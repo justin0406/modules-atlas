@@ -18,6 +18,8 @@ import common
 import parse_common
 import parse_qx
 import parse_xingjiu
+import verify
+import wool
 from packs_data import build_packs
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -343,6 +345,73 @@ class ParseCommonTest(unittest.TestCase):
             verify_src = fh.read()
         self.assertIn("MIN_COUNTS", verify_src)
         self.assertIn("VERIFY_SITE_MIN_COUNT", verify_src)
+
+
+class VerifyExtractTest(unittest.TestCase):
+    def test_extract_const_from_real_page(self):
+        with open(os.path.join(BASE, "index.html"), encoding="utf-8") as fh:
+            page = fh.read()
+        data = verify.extract_const(page, "DATA")
+        self.assertIsInstance(data, dict)
+        self.assertEqual(len(data["rows"]), data["meta"]["total"])
+        self.assertIsInstance(verify.extract_const(page, "PACKS"), list)
+        self.assertIsInstance(verify.extract_const(page, "CONFIG"), dict)
+        self.assertIsNone(verify.extract_const(page, "NOT_EXIST"))
+
+    def test_extract_const_format_robust(self):
+        # 单行 / 分号前空白 / 字符串值内转义换行 / 后接其它语句
+        page = 'const DATA = {"a":"x;\\ny","b":[1,2]};const NEXT = 1;\n'
+        self.assertEqual(verify.extract_const(page, "DATA"), {"a": "x;\ny", "b": [1, 2]})
+        self.assertEqual(verify.extract_const("const DATA = [1,2] ;\n", "DATA"), [1, 2])
+        self.assertEqual(
+            verify.extract_const('const PACKS = {"a":1};\nconst DATA=2;', "PACKS"), {"a": 1})
+        # 缺少分号 / 非法 JSON / 截断 → None（旧实现会在无 ";\n" 时吞掉后续内容或误解析）
+        self.assertIsNone(verify.extract_const('const DATA = {"a":1}\n', "DATA"))
+        self.assertIsNone(verify.extract_const("const DATA = notjson;\n", "DATA"))
+        self.assertIsNone(verify.extract_const('const DATA = {"a":', "DATA"))
+        self.assertEqual(verify.extract_const('const DATA = {"k":"v"};const NEXT=1;', "DATA"),
+                         {"k": "v"})
+
+
+class WoolCliTest(unittest.TestCase):
+    def test_unknown_src_rejected(self):
+        err = io.StringIO()
+        out = io.StringIO()
+        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(out):
+            rc = wool.main(["-s", "z", "抖音"])
+        self.assertEqual(rc, 2)
+        self.assertIn("来源只支持", err.getvalue())
+        self.assertEqual(out.getvalue(), "")
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(wool.main(["--src", "unknown", "抖音"]), 2)
+
+    def test_src_aliases(self):
+        expected = {"w": "w", "f": "f", "q": "q", "s": "s", "x": "x", "all": "all",
+                    "ikelee": "f", "fmz200": "w", "qx": "q", "zenmo": "q", "surge": "s",
+                    "xingjiu": "x", "xing": "x", "xg": "x", "x9": "x"}
+        self.assertEqual(wool.SRC_ALIASES, expected)
+
+    def test_target_requires_convert(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+            rc = wool.main(["--target", "surge", "抖音"])
+        self.assertEqual(rc, 2)
+        self.assertIn("--target 只能与 --convert 一起使用", err.getvalue())
+        err2 = io.StringIO()
+        with contextlib.redirect_stderr(err2), contextlib.redirect_stdout(io.StringIO()):
+            rc2 = wool.main(["-i", "F19", "--convert", "--target", "nope"])
+        self.assertEqual(rc2, 2)
+        self.assertIn("目标只支持", err2.getvalue())
+
+    def test_valid_src_and_convert_target_still_work(self):
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self.assertEqual(wool.main(["-i", "F19", "--convert", "--target", "surge"]), 0)
+        self.assertIn("script.hub", buf.getvalue())
+        buf2 = io.StringIO()
+        with contextlib.redirect_stdout(buf2):
+            self.assertEqual(wool.main(["-s", "f", "开屏"]), 0)
+        self.assertIn("#F", buf2.getvalue())
 
 
 if __name__ == "__main__":

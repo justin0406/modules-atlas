@@ -31,15 +31,22 @@ def valid_url(value, schemes=("http", "https")):
 
 
 def extract_const(page, name):
+    """用 JSONDecoder 直接从页面提取 const NAME = <json>;，不依赖换行/压缩格式。"""
     marker = "const %s = " % name
     start = page.find(marker)
     if start < 0:
         return None
     start += len(marker)
-    end = page.find(";\n", start)
-    if end < 0:
-        end = len(page)
-    return json.loads(page[start:end])
+    try:
+        obj, end = json.JSONDecoder().raw_decode(page, start)
+    except json.JSONDecodeError:
+        return None
+    pos = end
+    while pos < len(page) and page[pos] in " \t\r\n":
+        pos += 1
+    if pos >= len(page) or page[pos] != ";":
+        return None
+    return obj
 
 
 def main():
@@ -362,20 +369,21 @@ def main():
             page_qx = {row.get("id"): row for row in page_rows if row.get("src") == "q"}
             if len(page_qx) != len(qx):
                 errors.append("index.html QX 行数与 rules-qx.json 不一致")
-            for rid, src_row in qx_by_id.items():
-                row = page_qx.get(rid)
-                if not row:
-                    errors.append(f"index.html 缺少 QX 行: {rid}")
-                    break
-                expect_avail = ["qx"] if src_row["raw"] else []
-                if (row.get("name") != src_row["name"] or row.get("part") != src_row["section"]
-                        or row.get("file") != src_row["stem"] or row.get("raw", "") != src_row["raw"]
-                        or row.get("avail") != expect_avail or row.get("tag") != src_row["tag"]
-                        or row.get("task", "") != src_row.get("taskLine", "")
-                        or row.get("type") != qx_type(src_row)
-                        or row.get("source") != SOURCE_LABELS["q"]):
-                    errors.append(f"index.html QX 行内容不一致: {rid}")
-                    break
+            else:
+                for rid, src_row in qx_by_id.items():
+                    row = page_qx.get(rid)
+                    if not row:
+                        errors.append(f"index.html 缺少 QX 行: {rid}")
+                        break
+                    expect_avail = ["qx"] if src_row["raw"] else []
+                    if (row.get("name") != src_row["name"] or row.get("part") != src_row["section"]
+                            or row.get("file") != src_row["stem"] or row.get("raw", "") != src_row["raw"]
+                            or row.get("avail") != expect_avail or row.get("tag") != src_row["tag"]
+                            or row.get("task", "") != src_row.get("taskLine", "")
+                            or row.get("type") != qx_type(src_row)
+                            or row.get("source") != SOURCE_LABELS["q"]):
+                        errors.append(f"index.html QX 行内容不一致: {rid}")
+                        break
             surge_by_id = {r["id"]: r for r in surge}
             page_surge = {row.get("id"): row for row in page_rows if row.get("src") == "s"}
             if len(page_surge) != len(surge):
