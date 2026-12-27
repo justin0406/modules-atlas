@@ -10,8 +10,8 @@ from collections import Counter
 
 from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
                       xingjiu_type)
-from common import (CLIENT_FIELDS, DIR, EXT, LABEL, QX_CATS, REPO_HEY, REPO_QX, REPO_W, SON_RAW,
-                    SURGE_SITES, TARGETS,
+from common import (CLIENT_FIELDS, DIR, EXT, LABEL, MIN_COUNTS, QX_CATS, REPO_HEY, REPO_QX,
+                    REPO_W, SON_RAW, SURGE_SITES, TARGETS, VERIFY_SITE_MIN_COUNT,
                     apply_url_fix, fk_raw_url, load_url_fix, qx_install_url, wool_rel_path)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -60,22 +60,17 @@ def main():
             errors.append(f"rules-urls.json 含有未知客户端标记: {rid} {bad}")
             break
 
-    if len(wool) < 600:
-        errors.append(f"wool 条数异常: {len(wool)}")
-    if len(fk) < 250:
-        errors.append(f"ikeLee 条数异常: {len(fk)}")
-    if len(qx) < 20:
-        errors.append(f"QX 规则库条数异常: {len(qx)}")
+    for label, actual, key in (("wool", len(wool), "wool"), ("ikeLee", len(fk), "fk"),
+                               ("QX 规则库", len(qx), "qx"), ("XinG9", len(xing), "xingjiu"),
+                               ("合集", len(packs), "packs")):
+        if actual < MIN_COUNTS[key]:
+            errors.append(f"{label} 条数异常: {actual} < {MIN_COUNTS[key]}")
     surge_counts = Counter(r.get("site") for r in surge)
     for site in SURGE_SITES:
-        if surge_counts.get(site["label"], 0) < 8:
+        if surge_counts.get(site["label"], 0) < VERIFY_SITE_MIN_COUNT:
             errors.append(f"Surge 来源 {site['label']} 条数异常: {surge_counts.get(site['label'], 0)}")
-    if len(surge) < 1000:
-        errors.append(f"Surge 模块库条数异常: {len(surge)}")
-    if len(xing) < 5:
-        errors.append(f"XinG9 条数异常: {len(xing)}")
-    if len(packs) < 20:
-        errors.append(f"合集条数异常: {len(packs)}")
+    if len(surge) < MIN_COUNTS["surge"]:
+        errors.append(f"Surge 模块库条数异常: {len(surge)} < {MIN_COUNTS['surge']}")
 
     wool_ids = [r.get("id") for r in wool]
     fk_ids = [r.get("id") for r in fk]

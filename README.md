@@ -70,7 +70,8 @@ parse_fk.py       解析 ikeLee README.md
 parse_qx.py       解析 ZenmoFeiShi/Qx 站点页内嵌 ITEMS（qx.html）
 parse_surge.py    解析 qingr.html / son.json / yfamily.html / hey.tar.gz
 parse_xingjiu.py  解析 XinG9 的 data/plugins.json（xingjiu.json）
-common.py         共享常量与安装 / 转换链接构造
+parse_common.py   五个 parse_*.py 共用的运行壳（输入检查、条数阈值、原子写盘）
+common.py         共享常量、阈值与安装 / 转换链接构造
 classify.py       统一模块类型分类规则（去广告 / 功能增强 / 网络工具 / 签到任务 / 应用解锁 / 面板 / 管理工具）
 resolve.py        HEAD 实测上游文件名并生成 rules-urls.json（人工；周级 workflow 以 --only-new --report 只读抽查）
 rules-urls.json   实测文件名修正表（构建与 CLI 优先使用）
