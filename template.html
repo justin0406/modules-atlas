@@ -419,9 +419,23 @@ function highlight(text, q){
 function packSource(p){
   return p.src === 'f' ? 'ikeLee' : p.src === 'sh' ? 'Script-Hub' : 'fmz200';
 }
+// 搜索热路径：启动时一次性预计算小写检索串与排序键，避免每次按键重复 toLowerCase。
+// 语义与旧实现一致：id 只做全等，part 只做全等，其余字段做子串匹配。
+for(const r of DATA.rows){
+  r._id = String(r.id).toLowerCase();
+  r._n = r.name.toLowerCase();
+  r._f = r.file.toLowerCase();
+  r._p = (r.part || '').toLowerCase();
+  // name / file 单独命中更快，_hay 只拼其余子串检索字段（id 与 part 只做全等，不放进 _hay）。
+  r._hay = [r.note, r.tag, r.slug, r.fileName, r.category, r.author, r.type, r.source]
+    .map(v => v || '').join('\u0000').toLowerCase();
+}
+for(const p of PACKS){
+  p._hay = (packSource(p) + ' ' + p.name + ' ' + (p.note || '')).toLowerCase();
+}
 function score(r, q){
-  const n = r.name.toLowerCase(), f = r.file.toLowerCase();
-  if(String(r.id).toLowerCase() === q) return 0;
+  const n = r._n, f = r._f;
+  if(r._id === q) return 0;
   if(n === q) return 1;
   if(n.indexOf(q) === 0) return 2;
   if(f === q) return 3;
@@ -432,24 +446,29 @@ function score(r, q){
 }
 function filtered(){
   const q = state.q.trim().toLowerCase();
-  const arr = DATA.rows.filter(r => {
-    if(state.type && r.type !== state.type) return false;
-    if(!q) return true;
-    return String(r.id).toLowerCase() === q || r.name.toLowerCase().indexOf(q) > -1 ||
-      r.file.toLowerCase().indexOf(q) > -1 || (r.note || '').toLowerCase().indexOf(q) > -1 ||
-      (r.tag || '').toLowerCase().indexOf(q) > -1 || (r.slug || '').toLowerCase().indexOf(q) > -1 ||
-      (r.fileName || '').toLowerCase().indexOf(q) > -1 || (r.category || '').toLowerCase().indexOf(q) > -1 ||
-      (r.author || '').toLowerCase().indexOf(q) > -1 || (r.type || '').toLowerCase().indexOf(q) > -1 ||
-      (r.source || '').toLowerCase().indexOf(q) > -1 || r.part.toLowerCase() === q;
-  });
-  if(q) arr.sort((a, b) => score(a, q) - score(b, q));
-  return arr;
+  const type = state.type;
+  if(!q){
+    const arr = [];
+    for(const r of DATA.rows){ if(!type || r.type === type) arr.push(r); }
+    return arr;
+  }
+  const scored = [];
+  for(const r of DATA.rows){
+    if(type && r.type !== type) continue;
+    if(r._id === q || r._p === q || r._n.indexOf(q) > -1 || r._f.indexOf(q) > -1 ||
+      r._hay.indexOf(q) > -1) scored.push([score(r, q), scored.length, r]);
+  }
+  if(scored.length < 2) return scored.map(x => x[2]);
+  // 每行只算一次 score（旧实现每次比较都重算），按 (score, 原始顺序) 排序，结果顺序与旧实现一致。
+  scored.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  return scored.map(x => x[2]);
 }
 function packMatches(){
+  // 整包没有类型字段，按类型筛选时不展示「相关整包」，避免跨类型误导。
+  if(state.type) return [];
   const q = state.q.trim().toLowerCase();
   if(!q) return [];
-  return PACKS.filter(p => (!p.c || p.c.indexOf(state.client) > -1) &&
-    (packSource(p) + ' ' + p.name + ' ' + (p.note || '')).toLowerCase().indexOf(q) > -1);
+  return PACKS.filter(p => (!p.c || p.c.indexOf(state.client) > -1) && p._hay.indexOf(q) > -1);
 }
 function buildTypebar(){
   const counts = {};
@@ -520,6 +539,7 @@ function rowHTML(r){
 }
 function render(reset = true){
   const q = state.q.trim();
+  let packHits = [];
   if(reset){
     current = filtered();
     state.shown = 0;
@@ -533,11 +553,13 @@ function render(reset = true){
     }
     listEl.innerHTML = '';
     if(q){
-      const hits = packMatches();
-      if(hits.length) listEl.insertAdjacentHTML('beforeend', packHitsHTML(hits));
+      packHits = packMatches();
+      if(packHits.length) listEl.insertAdjacentHTML('beforeend', packHitsHTML(packHits));
     }
+  } else if(q){
+    packHits = packMatches();
   }
-  if(!current.length && !(q && packMatches().length)){
+  if(!current.length && !packHits.length){
     listEl.innerHTML = '<div class="empty"><span class="ico">∅</span>没有匹配的模块</div>';
     updateCount(0, '条');
     return;
@@ -551,7 +573,7 @@ function render(reset = true){
       state.shown += slice.length;
     }
     remaining = current.length - state.shown;
-    updateCount(current.length + packMatches().length, '条');
+    updateCount(current.length + packHits.length, '条');
   } else {
     const slice = current.slice(state.shown, state.shown + PAGE_SIZE);
     let openKey = null;
@@ -715,12 +737,29 @@ document.querySelectorAll('.seg').forEach(b => b.addEventListener('click', () =>
   });
   if(state.tab === 'mod') render(true);
 }));
-qEl.addEventListener('input', () => {
-  state.q = qEl.value;
-  clearEl.classList.toggle('on', !!state.q);
+// 输入防抖 80ms；拼音等 IME 组合输入期间不触发检索，compositionend 后立即应用。
+let qTimer = 0;
+let composing = false;
+function applyQuery(){
+  clearTimeout(qTimer);
+  qTimer = 0;
+  const val = qEl.value;
+  clearEl.classList.toggle('on', !!val);
+  if(val === state.q) return;
+  state.q = val;
   if(state.tab === 'mod') render(true);
+}
+qEl.addEventListener('compositionstart', () => { composing = true; });
+qEl.addEventListener('compositionend', () => { composing = false; applyQuery(); });
+qEl.addEventListener('input', () => {
+  clearEl.classList.toggle('on', !!qEl.value);
+  if(composing || qEl.isComposing) return;
+  clearTimeout(qTimer);
+  qTimer = setTimeout(applyQuery, 80);
 });
 function clearSearch(){
+  clearTimeout(qTimer);
+  qTimer = 0;
   qEl.value = '';
   state.q = '';
   clearEl.classList.remove('on');

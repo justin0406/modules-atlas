@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """由 rules.json + rules-fk.json + template.html 生成单文件快查页 index.html。"""
-import datetime
 import html
 import json
 import os
 import re
+import sys
 from collections import Counter
 
 from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
@@ -13,9 +13,21 @@ from common import (CLIENT_FIELDS, DIR, EXT, REPO_F, REPO_W, apply_url_fix, inst
                     json_for_html, js_config, load_url_fix)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-CST = datetime.timezone(datetime.timedelta(hours=8))
-DATE = datetime.datetime.now(CST).date().isoformat()
 SH_MODULES = "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/"
+
+
+def data_date(xing_rows, surge_rows):
+    """数据日期：取数据源里最新的 updated 日期，而非运行当天。
+
+    这样同一份数据无论哪天重建，index.html / README.md 字节完全一致；
+    上游无内容变化时 CI 不会产生空提交。
+    """
+    dates = [r.get("updated") for r in xing_rows] + [r.get("updated") for r in surge_rows]
+    dates = [d for d in dates if isinstance(d, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d)]
+    if not dates:
+        raise SystemExit("数据源缺少 updated 日期，无法确定 DATE")
+    return max(dates)
+
 
 rows = json.load(open(os.path.join(BASE, "rules.json"), encoding="utf-8"))
 fk_rows = json.load(open(os.path.join(BASE, "rules-fk.json"), encoding="utf-8"))
@@ -23,6 +35,7 @@ qx_rows = json.load(open(os.path.join(BASE, "rules-qx.json"), encoding="utf-8"))
 surge_rows = json.load(open(os.path.join(BASE, "rules-surge.json"), encoding="utf-8"))
 xing_rows = json.load(open(os.path.join(BASE, "rules-xingjiu.json"), encoding="utf-8"))
 URL_FIX = load_url_fix(BASE)
+DATE = data_date(xing_rows, surge_rows)
 
 out = []
 for r in rows:
@@ -238,27 +251,42 @@ for _p in sh_packs:
     _p["src"] = "sh"
 packs += sh_packs
 
-help_html = (open(os.path.join(BASE, "help.html"), encoding="utf-8").read()
-             .replace("%DATE%", DATE)
-             .replace("%NW%", str(len(rows)))
-             .replace("%NF%", str(len(fk_rows)))
-             .replace("%NQ%", str(sum(1 for r in rows if not r["Surge"]["raw"])))
-             .replace("%NQX%", str(len(qx_rows)))
-             .replace("%QAD%", str(sum(1 for r in qx_rows if r["cat"] == "ad")))
-             .replace("%QVIP%", str(sum(1 for r in qx_rows if r["cat"] == "vip")))
-             .replace("%QSIGN%", str(sum(1 for r in qx_rows if r["cat"] == "sign")))
-             .replace("%QTOOL%", str(sum(1 for r in qx_rows if r["cat"] == "tool")))
-             .replace("%NQRAW%", str(sum(1 for r in qx_rows if r["raw"])))
-             .replace("%NS%", str(len(surge_rows)))
-             .replace("%NQR%", str(sum(1 for r in surge_rows if r["site"] == "QingRex")))
-             .replace("%NSON%", str(sum(1 for r in surge_rows if r["site"] == "Son")))
-             .replace("%NYF%", str(sum(1 for r in surge_rows if r["site"] == "yfamily")))
-             .replace("%NHEY%", str(sum(1 for r in surge_rows if r["site"] == "Hey-sayiwanna")))
-             .replace("%NX%", str(len(xing_rows)))
-             .replace("%NXLOON%", str(sum(1 for r in xing_rows if "loon" in r["urls"])))
-             .replace("%NXSG%", str(sum(1 for r in xing_rows if "surge" in r["urls"])))
-             .replace("%NXQX%", str(sum(1 for r in xing_rows if "qx" in r["urls"])))
-             .replace("%NXLOONONLY%", str(sum(1 for r in xing_rows if list(r["urls"]) == ["loon"]))))
+# 「仅 QuanX」= 有 QuanX raw 且没有 Loon / Surge / Egern raw；示例名单从同一集合动态取。
+qx_only_names = [r["name"] for r in rows
+                 if r["QuanX"]["raw"] and not any(r[f]["raw"] for f in ("Loon", "Surge", "Egern"))]
+HELP_STATS = {
+    "DATE": DATE,
+    "NW": str(len(rows)),
+    "NF": str(len(fk_rows)),
+    "NQ": str(len(qx_only_names)),
+    "NQEX": "、".join(qx_only_names[:6]),
+    "NQX": str(len(qx_rows)),
+    "QAD": str(sum(1 for r in qx_rows if r["cat"] == "ad")),
+    "QVIP": str(sum(1 for r in qx_rows if r["cat"] == "vip")),
+    "QSIGN": str(sum(1 for r in qx_rows if r["cat"] == "sign")),
+    "QTOOL": str(sum(1 for r in qx_rows if r["cat"] == "tool")),
+    "NQRAW": str(sum(1 for r in qx_rows if r["raw"])),
+    "NS": str(len(surge_rows)),
+    "NQR": str(sum(1 for r in surge_rows if r["site"] == "QingRex")),
+    "NSON": str(sum(1 for r in surge_rows if r["site"] == "Son")),
+    "NYF": str(sum(1 for r in surge_rows if r["site"] == "yfamily")),
+    "NHEY": str(sum(1 for r in surge_rows if r["site"] == "Hey-sayiwanna")),
+    "NX": str(len(xing_rows)),
+    "NXLOON": str(sum(1 for r in xing_rows if "loon" in r["urls"])),
+    "NXSG": str(sum(1 for r in xing_rows if "surge" in r["urls"])),
+    "NXQX": str(sum(1 for r in xing_rows if "qx" in r["urls"])),
+    "NXLOONONLY": str(sum(1 for r in xing_rows if list(r["urls"]) == ["loon"])),
+}
+help_html = open(os.path.join(BASE, "help.html"), encoding="utf-8").read()
+for _key, _value in HELP_STATS.items():
+    _token = "%%%s%%" % _key
+    _hits = help_html.count(_token)
+    if _hits < 1:
+        raise SystemExit("help.html 占位符 %s 未命中（期望至少出现 1 次）" % _token)
+    help_html = help_html.replace(_token, _value)
+_leftover = sorted(set(re.findall(r"%[A-Z]+%", help_html)))
+if _leftover:
+    raise SystemExit("help.html 存在未定义占位符: " + ", ".join(_leftover))
 toc = []
 
 
@@ -294,15 +322,16 @@ data = {
 }
 
 tpl = open(os.path.join(BASE, "template.html"), encoding="utf-8").read()
+for _token in ("__TOTAL__", "__DATE__", "__DATA__", "__PACKS__", "__CONFIG__"):
+    _hits = tpl.count(_token)
+    if _hits < 1 or (_token in ("__DATA__", "__PACKS__", "__CONFIG__") and _hits != 1):
+        raise SystemExit("template.html 占位符 %s 出现 %d 次（注入点应为 1 次）" % (_token, _hits))
 total = len(rows) + len(fk_rows) + len(qx_rows) + len(surge_rows) + len(xing_rows)
-page = tpl.replace("__TOTAL__", format(total, ",")).replace("__DATE__", DATE)
-page = page.replace("__DATA__", json_for_html(data))
-page = page.replace("__PACKS__", json_for_html(packs))
-page = page.replace("__CONFIG__", json_for_html(js_config()))
-with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
-    f.write(page)
-with open(os.path.join(BASE, "packs.json"), "w", encoding="utf-8") as f:
-    json.dump(packs, f, ensure_ascii=False, indent=1)
+page = (tpl.replace("__TOTAL__", format(total, ",")).replace("__DATE__", DATE)
+        .replace("__DATA__", json_for_html(data))
+        .replace("__PACKS__", json_for_html(packs))
+        .replace("__CONFIG__", json_for_html(js_config())))
+packs_text = json.dumps(packs, ensure_ascii=False, indent=1)
 
 
 def _readme_stats():
@@ -342,11 +371,48 @@ new_readme, readme_hits = re.subn(
     readme, count=1, flags=re.S)
 if readme_hits != 1:
     raise SystemExit("README.md 缺少 <!-- AUTO:STATS:START --> / <!-- AUTO:STATS:END --> 标记")
-if new_readme != readme:
-    with open(readme_path, "w", encoding="utf-8") as f:
-        f.write(new_readme)
 
-print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "surge", len(surge_rows),
-      "xin", len(xing_rows), "total", total, "packs", len(packs),
-      "types", dict(Counter(rec["type"] for rec in out)),
-      "html KB", round(len(page.encode()) / 1024, 1))
+
+def atomic_write(path, data):
+    tmp = path + ".tmp"
+    try:
+        with open(tmp, "wb") as f:
+            f.write(data)
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+
+
+def main(argv):
+    outputs = (
+        ("index.html", page.encode("utf-8")),
+        ("packs.json", packs_text.encode("utf-8")),
+        ("README.md", new_readme.encode("utf-8")),
+    )
+    if "--check" in argv:
+        stale = []
+        for name, data_bytes in outputs:
+            path = os.path.join(BASE, name)
+            if not os.path.exists(path) or open(path, "rb").read() != data_bytes:
+                stale.append(name)
+        if stale:
+            print("构建产物未同步（需重跑 python3 build.py）: " + ", ".join(stale), file=sys.stderr)
+            return 1
+        print("OK: index.html / packs.json / README.md 与当前模板、help.html 和数据一致")
+        return 0
+    # 所有校验（占位符、README 标记）都在上面完成，这里才原子写盘，避免半更新。
+    for name, data_bytes in outputs:
+        path = os.path.join(BASE, name)
+        if os.path.exists(path) and open(path, "rb").read() == data_bytes:
+            continue
+        atomic_write(path, data_bytes)
+    print("wool", len(rows), "fk", len(fk_rows), "qx", len(qx_rows), "surge", len(surge_rows),
+          "xin", len(xing_rows), "total", total, "packs", len(packs),
+          "types", dict(Counter(rec["type"] for rec in out)),
+          "html KB", round(len(page.encode()) / 1024, 1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

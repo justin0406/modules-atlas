@@ -1,14 +1,14 @@
 <div class="help">
 <h2>这份库是什么</h2>
-<p>合并八个来源：<code>fmz200/wool_scripts</code> <b>%NW% 条</b>、<code>fkingikelee/fkikelee</code> <b>%NF% 条</b>、<code>ZenmoFeiShi/Qx</code> <b>%NQX% 条</b>、四个 Surge 模块库 <b>%NS% 条</b>（QingRex %NQR% / Son %NSON% / yfamily %NYF% / Hey-sayiwanna %NHEY%）+ <code>XinG9</code>（杏九の仓库）<b>%NX% 条</b>。页面不再按来源分栏，而是把全部模块统一归入七类：<b>去广告、功能增强、网络工具、签到任务、应用解锁、面板、管理工具</b>；在左侧「类型」里筛选，列表按类型分组浏览。来源只在每条模块介绍行首简注为「来源 xxx」，整包页同样平铺并在介绍行标注。可按应用名、类型、文件名、作者、备注或序号搜索。数据抓取于 %DATE%，上游更新后重跑解析脚本与 <code>build.py</code>。</p>
+<p>合并八个来源：<code>fmz200/wool_scripts</code> <b>%NW% 条</b>、<code>fkingikelee/fkikelee</code> <b>%NF% 条</b>、<code>ZenmoFeiShi/Qx</code> <b>%NQX% 条</b>、四个 Surge 模块库 <b>%NS% 条</b>（QingRex %NQR% / Son %NSON% / yfamily %NYF% / Hey-sayiwanna %NHEY%）+ <code>XinG9</code>（杏九の仓库）<b>%NX% 条</b>。页面不再按来源分栏，而是把全部模块统一归入七类：<b>去广告、功能增强、网络工具、签到任务、应用解锁、面板、管理工具</b>；在左侧「类型」里筛选，列表按类型分组浏览。来源只在每条模块介绍行首简注为「来源 xxx」，整包页同样平铺并在介绍行标注。可按应用名、类型、文件名、作者、备注或序号搜索。数据更新至 %DATE%（取上游条目最新日期），上游更新后重跑解析脚本与 <code>build.py</code>。</p>
 
 <h2>wool_scripts（fmz200）</h2>
 <ul>
 <li>Loon <code>Loon/plugin/split/partX/Name.lpx</code>；QuanX <code>QuantumultX/rewrite/split/partX/Name.snippet</code>；Surge <code>Surge/module/split/partX/Name.sgmodule</code>；Egern 复用 Surge 文件。</li>
 <li>分区按名称首字母 / 拼音分桶：<code>part!!</code> 仅广告联盟 1 条，<code>part1</code>–<code>part5</code> 数字开头，其余 partA–partZ。</li>
 <li>导入入口：Surge / Egern 走 <code>api.boxjs.app/…/install-module</code>；Loon 走 <code>nsloon.com/openloon/import</code>；QuanX 走 <code>quantumult.app/x/open-app/add-resource</code>（tag 带「@奶思」）。</li>
-<li><span class="warn">个别条目只有 QuanX 版</span>（当前 %NQ% 条，例如 Clubmed、东方航空、EMS微信小程序、锦江荟、Stay、兴业生活）：这些在列表里会标「仅 QuanX」，可直接 ⇄ 转换。</li>
-<li>上游 README 有 16 条带括号的 QuanX 导入链被截断（Markdown 遇 <code>)</code> 提前结束），本库已按同一模板重生成修复。</li>
+<li><span class="warn">个别条目只有 QuanX 版</span>（当前 %NQ% 条，例如 %NQEX%）：这些在列表里会标「仅 QuanX」，可直接 ⇄ 转换。</li>
+<li>上游 README 里带括号的 QuanX 导入链部分被截断（Markdown 遇 <code>)</code> 提前结束），本库已按同一模板重生成修复。</li>
 </ul>
 
 <h2>ikeLee（仅 Loon）</h2>

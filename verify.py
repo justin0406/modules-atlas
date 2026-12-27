@@ -3,6 +3,7 @@
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.parse
 from collections import Counter
@@ -251,7 +252,7 @@ def main():
     with open(os.path.join(BASE, "index.html"), encoding="utf-8") as fh:
         page = fh.read()
     for placeholder in ("__DATA__", "__PACKS__", "__CONFIG__", "__TOTAL__", "__DATE__",
-                        "%NW%", "%NF%", "%NQ%", "%DATE%", "%NQX%", "%QAD%", "%QVIP%",
+                        "%NW%", "%NF%", "%NQ%", "%NQEX%", "%DATE%", "%NQX%", "%QAD%", "%QVIP%",
                         "%QSIGN%", "%QTOOL%", "%NQRAW%", "%NS%", "%NQR%", "%NSON%", "%NYF%", "%NHEY%",
                         "%NX%", "%NXLOON%", "%NXSG%", "%NXQX%", "%NXLOONONLY%"):
         if placeholder in page:
@@ -424,6 +425,13 @@ def main():
             for key, count in expected_rows:
                 if not re.search(r"\[[^\]]*\]\([^)]*%s[^)]*\)[^\n]*\| %d \|" % (re.escape(key), count), block):
                     errors.append(f"README 来源条数未同步: {key} != {count}")
+
+    # 与当前 template.html / help.html / 数据源重建结果逐字节对比，捕获模板或 help 改了但未重建的陈旧产物。
+    proc = subprocess.run([sys.executable, os.path.join(BASE, "build.py"), "--check"],
+                          capture_output=True, text=True, cwd=BASE)
+    if proc.returncode != 0:
+        detail = " / ".join((proc.stderr or proc.stdout).strip().splitlines()[:3])
+        errors.append("index.html / packs.json / README.md 与当前模板、help.html 或数据不一致: " + detail)
 
     if errors:
         print("\n".join(errors), file=sys.stderr)
