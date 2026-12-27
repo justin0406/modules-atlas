@@ -179,6 +179,18 @@ def json_for_html(obj):
             .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
 
 
+def json_for_parse(obj):
+    """把 JSON 包成 `JSON.parse("...")` 用的 JS 字符串字面量（供大数据走引擎快路径）。
+
+    内层仍是 json_for_html 的 JSON 文本；外层按 JSON/JS 字符串规则转义引号、反斜杠与
+    控制字符，并兜底转义 < > & 与 U+2028/2029，保证不会闭合 <script> 且字节确定。
+    """
+    inner = json_for_html(obj)
+    text = json.dumps(inner, ensure_ascii=False)
+    return (text.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
+            .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
+
+
 def js_config():
     return {
         "repo": REPO_W,

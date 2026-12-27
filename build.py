@@ -13,8 +13,8 @@ from collections import Counter
 
 from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
                       xingjiu_type)
-from common import (CLIENT_FIELDS, DIR, EXT, apply_url_fix, json_for_html, js_config,
-                    load_url_fix, wool_rel_path)
+from common import (CLIENT_FIELDS, DIR, EXT, apply_url_fix, json_for_html, json_for_parse,
+                    js_config, load_url_fix, wool_rel_path)
 from packs_data import build_packs
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -340,7 +340,7 @@ def render(base=BASE):
     page = render_template(template, {
         "__TOTAL__": format(total, ","),
         "__DATE__": date,
-        "__DATA__": json_for_html(data),
+        "__DATA__": json_for_parse(data),
         "__PACKS__": json_for_html(packs),
         "__CONFIG__": json_for_html(js_config()),
     })

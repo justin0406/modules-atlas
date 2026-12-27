@@ -33,10 +33,21 @@ def extract_const(page, name):
     if start < 0:
         raise SystemExit(f"index.html 缺少 {marker!r}")
     start += len(marker)
+    wrapped = page.startswith("JSON.parse(", start)
+    if wrapped:
+        start += len("JSON.parse(")
     try:
         obj, end = json.JSONDecoder().raw_decode(page, start)
     except json.JSONDecodeError as exc:
         raise SystemExit(f"index.html 的 {name} 不是合法 JSON: {exc}")
+    if wrapped:
+        if not isinstance(obj, str) or page[end:end + 1] != ")":
+            raise SystemExit(f"index.html 的 {name} JSON.parse 参数不是字符串")
+        end += 1
+        try:
+            obj = json.loads(obj)
+        except json.JSONDecodeError as exc:
+            raise SystemExit(f"index.html 的 {name} 不是合法 JSON: {exc}")
     if page[end:end + 1] != ";":
         raise SystemExit(f"index.html 的 {name} 后缺少分号")
     return obj
