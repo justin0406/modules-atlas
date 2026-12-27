@@ -1571,16 +1571,16 @@
   "Loon": {
    "raw": "https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/split/partC/CSDN.lpx"
   },
-  "file": "csdn.sgmodule",
+  "file": "CSDN.sgmodule",
   "part": "partC",
   "QuanX": {
    "raw": "https://github.com/fmz200/wool_scripts/raw/main/QuantumultX/rewrite/split/partC/CSDN.snippet"
   },
   "Surge": {
-   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/csdn.sgmodule"
+   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/CSDN.sgmodule"
   },
   "Egern": {
-   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/csdn.sgmodule"
+   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/CSDN.sgmodule"
   }
  },
  {
@@ -1589,16 +1589,16 @@
   "Loon": {
    "raw": "https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/split/partC/Caixin.lpx"
   },
-  "file": "CaiXin.sgmodule",
+  "file": "Caixin.sgmodule",
   "part": "partC",
   "QuanX": {
    "raw": "https://github.com/fmz200/wool_scripts/raw/main/QuantumultX/rewrite/split/partC/Caixin.snippet"
   },
   "Surge": {
-   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/CaiXin.sgmodule"
+   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/Caixin.sgmodule"
   },
   "Egern": {
-   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/CaiXin.sgmodule"
+   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/Caixin.sgmodule"
   }
  },
  {
@@ -7781,16 +7781,16 @@
   "Loon": {
    "raw": "https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/split/partS/ShenZhenTong.lpx"
   },
-  "file": "ShenzhenTong.sgmodule",
+  "file": "ShenZhenTong.sgmodule",
   "part": "partS",
   "QuanX": {
    "raw": "https://github.com/fmz200/wool_scripts/raw/main/QuantumultX/rewrite/split/partS/ShenZhenTong.snippet"
   },
   "Surge": {
-   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partS/ShenzhenTong.sgmodule"
+   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partS/ShenZhenTong.sgmodule"
   },
   "Egern": {
-   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partS/ShenzhenTong.sgmodule"
+   "raw": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partS/ShenZhenTong.sgmodule"
   }
  },
  {

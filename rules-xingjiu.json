@@ -19,7 +19,7 @@
   "name": "百度地图去广告",
   "stem": "BaiduMap",
   "category": "去广告",
-  "desc": "移除开屏广告、首页横幅广告、底栏想出门先问我、底栏打车首页横幅广告、底栏打车「六折起」/详情页底部「特惠」角标与「一键打车立享优惠/酒店预订7折起」浮条/搜索联想「特惠打车领券」横条/路线「车道级焕新/AI副驾进化」气泡/打车页「超划算」/搜索「双旦」/我的店铺「抄底价」角标、登录有好礼与打车页弹窗、地点详情页头部「上古王冠」等游戏与酒店横幅广告及 CPC 广告、路线规划页「司乘安全保障」保险与「终点附近优惠酒店推荐」广告、我的页签到/天天领钱/出行保/借钱/热门活动/皮肤浮窗；非广告模块提供 15 个独立开关 关闭即可恢复",
+  "desc": "移除开屏广告、首页横幅广告、底栏「出行问想想」、底栏「打车」、首页横幅广告、底栏打车「六折起」/详情页底部「特惠」角标与「一键打车立享优惠/酒店预订7折起」浮条/搜索联想「特惠打车领券」横条/路线「车道级焕新/AI副驾进化」气泡/打车页「超划算」/搜索「双旦」/我的店铺「抄底价」角标、登录有好礼与打车页弹窗、地点详情页头部「上古王冠」等游戏与酒店横幅广告及 CPC 广告、路线规划页「司乘安全保障」保险与「终点附近优惠酒店推荐」广告、我的页签到/天天领钱/出行保/借钱/热门活动/皮肤浮窗；非广告模块提供 15 个独立开关 关闭即可恢复",
   "author": "杏九",
   "updated": "2026-12-26",
   "urls": {
@@ -153,6 +153,21 @@
  },
  {
   "id": "X12",
+  "slug": "BurgerKing",
+  "name": "汉堡王中国去广告",
+  "stem": "BurgerKing",
+  "category": "去广告",
+  "desc": "移除弹窗广告、首页顶部轮播、首页国王卡推广横幅、首页热门活动卡片、首页活动浮窗/新人专享券/推广通知条、优惠页顶部推广横幅、点餐页顶部推广横幅与弹窗广告、点餐券包横幅与搜索热词、订单详情页与支付页广告及商城页国王卡横幅",
+  "author": "杏九",
+  "updated": "2026-12-27",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.sgmodule",
+   "qx": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.snippet"
+  }
+ },
+ {
+  "id": "X13",
   "slug": "Umetrip",
   "name": "航旅纵横去广告",
   "stem": "umetrip",
@@ -165,7 +180,7 @@
   }
  },
  {
-  "id": "X13",
+  "id": "X14",
   "slug": "Freshippo",
   "name": "盒马去广告",
   "stem": "Freshippo",
@@ -180,7 +195,7 @@
   }
  },
  {
-  "id": "X14",
+  "id": "X15",
   "slug": "H-Would-Group",
   "name": "华住会去广告",
   "stem": "H Would Group",
@@ -195,7 +210,7 @@
   }
  },
  {
-  "id": "X15",
+  "id": "X16",
   "slug": "Jin-Jiang-Hotels",
   "name": "锦江荟去广告",
   "stem": "Jin Jiang Hotels",
@@ -210,7 +225,7 @@
   }
  },
  {
-  "id": "X16",
+  "id": "X17",
   "slug": "KFC",
   "name": "肯德基去广告",
   "stem": "KFC",
@@ -225,7 +240,7 @@
   }
  },
  {
-  "id": "X17",
+  "id": "X18",
   "slug": "McDonalds",
   "name": "麦当劳去广告",
   "stem": "McDonalds",
@@ -238,7 +253,7 @@
   }
  },
  {
-  "id": "X18",
+  "id": "X19",
   "slug": "Maoyan",
   "name": "猫眼去广告",
   "stem": "Maoyan",
@@ -254,7 +269,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.list"
  },
  {
-  "id": "X19",
+  "id": "X20",
   "slug": "Paijitang",
   "name": "拍机堂去广告",
   "stem": "Paijitang",
@@ -267,7 +282,7 @@
   }
  },
  {
-  "id": "X20",
+  "id": "X21",
   "slug": "LuckinCoffee",
   "name": "瑞幸咖啡去广告",
   "stem": "LuckinCoffee",
@@ -283,7 +298,7 @@
   "list": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.list"
  },
  {
-  "id": "X21",
+  "id": "X22",
   "slug": "SamsClub",
   "name": "山姆去广告",
   "stem": "SamsClub",
@@ -296,7 +311,7 @@
   }
  },
  {
-  "id": "X22",
+  "id": "X23",
   "slug": "BTG-Homeinns",
   "name": "首旅如家去广告",
   "stem": "BTG-Homeinns",
@@ -311,7 +326,7 @@
   }
  },
  {
-  "id": "X23",
+  "id": "X24",
   "slug": "Taobao",
   "name": "淘宝去广告",
   "stem": "Taobao",
@@ -325,7 +340,7 @@
   }
  },
  {
-  "id": "X24",
+  "id": "X25",
   "slug": "Tmall",
   "name": "天猫去广告",
   "stem": "Tmall",
@@ -338,7 +353,7 @@
   }
  },
  {
-  "id": "X25",
+  "id": "X26",
   "slug": "Meruki",
   "name": "挖煤姬去广告",
   "stem": "Meruki",
@@ -351,7 +366,7 @@
   }
  },
  {
-  "id": "X26",
+  "id": "X27",
   "slug": "Walmart",
   "name": "沃尔玛去广告",
   "stem": "Walmart",
@@ -364,7 +379,7 @@
   }
  },
  {
-  "id": "X27",
+  "id": "X28",
   "slug": "Hilton",
   "name": "希尔顿荣誉客会去广告",
   "stem": "Hilton",
@@ -379,7 +394,7 @@
   }
  },
  {
-  "id": "X28",
+  "id": "X29",
   "slug": "Starbucks",
   "name": "星巴克中国去广告",
   "stem": "Starbucks",
@@ -392,7 +407,7 @@
   }
  },
  {
-  "id": "X29",
+  "id": "X30",
   "slug": "Atour",
   "name": "亚朵去广告",
   "stem": "Atour",
@@ -407,7 +422,7 @@
   }
  },
  {
-  "id": "X30",
+  "id": "X31",
   "slug": "Youku",
   "name": "优酷去广告",
   "stem": "Youku",
@@ -421,7 +436,7 @@
   }
  },
  {
-  "id": "X31",
+  "id": "X32",
   "slug": "Zhihu",
   "name": "知乎去广告",
   "stem": "Zhihu",
@@ -436,7 +451,7 @@
   }
  },
  {
-  "id": "X32",
+  "id": "X33",
   "slug": "3HK",
   "name": "3HK去广告",
   "stem": "3HK",
