@@ -75,7 +75,8 @@ common.py         共享常量、阈值与安装 / 转换链接构造
 classify.py       统一模块类型分类规则（去广告 / 功能增强 / 网络工具 / 签到任务 / 应用解锁 / 面板 / 管理工具）
 resolve.py        HEAD 实测上游文件名并生成 rules-urls.json（人工；周级 workflow 以 --only-new --report 只读抽查）
 rules-urls.json   实测文件名修正表（构建与 CLI 优先使用）
-build.py          生成 index.html / packs.json
+packs_data.py     整包 / 合集 / 依赖静态数据（28 项）
+build.py          render() 纯函数生成 index.html / packs.json / README.md 统计；--check 校验产物一致性
 verify.py         数据完整性校验
 test_links.py     链接 / 安装 / 转换三实现（Python / 前端 JS / CLI）黄金对拍（需 Node）
 template.html     页面模板
