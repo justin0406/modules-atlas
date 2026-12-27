@@ -31,19 +31,36 @@ def valid_url(value, schemes=("http", "https")):
 
 
 def extract_const(page, name):
-    """用 JSONDecoder 直接从页面提取 const NAME = <json>;，不依赖换行/压缩格式。"""
+    """用 JSONDecoder 从页面提取 const NAME = <json>; 或 const NAME = JSON.parse("<json>");。
+
+    不依赖换行/压缩格式；两种注入形态都支持（DATA 走 JSON.parse，小对象可直接字面量）。
+    """
     marker = "const %s = " % name
     start = page.find(marker)
     if start < 0:
         return None
     start += len(marker)
+    decoder = json.JSONDecoder()
+    wrapped = page.startswith("JSON.parse(", start)
+    if wrapped:
+        start += len("JSON.parse(")
     try:
-        obj, end = json.JSONDecoder().raw_decode(page, start)
+        obj, end = decoder.raw_decode(page, start)
     except json.JSONDecodeError:
         return None
     pos = end
     while pos < len(page) and page[pos] in " \t\r\n":
         pos += 1
+    if wrapped:
+        if not isinstance(obj, str) or pos >= len(page) or page[pos] != ")":
+            return None
+        pos += 1
+        while pos < len(page) and page[pos] in " \t\r\n":
+            pos += 1
+        try:
+            obj = json.loads(obj)
+        except json.JSONDecodeError:
+            return None
     if pos >= len(page) or page[pos] != ";":
         return None
     return obj

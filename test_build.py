@@ -188,6 +188,12 @@ class BuildTest(unittest.TestCase):
             self.assertEqual(build.main(["--check"]), 0)
         self.assertIn("OK:", buf.getvalue())
 
+    def test_render_uses_json_parse_for_data(self):
+        page = build.render()["page"]
+        self.assertIn('const DATA = JSON.parse("', page)
+        self.assertNotIn("const DATA = {", page)
+        self.assertNotIn("</script>", page.split('const DATA = JSON.parse("', 1)[1].split('");', 1)[0])
+
     def test_packs_are_fresh_copies(self):
         a = build_packs()
         b = build_packs()
@@ -347,7 +353,33 @@ class ParseCommonTest(unittest.TestCase):
         self.assertIn("VERIFY_SITE_MIN_COUNT", verify_src)
 
 
+class JsonForParseTest(unittest.TestCase):
+    def test_roundtrip_script_safety_and_determinism(self):
+        obj = {"text": '</script><script>"x" & \\ \u2028\u2029 中文 \n', "rows": [{"id": 1}]}
+        literal = common.json_for_parse(obj)
+        for bad in ("<", ">", "&", "\u2028", "\u2029"):
+            self.assertNotIn(bad, literal)
+        # 外层是合法字符串字面量，解码得到内层 JSON 文本，再解析回原对象
+        inner = json.loads(literal)
+        self.assertEqual(inner, common.json_for_html(obj))
+        self.assertEqual(json.loads(inner), obj)
+        self.assertEqual(common.json_for_parse(obj), literal)
+        self.assertTrue(literal.startswith('"') and literal.endswith('"'))
+
+
 class VerifyExtractTest(unittest.TestCase):
+    def test_extract_const_json_parse_form(self):
+        payload = {"a": "x;\ny", "b": [1, 2], "html": "</script><&>", "sep": "\u2028"}
+        page = "const DATA = JSON.parse(%s);\nconst NEXT = 1;\n" % common.json_for_parse(payload)
+        self.assertEqual(verify.extract_const(page, "DATA"), payload)
+        self.assertEqual(verify.extract_const('const DATA = JSON.parse("[1]") ;', "DATA"), [1])
+        # 非法包裹形态 / 非字符串参数 / 内层非 JSON / 缺分号 → None
+        self.assertIsNone(verify.extract_const('const DATA = JSON.parse("[1]";', "DATA"))
+        self.assertIsNone(verify.extract_const('const DATA = JSON.parse("[1]")', "DATA"))
+        self.assertIsNone(verify.extract_const("const DATA = JSON.parse(123);", "DATA"))
+        self.assertIsNone(verify.extract_const('const DATA = JSON.parse("not json");', "DATA"))
+        self.assertIsNone(verify.extract_const("const DATA = JSON.parse();", "DATA"))
+
     def test_extract_const_from_real_page(self):
         with open(os.path.join(BASE, "index.html"), encoding="utf-8") as fh:
             page = fh.read()
