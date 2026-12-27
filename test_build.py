@@ -240,6 +240,39 @@ class BuildTest(unittest.TestCase):
             self.assertIn("%%%s%%" % key, help_tpl, "help.html 缺少占位符 %%%s%%" % key)
 
 
+class DupTest(unittest.TestCase):
+    def test_compute_dups_groups_and_stats(self):
+        rows = [
+            {"id": 1, "name": " 爱奇艺 ", "src": "w", "type": "去广告"},
+            {"id": "S1", "name": "爱奇艺", "src": "s", "type": "功能增强"},
+            {"id": "S2", "name": "爱奇艺", "src": "s", "type": "功能增强"},
+            {"id": "X1", "name": "唯一", "src": "x", "type": "去广告"},
+        ]
+        out = build.compute_dups(rows)
+        self.assertEqual(out[0]["dup"], [3, 2, 2])
+        self.assertEqual(out[1]["dup"], [3, 2, 2])
+        self.assertEqual(out[2]["dup"], [3, 2, 2])
+        self.assertNotIn("dup", out[3])
+
+    def test_current_rows_dup_invariant(self):
+        res = build.render()
+        rows = res["rows"]
+        self.assertEqual(len(rows), res["total"])
+        groups = {}
+        for r in rows:
+            groups.setdefault(build.name_key(r["name"]), []).append(r)
+        for r in rows:
+            g = groups[build.name_key(r["name"])]
+            if len(g) > 1:
+                self.assertEqual(r.get("dup"), [len(g), len({x["src"] for x in g}),
+                                                len({x["type"] for x in g})])
+                self.assertGreaterEqual(r["dup"][0], 2)
+            else:
+                self.assertNotIn("dup", r)
+        # 只提示不合并：每个名称组内的行全部保留
+        self.assertEqual(sum(len(g) for g in groups.values()), len(rows))
+
+
 class ParseCommonTest(unittest.TestCase):
     def test_run_parser_success_writes_exact_json_and_calls_after(self):
         with tempfile.TemporaryDirectory() as tmp:

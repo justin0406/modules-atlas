@@ -60,6 +60,28 @@ def load_sources(base=BASE):
     }
 
 
+def name_key(name):
+    """同应用归并键：折叠空白 + 转小写（仅用于同名提示分组，不用于合并/删除）。"""
+    return " ".join(str(name or "").split()).lower()
+
+
+def compute_dups(rows):
+    """按规范化名称分组，给组内每行写入 dup: [组内总数, 来源数, 类型数]（唯一名称不写）。
+
+    只做页面提示（同应用多条 / 跨类型），不合并、不删除任何行。
+    """
+    groups = {}
+    for rec in rows:
+        groups.setdefault(name_key(rec["name"]), []).append(rec)
+    for group in groups.values():
+        if len(group) < 2:
+            continue
+        info = [len(group), len({r["src"] for r in group}), len({r["type"] for r in group})]
+        for rec in group:
+            rec["dup"] = list(info)
+    return rows
+
+
 def build_rows(wool_rows, fk_rows, qx_rows, surge_rows, xing_rows, url_fix):
     """五源统一投影为页面 rows，并按 TYPE_ORDER 稳定排序；返回 (rows, used_types)。"""
     out = []
@@ -166,6 +188,7 @@ def build_rows(wool_rows, fk_rows, qx_rows, surge_rows, xing_rows, url_fix):
     # 页面只按模块类型区分：rows 按统一类型顺序排列，同类型内保留各来源原有顺序。
     type_rank = {name: i for i, name in enumerate(TYPE_ORDER)}
     out.sort(key=lambda rec: type_rank[rec["type"]])
+    compute_dups(out)
     used_types = [name for name in TYPE_ORDER if any(rec["type"] == name for rec in out)]
     return out, used_types
 

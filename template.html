@@ -197,6 +197,14 @@ dialog.sheet::backdrop{background:rgba(10,10,12,.5)}
 .copyline:hover{background:var(--hover)}
 .sheet-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:11.5px;
   line-height:1.65;color:var(--faint)}
+.sheet-dups{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.sheet-dups-title{margin:0 0 6px;font-size:12px;font-weight:600;color:var(--muted)}
+.dup-row{display:flex;align-items:baseline;gap:8px;width:100%;border:0;background:transparent;
+  text-align:left;padding:5px 6px;border-radius:4px;font-size:12px;color:var(--muted)}
+.dup-row:hover{background:var(--hover);color:var(--ink)}
+.dup-id{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--faint);white-space:nowrap}
+.dup-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);font-weight:600}
+.dup-meta{margin-left:auto;white-space:nowrap;font-size:11px;color:var(--faint)}
 
 /* —— 页脚与提示 —— */
 .site-footer{border-top:1px solid var(--line);padding:20px 22px calc(32px + env(safe-area-inset-bottom));
@@ -419,6 +427,17 @@ function highlight(text, q){
 function packSource(p){
   return p.src === 'f' ? 'ikeLee' : p.src === 'sh' ? 'Script-Hub' : 'fmz200';
 }
+// 同应用分组键需与 build.py 的 name_key() 一致：折叠空白 + 小写；仅用于提示，不合并/删除行。
+function nameKey(s){
+  return String(s == null ? '' : s).trim().replace(/\s+/g, ' ').toLowerCase();
+}
+function rowIdx(r){
+  return isFk(r) || isQx(r) || isS(r) || isX(r) ? r.id : '#' + r.id;
+}
+function dupText(r){
+  if(!r.dup) return '';
+  return '同应用 ' + r.dup[0] + ' 条' + (r.dup[2] > 1 ? '（跨类型）' : '');
+}
 // 搜索热路径：启动时一次性预计算小写检索串与排序键，避免每次按键重复 toLowerCase。
 // 语义与旧实现一致：id 只做全等，part 只做全等，其余字段做子串匹配。
 for(const r of DATA.rows){
@@ -509,15 +528,16 @@ function rowHTML(r){
   const q = state.q.trim();
   const prefix = q ? [r.type] : [];
   const src = '来源 ' + (r.source || '');
+  const dup = dupText(r);
   let meta;
-  if(fk) meta = [...prefix, src, r.note].filter(Boolean).join(' · ');
+  if(fk) meta = [...prefix, src, dup, r.note].filter(Boolean).join(' · ');
   else if(qx){
-    meta = [...prefix, src, r.schedule, r.note].filter(Boolean).join(' · ');
+    meta = [...prefix, src, dup, r.schedule, r.note].filter(Boolean).join(' · ');
   } else if(sg){
-    meta = [...prefix, src, r.author, r.note].filter(Boolean).join(' · ');
+    meta = [...prefix, src, dup, r.author, r.note].filter(Boolean).join(' · ');
   } else if(xg){
-    meta = [...prefix, src, r.author, r.updated, r.note].filter(Boolean).join(' · ');
-  } else meta = [...prefix, src, r.file].filter(Boolean).join(' · ');
+    meta = [...prefix, src, dup, r.author, r.updated, r.note].filter(Boolean).join(' · ');
+  } else meta = [...prefix, src, dup, r.file].filter(Boolean).join(' · ');
   let action;
   if(taskOnly){
     action = '<button type="button" class="go ghost" data-copy="' + esc(r.task || '') + '">复制任务</button>';
@@ -529,7 +549,7 @@ function rowHTML(r){
   }
   const canConv = !qx || !!r.raw;
   return '<li class="entry">' +
-    '<span class="idx">' + esc(fk || qx || sg || xg ? r.id : '#' + r.id) + '</span>' +
+    '<span class="idx">' + esc(rowIdx(r)) + '</span>' +
     '<div class="entry-main"><div class="entry-name"><span class="nm">' + highlight(r.name, q) + '</span>' +
     '</div>' +
     '<div class="entry-meta" title="' + esc(meta) + '">' + esc(meta) + '</div></div>' +
@@ -669,6 +689,8 @@ function openConv(id){
   const srcLabel = NAME[c] + ' 模块';
   const conv = list.length ? shURL(r, list[0]) : '';
   const raw = rawURL(r, c);
+  const key = nameKey(r.name);
+  const dupOthers = r.dup ? DATA.rows.filter(x => x !== r && nameKey(x.name) === key) : [];
   sheet.innerHTML = '<div class="sheet-body">' +
     '<div class="sheet-head"><div><h2 class="sheet-title" id="sheet-title">' + esc(r.name) + '</h2>' +
     '<p class="sheet-sub">源：' + esc(srcLabel) + ' · Script-Hub 本地转换</p></div>' +
@@ -681,6 +703,13 @@ function openConv(id){
     esc(list[0] ? list[0].label : '') + '）</button>' +
     '<button type="button" class="copyline" data-copy="' + esc(raw) + '">复制源文件链接</button>' +
     (r.list ? '<button type="button" class="copyline" data-copy="' + esc(r.list) + '">复制 QuanX 分流链接（.list）</button>' : '') +
+    (dupOthers.length ? '<div class="sheet-dups"><p class="sheet-dups-title">同应用另有 ' + dupOthers.length + ' 条' +
+      (r.dup[2] > 1 ? '（跨类型）' : '') + '</p>' + dupOthers.map(x =>
+      '<button type="button" class="dup-row" data-conv="' + esc(x.id) + '">' +
+      '<span class="dup-id">' + esc(rowIdx(x)) + '</span>' +
+      '<span class="dup-name">' + esc(x.name) + '</span>' +
+      '<span class="dup-meta">' + esc((x.source || '') + ' · ' + (x.type || '')) + '</span></button>').join('') +
+      '</div>' : '') +
     '<p class="sheet-note">目标 App 需先安装 Script-Hub 模块（「整包 / 合集」页），转换由该模块在本地完成。QuanX 只能作为来源，不能作为目标。</p>' +
     '</div>';
   if(typeof sheet.showModal === 'function'){
@@ -778,6 +807,8 @@ listEl.addEventListener('click', e => {
   }
 });
 sheet.addEventListener('click', e => {
+  const cv = e.target.closest('[data-conv]');
+  if(cv){ openConv(cv.dataset.conv); return; }
   if(e.target === sheet){ closeConv(); return; }
   if(e.target.closest('[data-close]')){ closeConv(); return; }
   const cp = e.target.closest('[data-copy]');

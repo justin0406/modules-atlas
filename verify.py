@@ -257,6 +257,7 @@ def main():
                         "%NX%", "%NXLOON%", "%NXSG%", "%NXQX%", "%NXLOONONLY%"):
         if placeholder in page:
             errors.append(f"index.html 仍有未替换的占位符: {placeholder}")
+    dup_summary = None
     if "const DATA = " not in page or "const PACKS = " not in page or "const CONFIG = " not in page:
         errors.append("index.html 未注入数据")
     else:
@@ -300,6 +301,30 @@ def main():
                     if any(k in row for k in ("badge", "version", "kind", "update"))]
             if dead:
                 errors.append(f"index.html rows 仍含模板未引用的死字段: {dead[:5]}")
+            # 同应用提示分组独立重算：dup = [组内总数, 来源数, 类型数]；唯一名称不得带 dup
+            groups = {}
+            for row in page_rows:
+                key = " ".join(str(row.get("name") or "").split()).lower()
+                groups.setdefault(key, []).append(row)
+            dup_bad = 0
+            for row in page_rows:
+                key = " ".join(str(row.get("name") or "").split()).lower()
+                group = groups[key]
+                want_dup = ([len(group), len({r.get("src") for r in group}),
+                             len({r.get("type") for r in group})] if len(group) > 1 else None)
+                if want_dup is None:
+                    if "dup" in row:
+                        errors.append(f"index.html 唯一名称行不应带 dup: {row.get('name')}")
+                        dup_bad += 1
+                elif row.get("dup") != want_dup:
+                    errors.append(f"index.html 同应用分组 dup 字段不一致: {row.get('name')}")
+                    dup_bad += 1
+                if dup_bad >= 5:
+                    break
+            multi = [g for g in groups.values() if len(g) > 1]
+            cross = [g for g in multi if len({r.get("src") for r in g}) > 1]
+            conflict = [g for g in multi if len({r.get("type") for r in g}) > 1]
+            dup_summary = (len(multi), len(cross), len(conflict))
             by_id = {r["id"]: r for r in wool}
             for row in data.get("rows", []):
                 if row.get("src") != "w":
@@ -439,6 +464,8 @@ def main():
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
+    if dup_summary is not None:
+        print("同应用分组（仅提示，不合并）: 多行 %d 组 / 跨来源 %d 组 / 跨类型 %d 组" % dup_summary)
     print(f"OK: wool {len(wool)} / ikeLee {len(fk)} / QX {len(qx)} / Surge {len(surge)} / XinG9 {len(xing)} / packs {len(packs)} / 链接修正 {len(url_fix)}")
     return 0
 
