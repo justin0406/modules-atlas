@@ -85,6 +85,9 @@ jobs:
       - name: 链接黄金对拍
         run: python test_links.py
 
+      - name: 分类快照与单元测试
+        run: python test_build.py
+
       - name: 提交变更
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

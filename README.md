@@ -79,6 +79,8 @@ packs_data.py     整包 / 合集 / 依赖静态数据（28 项）
 build.py          render() 纯函数生成 index.html / packs.json / README.md 统计；--check 校验产物一致性
 verify.py         数据完整性校验
 test_links.py     链接 / 安装 / 转换三实现（Python / 前端 JS / CLI）黄金对拍（需 Node）
+test_build.py     分类规则 / 全量快照、构建纯函数与占位符、解析壳单测（纯标准库）
+tests/classify_snapshot.json  现网全量分类快照（3,910 行，防分类规则漂移）
 template.html     页面模板
 help.html         「使用须知」内容
 wool.py / wool    CLI
