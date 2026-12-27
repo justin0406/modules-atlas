@@ -84,6 +84,11 @@ def wool_raw_url(part, stem, client):
     return REPO_W + DIR[client] + part + "/" + stem + EXT[client]
 
 
+def wool_rel_path(raw):
+    """rules.json 只存 raw：按 REPO_W 前缀反推仓库内相对路径（不再存 path 字段）。"""
+    return raw[len(REPO_W):] if raw and raw.startswith(REPO_W) else ""
+
+
 def fk_raw_url(stem):
     return REPO_F + "lpx/" + stem + ".lpx"
 

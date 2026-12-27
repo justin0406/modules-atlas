@@ -33,7 +33,9 @@
 
 ## 自动同步
 
-每天 **02:17（北京时间）** GitHub Actions 会拉取各上游清单/站点快照（含 ZenmoFeiShi/Qx、surge.qingr.moe、son.zhiaon.top、yfamilys.com/surge、Hey-sayiwanna/Surge-Modules、xingjiu29.github.io/XinG9/data/plugins.json），重新解析、构建并校验。README 上方的来源与条数统计由 `build.py` 自动重写，随之一起提交；只有内容有变化才提交，Pages 自动重建。也可以在 Actions 页手动运行「同步上游规则」。
+每天 **02:17（北京时间）** GitHub Actions 会拉取各上游清单/站点快照（含 ZenmoFeiShi/Qx、surge.qingr.moe、son.zhiaon.top、yfamilys.com/surge、Hey-sayiwanna/Surge-Modules、xingjiu29.github.io/XinG9/data/plugins.json），重新解析、构建并校验，提交前还会跑 `test_links.py` 做 Python / 前端 JS / CLI 三实现链接对拍。README 上方的来源与条数统计由 `build.py` 自动重写，随之一起提交；只有内容有变化才提交，Pages 自动重建。也可以在 Actions 页手动运行「同步上游规则」。
+
+每周一 **11:23（北京时间）** 另有一个独立的只读 workflow「上游链接活性抽查」：运行 `resolve.py --only-new --report` 探测尚无修正记录的链接，把确认失效/可修正清单写到运行摘要（不写回 `rules-urls.json`、不提交，也不影响每日同步）。确认需要写回时人工运行 `python3 resolve.py --only-new`。`rules.csv` 默认不再生成，需要本地查看时运行 `python3 parse.py --csv`。
 
 ## 命令行
 
@@ -70,14 +72,17 @@ parse_surge.py    解析 qingr.html / son.json / yfamily.html / hey.tar.gz
 parse_xingjiu.py  解析 XinG9 的 data/plugins.json（xingjiu.json）
 common.py         共享常量与安装 / 转换链接构造
 classify.py       统一模块类型分类规则（去广告 / 功能增强 / 网络工具 / 签到任务 / 应用解锁 / 面板 / 管理工具）
-resolve.py        HEAD 实测上游文件名并生成 rules-urls.json
+resolve.py        HEAD 实测上游文件名并生成 rules-urls.json（人工；周级 workflow 以 --only-new --report 只读抽查）
 rules-urls.json   实测文件名修正表（构建与 CLI 优先使用）
 build.py          生成 index.html / packs.json
 verify.py         数据完整性校验
+test_links.py     链接 / 安装 / 转换三实现（Python / 前端 JS / CLI）黄金对拍（需 Node）
 template.html     页面模板
 help.html         「使用须知」内容
 wool.py / wool    CLI
 .github/workflows/sync-upstream.yml   每日同步
+.github/workflows/liveness.yml        每周链接活性只读抽查
+.github/workflows/ci.yml              只读 CI（verify + 链接对拍）
 ```
 
 ## 手动更新

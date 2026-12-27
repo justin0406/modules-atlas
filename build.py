@@ -10,7 +10,7 @@ from collections import Counter
 from classify import (SOURCE_LABELS, TYPE_ORDER, fk_type, qx_type, surge_type, wool_type,
                       xingjiu_type)
 from common import (CLIENT_FIELDS, DIR, EXT, REPO_F, REPO_W, apply_url_fix, install_url,
-                    json_for_html, js_config, load_url_fix)
+                    json_for_html, js_config, load_url_fix, wool_rel_path)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SH_MODULES = "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/"
@@ -55,9 +55,10 @@ for r in rows:
     paths = {}
     fixes = URL_FIX.get(str(r["id"]), {})
     for field, client in CLIENT_FIELDS:
-        if not r[field]["raw"]:
+        raw = r[field]["raw"]
+        if not raw:
             continue
-        actual = apply_url_fix((r.get("path") or {}).get(field, ""), fixes, client)
+        actual = apply_url_fix(wool_rel_path(raw), fixes, client)
         expected = DIR[client] + r.get("part", "") + "/" + stem + EXT[client]
         if actual and actual != expected:
             paths[client] = actual
@@ -112,8 +113,6 @@ for r in qx_rows:
         "fileName": r["file"],
         "tag": r["tag"],
         "raw": r["raw"],
-        "kind": r["kind"],
-        "update": r["update"],
     }
     if r.get("schedule") and r["schedule"] not in r.get("desc", ""):
         rec["schedule"] = r["schedule"]
@@ -132,10 +131,9 @@ for r in surge_rows:
         "type": surge_type(r),
         "note": r.get("desc", ""),
         "category": r.get("category", ""),
-        "badge": r.get("badge", ""),
         "raw": r["raw"],
     }
-    for key in ("author", "slug", "version", "updated"):
+    for key in ("author", "slug", "updated"):
         if r.get(key):
             rec[key] = r[key]
     out.append(rec)

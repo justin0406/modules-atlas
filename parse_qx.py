@@ -57,7 +57,6 @@ def main():
         task = str(it.get("taskLine") or "").strip()
         schedule = str(it.get("schedule") or "").strip()
         update = str(it.get("update") or "").strip()
-        version = str(it.get("version") or "").strip()
 
         if not slug or not name or cat not in QX_CATS or kind not in ("snippet", "script") or not file_name:
             errors.append(f"第 {i + 1} 项缺少必要字段：slug={slug!r} name={name!r} cat={cat!r} kind={kind!r} file={file_name!r}")
@@ -106,9 +105,6 @@ def main():
             "taskLine": task,
             "schedule": schedule,
             "update": update,
-            "version": version,
-            "ruleCount": len(it.get("rules") or []),
-            "hostCount": len(it.get("hosts") or []),
         })
 
     if not recs:

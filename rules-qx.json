@@ -14,10 +14,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fhlwxx_remove_ads.snippet%2C%20tag%3D%E9%BB%91%E6%96%99%E4%B8%8D%E6%89%93%E7%83%8A%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-12-24",
-  "version": "",
-  "ruleCount": 19,
-  "hostCount": 20
+  "update": "2026-12-24"
  },
  {
   "id": "Q2",
@@ -34,10 +31,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fcmcc-ad-clean.snippet%2C%20tag%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%20App%20%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-12-19",
-  "version": "",
-  "ruleCount": 4,
-  "hostCount": 2
+  "update": "2026-12-19"
  },
  {
   "id": "Q3",
@@ -54,10 +48,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FXClean.snippet%2C%20tag%3DXClean%20X%20%E7%BD%91%E9%A1%B5%E5%87%80%E5%8C%96%E4%B8%8E%E8%87%AA%E5%8A%A8%E7%BF%BB%E8%AF%91%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-12-18",
-  "version": "",
-  "ruleCount": 3,
-  "hostCount": 2
+  "update": "2026-12-18"
  },
  {
   "id": "Q4",
@@ -74,10 +65,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FDidichuxing.snippet%2C%20tag%3D%E6%BB%B4%E6%BB%B4%E5%87%BA%E8%A1%8C%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-12-17",
-  "version": "",
-  "ruleCount": 40,
-  "hostCount": 19
+  "update": "2026-12-17"
  },
  {
   "id": "Q5",
@@ -94,10 +82,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fhelloobike.snippet%2C%20tag%3D%E5%93%88%E5%95%B0%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-11-06",
-  "version": "",
-  "ruleCount": 9,
-  "hostCount": 10
+  "update": "2026-11-06"
  },
  {
   "id": "Q6",
@@ -114,10 +99,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FPinduoduo.snippet%2C%20tag%3D%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-11-04",
-  "version": "8.29.0",
-  "ruleCount": 21,
-  "hostCount": 1
+  "update": "2026-11-04"
  },
  {
   "id": "Q7",
@@ -134,10 +116,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FTxvideoAD.snippet%2C%20tag%3D%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-11-03",
-  "version": "",
-  "ruleCount": 7,
-  "hostCount": 4
+  "update": "2026-11-03"
  },
  {
   "id": "Q8",
@@ -154,10 +133,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Ftxsports-ad-clean.snippet%2C%20tag%3D%E8%85%BE%E8%AE%AF%E4%BD%93%E8%82%B2%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-11-01",
-  "version": "",
-  "ruleCount": 8,
-  "hostCount": 4
+  "update": "2026-11-01"
  },
  {
   "id": "Q9",
@@ -174,10 +150,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fxhey-ad-clean.snippet%2C%20tag%3D%E4%BB%8A%E6%97%A5%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%9C%BA%E5%B9%BF%E5%91%8A%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-10-28",
-  "version": "",
-  "ruleCount": 17,
-  "hostCount": 23
+  "update": "2026-10-28"
  },
  {
   "id": "Q10",
@@ -194,10 +167,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FMT.snippet%2C%20tag%3D%E7%BE%8E%E5%9B%A2%20App%20%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-10-25",
-  "version": "",
-  "ruleCount": 56,
-  "hostCount": 7
+  "update": "2026-10-25"
  },
  {
   "id": "Q11",
@@ -214,10 +184,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FTilingSales_ad_remove.snippet%2C%20tag%3D%E7%93%9C%E5%AD%90%E5%BD%B1%E8%A7%86%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-08-11",
-  "version": "",
-  "ruleCount": 23,
-  "hostCount": 13
+  "update": "2026-08-11"
  },
  {
   "id": "Q12",
@@ -234,10 +201,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fbili_view_ad_rewrite.snippet%2C%20tag%3DB%E7%AB%99%20gRPC%20%E6%95%B0%E6%8D%AE%E5%8C%85%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-05-14",
-  "version": "",
-  "ruleCount": 10,
-  "hostCount": 2
+  "update": "2026-05-14"
  },
  {
   "id": "Q13",
@@ -254,10 +218,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FWxPureDominion.snippet%2C%20tag%3D%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%87%80%E5%8C%96%E5%90%88%E9%9B%86%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-27",
-  "version": "",
-  "ruleCount": 34,
-  "hostCount": 8
+  "update": "2026-04-27"
  },
  {
   "id": "Q14",
@@ -274,10 +235,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FTH.snippet%2C%20tag%3D%E9%80%94%E8%99%8E%E5%85%BB%E8%BD%A6%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 7,
-  "hostCount": 2
+  "update": "2026-04-14"
  },
  {
   "id": "Q15",
@@ -294,10 +252,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FTB.snippet%2C%20tag%3D%E7%99%BE%E5%BA%A6%E8%B4%B4%E5%90%A7%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 11,
-  "hostCount": 2
+  "update": "2026-04-14"
  },
  {
   "id": "Q16",
@@ -314,10 +269,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FT3.snippet%2C%20tag%3DT3%20%E5%87%BA%E8%A1%8C%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 16,
-  "hostCount": 5
+  "update": "2026-04-14"
  },
  {
   "id": "Q17",
@@ -334,10 +286,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FSoul.snippet%2C%20tag%3DSoul%20%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 18,
-  "hostCount": 18
+  "update": "2026-04-14"
  },
  {
   "id": "Q18",
@@ -354,10 +303,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FSmzdm.snippet%2C%20tag%3D%E4%BB%80%E4%B9%88%E5%80%BC%E5%BE%97%E4%B9%B0%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 13,
-  "hostCount": 10
+  "update": "2026-04-14"
  },
  {
   "id": "Q19",
@@ -374,10 +320,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FKeep.snippet%2C%20tag%3DKeep%20%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 11,
-  "hostCount": 3
+  "update": "2026-04-14"
  },
  {
   "id": "Q20",
@@ -394,10 +337,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FHP.snippet%2C%20tag%3D%E8%99%8E%E6%89%91%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 11,
-  "hostCount": 1
+  "update": "2026-04-14"
  },
  {
   "id": "Q21",
@@ -414,10 +354,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FWB.snippet%2C%20tag%3D%E5%BE%AE%E5%8D%9A%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-01-22",
-  "version": "",
-  "ruleCount": 30,
-  "hostCount": 1
+  "update": "2026-01-22"
  },
  {
   "id": "Q22",
@@ -434,10 +371,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FKuAn.snippet%2C%20tag%3D%E9%85%B7%E5%AE%89%E5%85%A8%E9%9D%A2%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2025-11-01",
-  "version": "",
-  "ruleCount": 6,
-  "hostCount": 1
+  "update": "2025-11-01"
  },
  {
   "id": "Q23",
@@ -454,10 +388,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FSF.snippet%2C%20tag%3D%E9%A1%BA%E4%B8%B0%E5%87%80%E5%8C%96%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2024-02-01",
-  "version": "",
-  "ruleCount": 4,
-  "hostCount": 2
+  "update": "2024-02-01"
  },
  {
   "id": "Q24",
@@ -474,10 +405,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fmigu_vip_share.snippet%2C%20tag%3D%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-05-14",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 2
+  "update": "2026-05-14"
  },
  {
   "id": "Q25",
@@ -494,10 +422,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fmgtv_vip.snippet%2C%20tag%3D%E8%8A%92%E6%9E%9C%20TV%20%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-05-14",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-05-14"
  },
  {
   "id": "Q26",
@@ -514,10 +439,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fxzimu-unlock.snippet%2C%20tag%3DX%E5%AD%97%E5%B9%95%20%E6%97%A0%E9%99%90%E7%BF%BB%E8%AF%91%E6%AC%A1%E6%95%B0%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-20",
-  "version": "",
-  "ruleCount": 4,
-  "hostCount": 2
+  "update": "2026-04-20"
  },
  {
   "id": "Q27",
@@ -534,10 +456,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fgyrfalcon.snippet%2C%20tag%3DGyrfalconVPN%20%E8%A7%A3%E9%94%81%20VIP%20%E8%8A%82%E7%82%B9%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-17",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-04-17"
  },
  {
   "id": "Q28",
@@ -554,10 +473,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FCwkj.snippet%2C%20tag%3D%E7%95%85%E7%8E%A9%E7%A9%BA%E9%97%B4%20%E4%BC%9A%E5%91%98%E8%A7%A3%E9%94%81%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-04-14",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 1
+  "update": "2026-04-14"
  },
  {
   "id": "Q29",
@@ -574,10 +490,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FxTerm256.snippet%2C%20tag%3DxTerm256%20%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2025-10-17",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2025-10-17"
  },
  {
   "id": "Q30",
@@ -594,10 +507,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmtb.snippet%2C%20tag%3D%E7%A3%A8%E9%A2%98%E5%B8%AE%20%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2025-10-04",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2025-10-04"
  },
  {
   "id": "Q31",
@@ -614,10 +524,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fbpzj.snippet%2C%20tag%3D%E8%A1%A8%E7%9B%98%E4%B8%93%E8%BE%91%20%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2025-05-13",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2025-05-13"
  },
  {
   "id": "Q32",
@@ -634,10 +541,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fweigang.snippet%3Fv%3D1.0.0%2C%20tag%3D%E5%8D%AB%E5%B2%97%E7%89%9B%E5%A5%B6%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "12 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/weigang.js?v=1.0.0, tag=卫岗牛奶, enabled=true",
   "schedule": "每天 08:12",
-  "update": "2026-12-26",
-  "version": "1.0.0",
-  "ruleCount": 3,
-  "hostCount": 2
+  "update": "2026-12-26"
  },
  {
   "id": "Q33",
@@ -654,10 +558,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fncxs.snippet%3Fv%3D1.0.0%2C%20tag%3D%E5%A5%B6%E8%8C%B6%E5%85%88%E7%94%9F%22%5D%7D",
   "taskLine": "35 7 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/ncxs.js?v=1.0.0, tag=奶茶先生, enabled=true",
   "schedule": "每天 07:35",
-  "update": "2026-12-25",
-  "version": "1.0.0",
-  "ruleCount": 2,
-  "hostCount": 2
+  "update": "2026-12-25"
  },
  {
   "id": "Q34",
@@ -674,10 +575,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmlnb.snippet%3Fv%3D1.0.0%2C%20tag%3D%E8%8C%89%E8%8E%89%E5%A5%B6%E7%99%BD%22%5D%7D",
   "taskLine": "25 8,12,20 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mlnb.js?v=1.0.0, tag=茉莉奶白, enabled=true",
   "schedule": "每天 08:25、12:25、20:25",
-  "update": "2026-12-25",
-  "version": "1.0.0",
-  "ruleCount": 2,
-  "hostCount": 1
+  "update": "2026-12-25"
  },
  {
   "id": "Q35",
@@ -694,10 +592,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fteld.snippet%3Fv%3D1.0.0%2C%20tag%3D%E7%89%B9%E6%9D%A5%E7%94%B5%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/teld.js?v=1.0.0, tag=特来电签到与CK刷新, enabled=true",
   "schedule": "每天 08:25",
-  "update": "2026-12-24",
-  "version": "1.0.0",
-  "ruleCount": 1,
-  "hostCount": 2
+  "update": "2026-12-24"
  },
  {
   "id": "Q36",
@@ -714,10 +609,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Falittle.snippet%3Fv%3D1.0.0%2C%20tag%3D%E4%B8%80%E7%82%B9%E7%82%B9%E5%A5%B6%E8%8C%B6%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "38 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/alittle_sign.js?v=1.0.0, tag=一点点奶茶签到, enabled=true",
   "schedule": "每天 08:38",
-  "update": "2026-12-24",
-  "version": "1.0.0",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-12-24"
  },
  {
   "id": "Q37",
@@ -734,10 +626,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fcmcc-sign.snippet%3Fv%3D1.0.1%2C%20tag%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "5 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.1, tag=中国移动签到, enabled=true",
   "schedule": "每天 08:05",
-  "update": "2026-12-23",
-  "version": "1.0.1",
-  "ruleCount": 6,
-  "hostCount": 2
+  "update": "2026-12-23"
  },
  {
   "id": "Q38",
@@ -754,10 +643,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwetalk.snippet%3Fv%3D1.0.1%2C%20tag%3DWeTalk%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E8%A7%86%E9%A2%91%E5%A5%96%E5%8A%B1%22%5D%7D",
   "taskLine": "55 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js?v=1.0.1, tag=WeTalk签到与5次视频, enabled=true",
   "schedule": "每天 08:55",
-  "update": "2026-12-22",
-  "version": "1.0.1",
-  "ruleCount": 2,
-  "hostCount": 1
+  "update": "2026-12-22"
  },
  {
   "id": "Q39",
@@ -774,10 +660,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Ft3cx.snippet%3Fv%3D1.0.0%2C%20tag%3DT3%E6%89%93%E8%BD%A6%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E7%A6%8F%E6%B0%94%E4%BB%BB%E5%8A%A1%22%5D%7D",
   "taskLine": "18 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/t3.js?v=1.0.0, tag=T3打车签到与福气任务, enabled=true",
   "schedule": "每天 09:18",
-  "update": "2026-12-22",
-  "version": "1.0.0",
-  "ruleCount": 2,
-  "hostCount": 1
+  "update": "2026-12-22"
  },
  {
   "id": "Q40",
@@ -794,10 +677,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fpingme.snippet%3Fv%3D1.0.1%2C%20tag%3DPingMe%20%E7%AD%BE%E5%88%B0%2B%E8%A7%86%E9%A2%91%E5%A5%96%E5%8A%B1%22%5D%7D",
   "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js?v=1.0.1, tag=PingMe签到与5次视频, enabled=true",
   "schedule": "每天 08:25",
-  "update": "2026-12-22",
-  "version": "1.0.1",
-  "ruleCount": 2,
-  "hostCount": 1
+  "update": "2026-12-22"
  },
  {
   "id": "Q41",
@@ -814,10 +694,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmidea.snippet%3Fv%3D1.0.2%2C%20tag%3D%E7%BE%8E%E7%9A%84%E6%9C%8D%E5%8A%A1%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "10 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/midea.js?v=1.0.2, tag=美的服务签到, enabled=true",
   "schedule": "每天 09:10",
-  "update": "2026-12-22",
-  "version": "1.0.2",
-  "ruleCount": 3,
-  "hostCount": 2
+  "update": "2026-12-22"
  },
  {
   "id": "Q42",
@@ -834,10 +711,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fymxk.snippet%3Fv%3D1.0.0%2C%20tag%3D%E6%82%A6%E9%A9%AC%E6%98%9F%E7%A9%BA%20%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "30 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/ymxk.js?v=1.0.0, tag=悦马星空签到, enabled=true",
   "schedule": "每天 08:30",
-  "update": "2026-12-21",
-  "version": "1.0.0",
-  "ruleCount": 4,
-  "hostCount": 1
+  "update": "2026-12-21"
  },
  {
   "id": "Q43",
@@ -854,10 +728,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fpdddk.snippet%3Fv%3D1.2.0%2C%20tag%3D%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%89%93%E5%8D%A1%EF%BC%88%E8%87%AA%E5%8A%A8%E8%8E%B7%E5%8F%96%20CK%EF%BC%89%22%5D%7D",
   "taskLine": "18 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pdddk.js?v=1.2.0, tag=拼多多打卡, enabled=true",
   "schedule": "每天 08:18",
-  "update": "2026-12-21",
-  "version": "1.2.0",
-  "ruleCount": 3,
-  "hostCount": 3
+  "update": "2026-12-21"
  },
  {
   "id": "Q44",
@@ -874,10 +745,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fqqmusic.snippet%3Fv%3D2.0.1%2C%20tag%3DQQ%E9%9F%B3%E4%B9%90%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E9%87%91%E5%B8%81%E9%A2%86%E5%A5%96%22%5D%7D",
   "taskLine": "0,5,10,15,20,25,30,35,40,45,50,55 * * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/qqmusic.js?v=2.0.1, tag=QQ音乐全部任务, enabled=true",
   "schedule": "每 5 分钟",
-  "update": "2026-12-19",
-  "version": "2.0.1",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-12-19"
  },
  {
   "id": "Q45",
@@ -894,10 +762,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwxnwhchd.snippet%2C%20tag%3D%E7%9A%96%E5%B0%8F%E8%83%BD%2F%E8%8A%9C%E6%B9%96%E5%85%85%E6%8D%A2%E7%94%B5%20%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "35 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wxnwhchd.js, tag=皖小能与芜湖充换电每日签到, enabled=true",
   "schedule": "每天 08:35",
-  "update": "2026-12-18",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 2
+  "update": "2026-12-18"
  },
  {
   "id": "Q46",
@@ -914,10 +779,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwytc.snippet%2C%20tag%3D%E8%8A%9C%E4%BC%98%E5%81%9C%E8%BD%A6%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E7%A7%AF%E5%88%86%E4%BB%BB%E5%8A%A1%22%5D%7D",
   "taskLine": "5 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wytc.js, tag=芜优停车签到与积分任务, enabled=true",
   "schedule": "每天 09:05",
-  "update": "2026-12-17",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 1
+  "update": "2026-12-17"
  },
  {
   "id": "Q47",
@@ -934,10 +796,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Flaoniangjiu.snippet%2C%20tag%3D%E8%80%81%E5%A8%98%E8%88%85%E4%B8%AD%E5%BC%8F%E5%BF%AB%E9%A4%90%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E7%A7%AF%E5%88%86%E5%95%86%E5%9F%8E%22%5D%7D",
   "taskLine": "10 0,2,4,6,8,10,12,14,16,18,20,22 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/laoniangjiu.js, tag=老娘舅中式快餐签到, enabled=true",
   "schedule": "每 2 小时 10 分",
-  "update": "2026-12-17",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 2
+  "update": "2026-12-17"
  },
  {
   "id": "Q48",
@@ -954,10 +813,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fguoquan.snippet%2C%20tag%3D%E9%94%85%E5%9C%88%E9%A3%9F%E6%B1%87%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E7%A7%AF%E5%88%86%E4%BB%BB%E5%8A%A1%22%5D%7D",
   "taskLine": "20 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/GQSH.js, tag=锅圈签到与积分任务, enabled=true",
   "schedule": "每天 08:20",
-  "update": "2026-12-17",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-12-17"
  },
  {
   "id": "Q49",
@@ -974,10 +830,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fxxcd.snippet%2C%20tag%3D%E6%98%9F%E6%98%9F%E5%85%85%E7%94%B5%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E4%BB%BB%E5%8A%A1%22%5D%7D",
   "taskLine": "50 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/XXCD.js, tag=星星充电签到与任务, enabled=true",
   "schedule": "每天 08:50",
-  "update": "2026-12-16",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 2
+  "update": "2026-12-16"
  },
  {
   "id": "Q50",
@@ -994,10 +847,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Flaichong.snippet%2C%20tag%3D%E8%8E%B1%E5%85%85%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E8%A7%86%E9%A2%91%E4%BB%BB%E5%8A%A1%22%5D%7D",
   "taskLine": "45 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/LaiChong.js, tag=莱充签到视频与分享, enabled=true",
   "schedule": "每天 08:45",
-  "update": "2026-12-15",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-12-15"
  },
  {
   "id": "Q51",
@@ -1014,10 +864,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fnio.snippet%2C%20tag%3D%E8%94%9A%E6%9D%A5%20%E7%AD%BE%E5%88%B0%E4%B8%8E%E6%83%8A%E5%96%9C%E5%95%86%E5%9F%8E%22%5D%7D",
   "taskLine": "40 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/NIO.js, tag=蔚来签到与惊喜商城, enabled=true",
   "schedule": "每天 08:40",
-  "update": "2026-12-14",
-  "version": "",
-  "ruleCount": 2,
-  "hostCount": 2
+  "update": "2026-12-14"
  },
  {
   "id": "Q52",
@@ -1034,10 +881,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fhongze.snippet%2C%20tag%3D%E6%B4%AA%E6%B3%BD%E8%AE%BA%E5%9D%9B%20%E7%AD%BE%E5%88%B0%EF%BC%88%E5%A4%9A%E8%B4%A6%E5%8F%B7%EF%BC%89%22%5D%7D",
   "taskLine": "8 1 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/hongze.js, tag=洪泽论坛签到, enabled=true",
   "schedule": "每天 01:08",
-  "update": "2026-07-06",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-07-06"
  },
  {
   "id": "Q53",
@@ -1054,10 +898,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fcalshot.snippet%2C%20tag%3DCalShot%20%E6%AF%8F%E6%97%A5%E6%89%93%E5%8D%A1%22%5D%7D",
   "taskLine": "1 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/CalShot.js, tag=CalShot每日打卡, enabled=true",
   "schedule": "每天 08:01",
-  "update": "2026-07-04",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-07-04"
  },
  {
   "id": "Q54",
@@ -1074,10 +915,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fmixc.snippet%2C%20tag%3D%E4%B8%80%E7%82%B9%E4%B8%87%E8%B1%A1%20%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "1 0 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mixc_signin.js, tag=一点万象签到, enabled=true",
   "schedule": "每天 00:01",
-  "update": "2026-06-13",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-06-13"
  },
  {
   "id": "Q55",
@@ -1094,10 +932,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fnodeseek.snippet%2C%20tag%3DNS%E8%AE%BA%E5%9D%9B%20%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "1 0 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/Nodeseek_NsCheckin.js, tag=NS🍗签到, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/ZenMoFeiShi.png, enabled=true",
   "schedule": "每天 00:01",
-  "update": "2026-04-08",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2026-04-08"
  },
  {
   "id": "Q56",
@@ -1114,10 +949,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Flbx.snippet%2C%20tag%3D%E8%80%81%E7%99%BE%E5%A7%93%E5%A4%A7%E8%8D%AF%E6%88%BF%20%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "1 0 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/LKXDYF.js, tag=老百姓大药房签到, enabled=true",
   "schedule": "每天 00:01",
-  "update": "2025-07-26",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2025-07-26"
  },
  {
   "id": "Q57",
@@ -1134,10 +966,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fsuileyoo.snippet%2C%20tag%3D%E9%9A%8F%E4%B9%90%E6%B8%B8%20%E7%AD%BE%E5%88%B0%22%5D%7D",
   "taskLine": "1 0 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/SLY.js, tag=随乐游, enabled=true",
   "schedule": "每天 00:01",
-  "update": "2025-07-04",
-  "version": "",
-  "ruleCount": 1,
-  "hostCount": 1
+  "update": "2025-07-04"
  },
  {
   "id": "Q58",
@@ -1154,10 +983,7 @@
   "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2FYoutube.snippet%2C%20tag%3DYouTube%20%E8%87%AA%E5%8A%A8%E5%A2%9E%E5%BC%BA%22%5D%7D",
   "taskLine": "",
   "schedule": "",
-  "update": "2026-12-16",
-  "version": "",
-  "ruleCount": 13,
-  "hostCount": 5
+  "update": "2026-12-16"
  },
  {
   "id": "Q59",
@@ -1174,9 +1000,6 @@
   "install": "",
   "taskLine": "0 18 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TaskHotBiliVideo.js, tag=bilibili星榜, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BiliBili.png, enabled=true",
   "schedule": "每天 18:00",
-  "update": "2024-07-07",
-  "version": "",
-  "ruleCount": 0,
-  "hostCount": 0
+  "update": "2024-07-07"
  }
 ]

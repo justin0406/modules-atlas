@@ -6,7 +6,7 @@ import re
 import sys
 from collections import Counter
 
-from common import fk_raw_url, install_url
+from common import fk_raw_url
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(BASE, "README-fkikelee.md")
@@ -49,7 +49,6 @@ for lineno, raw_line in enumerate(open(SRC, encoding="utf-8"), 1):
         "section": section,
         "file": stem + ".lpx",
         "raw": raw,
-        "install": install_url(raw, "loon", name),
         "note": "",
     })
     # note 放在后面处理，避免上面的必填校验干扰
@@ -61,7 +60,6 @@ for lineno, raw_line in enumerate(open(SRC, encoding="utf-8"), 1):
 
 print("items", len(items), "expect", expect)
 print(Counter(i["section"] for i in items))
-print("no install:", sum(1 for i in items if not i["install"]))
 print("no note:", sum(1 for i in items if not i["note"]))
 print("name dupes:", [k for k, v in Counter(i["name"] for i in items).items() if v > 1][:10])
 if len(items) != expect:
