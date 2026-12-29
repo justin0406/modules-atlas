@@ -283,7 +283,7 @@ def readme_stats(wool_rows, fk_rows, qx_rows, surge_rows, xing_rows, packs):
         "| [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | %d | Loon / QuanX / Surge / Egern |" % len(wool_rows),
         "| [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | %d | Loon |" % len(fk_rows),
         "| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | %d | %s |" % (len(qx_rows), qx_note),
-        "| [QingRex](https://surge.qingr.moe)（`QingRex/LoonKissSurge`） | %d | Surge / Egern（主库 / Beta / 官方） |" % site_counts.get("QingRex", 0),
+        "| [QingRex/LoonKissSurge](https://github.com/QingRex/LoonKissSurge) | %d | Surge / Egern（主库 / Beta / 官方） |" % site_counts.get("QingRex", 0),
         "| [Son](https://son.zhiaon.top)（Surge Modules 索引） | %d | Surge / Egern（广告拦截、网络工具、脚本增强等） |" % site_counts.get("Son", 0),
         "| [yfamily](https://yfamilys.com/surge) | %d | Surge / Egern（模块与面板） |" % site_counts.get("yfamily", 0),
         "| [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | %d | Surge / Egern（去广告） |" % site_counts.get("Hey-sayiwanna", 0),

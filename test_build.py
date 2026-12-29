@@ -9,6 +9,7 @@ import io
 import json
 import os
 import sys
+import tarfile
 import tempfile
 import unittest
 
@@ -17,6 +18,7 @@ import classify
 import common
 import parse_common
 import parse_qx
+import parse_surge
 import parse_xingjiu
 import verify
 import wool
@@ -351,6 +353,36 @@ class ParseCommonTest(unittest.TestCase):
             verify_src = fh.read()
         self.assertIn("MIN_COUNTS", verify_src)
         self.assertIn("VERIFY_SITE_MIN_COUNT", verify_src)
+
+
+class QingrParseTest(unittest.TestCase):
+    def test_parse_qingr_from_repo_tarball(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "qingr.tar.gz")
+            with tarfile.open(path, "w:gz") as tf:
+                for rel in (
+                    "LoonKissSurge-main/Surge/12306去广告.sgmodule",
+                    "LoonKissSurge-main/Surge/Beta/1.1.1.1配置管理.beta.sgmodule",
+                    "LoonKissSurge-main/Surge/Official/Youtube (Music) Enhance.official.sgmodule",
+                    "LoonKissSurge-main/Loon/ignore.lpx",
+                ):
+                    info = tarfile.TarInfo(rel)
+                    info.size = 0
+                    tf.addfile(info, io.BytesIO(b""))
+            recs, errors = parse_surge.parse_qingr(path)
+        self.assertEqual(errors, [])
+        self.assertEqual([(r["name"], r["category"], r["raw"]) for r in recs], [
+            ("12306去广告", "主库",
+             "https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/"
+             "Surge/12306%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"),
+            ("1.1.1.1配置管理", "Beta",
+             "https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/"
+             "Surge/Beta/1.1.1.1%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86.beta.sgmodule"),
+            ("Youtube (Music) Enhance", "官方",
+             "https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/"
+             "Surge/Official/Youtube%20(Music)%20Enhance.official.sgmodule"),
+        ])
+        self.assertTrue(all(r["file"] == r["name"] and r["siteKey"] == "qingr" for r in recs))
 
 
 class JsonForParseTest(unittest.TestCase):

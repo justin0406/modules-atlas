@@ -12,7 +12,7 @@
 | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 735 | Loon / QuanX / Surge / Egern |
 | [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | 275 | Loon |
 | [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 61 | QuanX（60 条 `.snippet` 重写规则 + 1 条纯定时任务） |
-| [QingRex](https://surge.qingr.moe)（`QingRex/LoonKissSurge`） | 506 | Surge / Egern（主库 / Beta / 官方） |
+| [QingRex/LoonKissSurge](https://github.com/QingRex/LoonKissSurge) | 506 | Surge / Egern（主库 / Beta / 官方） |
 | [Son](https://son.zhiaon.top)（Surge Modules 索引） | 1869 | Surge / Egern（广告拦截、网络工具、脚本增强等） |
 | [yfamily](https://yfamilys.com/surge) | 422 | Surge / Egern（模块与面板） |
 | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 13 | Surge / Egern（去广告） |
@@ -34,7 +34,7 @@
 
 ## 自动同步
 
-每天 **02:17（北京时间）** GitHub Actions 会拉取各上游清单/站点快照（含 ZenmoFeiShi/Qx、surge.qingr.moe、son.zhiaon.top、yfamilys.com/surge、Hey-sayiwanna/Surge-Modules、xingjiu29.github.io/XinG9/data/plugins.json），重新解析、构建并校验，提交前还会跑 `test_links.py` 做 Python / 前端 JS / CLI 三实现链接对拍。README 上方的来源与条数统计由 `build.py` 自动重写，随之一起提交；只有内容有变化才提交，Pages 自动重建。也可以在 Actions 页手动运行「同步上游规则」。
+每天 **02:17（北京时间）** GitHub Actions 会拉取各上游清单/站点快照（含 ZenmoFeiShi/Qx、QingRex/LoonKissSurge（git 归档）、son.zhiaon.top、yfamilys.com/surge、Hey-sayiwanna/Surge-Modules、xingjiu29.github.io/XinG9/data/plugins.json），重新解析、构建并校验，提交前还会跑 `test_links.py` 做 Python / 前端 JS / CLI 三实现链接对拍。README 上方的来源与条数统计由 `build.py` 自动重写，随之一起提交；只有内容有变化才提交，Pages 自动重建。也可以在 Actions 页手动运行「同步上游规则」。
 
 每周一 **11:23（北京时间）** 另有一个独立的只读 workflow「上游链接活性抽查」：运行 `resolve.py --only-new --report` 探测尚无修正记录的链接，把确认失效/可修正清单写到运行摘要（不写回 `rules-urls.json`、不提交，也不影响每日同步）。确认需要写回时人工运行 `python3 resolve.py --only-new`。`rules.csv` 默认不再生成，需要本地查看时运行 `python3 parse.py --csv`。
 
@@ -69,7 +69,7 @@ packs.json        整包 / 依赖
 parse.py          解析 fmz200 README-RULE.md
 parse_fk.py       解析 ikeLee README.md
 parse_qx.py       解析 ZenmoFeiShi/Qx 站点页内嵌 ITEMS（qx.html）
-parse_surge.py    解析 qingr.html / son.json / yfamily.html / hey.tar.gz
+parse_surge.py    解析 qingr.tar.gz / son.json / yfamily.html / hey.tar.gz
 parse_xingjiu.py  解析 XinG9 的 data/plugins.json（xingjiu.json）
 parse_common.py   五个 parse_*.py 共用的运行壳（输入检查、条数阈值、原子写盘）
 common.py         共享常量、阈值与安装 / 转换链接构造
@@ -96,7 +96,7 @@ wool.py / wool    CLI
 curl -sL https://raw.githubusercontent.com/fmz200/wool_scripts/main/README-RULE.md -o README-RULE.md
 curl -sL https://raw.githubusercontent.com/fkingikelee/fkikelee/main/README.md -o README-fkikelee.md
 curl -sL https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/index.html -o qx.html
-curl -sL https://surge.qingr.moe/ -o qingr.html
+curl -sL https://codeload.github.com/QingRex/LoonKissSurge/tar.gz/refs/heads/main -o qingr.tar.gz
 curl -sL -H 'User-Agent: Mozilla/5.0' -H 'Accept: application/json' https://son.zhiaon.top/data/modules.json -o son.json
 curl -sL https://yfamilys.com/surge -o yfamily.html
 curl -sL https://codeload.github.com/Hey-sayiwanna/Surge-Modules/tar.gz/refs/heads/main -o hey.tar.gz
@@ -108,7 +108,7 @@ python3 parse.py && python3 parse_fk.py && python3 parse_qx.py && python3 parse_
 
 - 本仓库只做索引与链接生成，不托管任何规则文件；模块内容与版权归上游作者所有。
 - ZenmoFeiShi/Qx 规则由上游站点发布（<https://zenmofeishi.github.io/Qx/>），本库只解析其 JSON 索引并复用同款导入参数；QX 源转其他客户端通过 Script-Hub 完成。
-- Surge 模块库来自 <https://surge.qingr.moe>、<https://son.zhiaon.top>、<https://yfamilys.com/surge>、<https://github.com/Hey-sayiwanna/Surge-Modules>；本库只做索引与链接生成，不托管模块内容。
+- Surge 模块库来自 <https://github.com/QingRex/LoonKissSurge>、<https://son.zhiaon.top>、<https://yfamilys.com/surge>、<https://github.com/Hey-sayiwanna/Surge-Modules>；本库只做索引与链接生成，不托管模块内容。
 - XinG9（杏九の仓库，<https://xingjiu29.github.io/XinG9/>）的插件索引取自其 `data/plugins.json`；Loon 复用作者同款官方导入链，Surge / QuanX 使用页面生成的通用导入链接，插件与脚本版权归原作者所有。
 - `https://magicrule.pages.dev` 目前仅提供 AdGuard 规则（无 Surge 模块），未纳入本索引。
 - 规则可能失效或误杀；部分应用（抖音、今日头条、豆瓣信息流、银行类等）上游明确无法完全去广告。

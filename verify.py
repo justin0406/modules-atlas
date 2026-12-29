@@ -469,7 +469,7 @@ def main():
                 ("fmz200/wool_scripts", len(wool)),
                 ("fkingikelee/fkikelee", len(fk)),
                 ("ZenmoFeiShi/Qx", len(qx)),
-                ("surge.qingr.moe", surge_counts.get("QingRex", 0)),
+                ("github.com/QingRex/LoonKissSurge", surge_counts.get("QingRex", 0)),
                 ("son.zhiaon.top", surge_counts.get("Son", 0)),
                 ("yfamilys.com/surge", surge_counts.get("yfamily", 0)),
                 ("Hey-sayiwanna/Surge-Modules", surge_counts.get("Hey-sayiwanna", 0)),

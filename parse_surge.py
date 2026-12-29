@@ -2,7 +2,7 @@
 """聚合 Surge 模块站点快照 → rules-surge.json。
 
 输入（由 workflow 每日拉取，不入库）：
-  qingr.html     https://surge.qingr.moe 的模块列表页
+  qingr.tar.gz   QingRex/LoonKissSurge 仓库归档（站点 surge.qingr.moe 不可达后的替代源）
   son.json       https://son.zhiaon.top/data/modules.json
   yfamily.html   https://yfamilys.com/surge 的模块列表页
   hey.tar.gz     https://github.com/Hey-sayiwanna/Surge-Modules 的 main 分支归档
@@ -22,41 +22,44 @@ from common import MIN_COUNTS, REPO_HEY, SON_RAW, SURGE_SITES, clean_text
 from parse_common import run_parser
 
 
+QINGR_RAW = "https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/"
+
+
 def parse_qingr(path):
-    """surge.qingr.moe：静态页面里的 <a class="file"> 列表。"""
-    text = open(path, encoding="utf-8").read()
+    """QingRex/LoonKissSurge 仓库归档：按 Surge/ 目录下的 .sgmodule 路径生成条目。
+
+    与原站点 surge.qingr.moe 的 <a class="file"> 列表等价：目录决定分类，
+    文件名去 .beta/.official 后缀即名称；raw 编码与站点 href 保持一致。
+    """
     recs = []
     errors = []
-    for m in re.finditer(r'<a class="file" href="([^"]+)"[^>]*>([^<]+)<', text):
-        raw = html.unescape(m.group(1)).strip()
-        label = clean_text(m.group(2), unescape=True)
-        path_part = urllib.parse.unquote(urllib.parse.urlsplit(raw).path)
-        if not path_part.endswith(".sgmodule"):
-            continue
-        if "/LoonKissSurge/" not in path_part:
-            errors.append(f"QingRex 链接不在 LoonKissSurge 仓库：{raw[:120]}")
-            continue
-        if "/Surge/Official/" in path_part:
-            category = "官方"
-        elif "/Surge/Beta/" in path_part:
-            category = "Beta"
-        elif "/Surge/" in path_part:
-            category = "主库"
-        else:
-            errors.append(f"QingRex 无法识别目录：{path_part}")
-            continue
-        name = re.sub(r"(\.beta|\.official)?\.sgmodule$", "", label).strip()
-        if not name:
-            name = path_part.rsplit("/", 1)[-1].rsplit(".", 1)[0]
-        recs.append({
-            "siteKey": "qingr",
-            "name": name,
-            "category": category,
-            "desc": "",
-            "author": "",
-            "raw": raw,
-            "file": name,
-        })
+    with tarfile.open(path, "r:gz") as tf:
+        for member in tf.getmembers():
+            if not member.isfile():
+                continue
+            rel = member.name.split("/", 1)[1] if "/" in member.name else member.name
+            if not rel.endswith(".sgmodule") or not rel.startswith("Surge/"):
+                continue
+            if rel.startswith("Surge/Official/"):
+                category = "官方"
+            elif rel.startswith("Surge/Beta/"):
+                category = "Beta"
+            else:
+                category = "主库"
+            stem = rel.rsplit("/", 1)[-1]
+            name = re.sub(r"(\.beta|\.official)?\.sgmodule$", "", stem).strip()
+            if not name:
+                errors.append(f"QingRex 无法识别文件名：{rel}")
+                continue
+            recs.append({
+                "siteKey": "qingr",
+                "name": name,
+                "category": category,
+                "desc": "",
+                "author": "",
+                "raw": QINGR_RAW + urllib.parse.quote(rel, safe="/!'()*-._~"),
+                "file": name,
+            })
     order = {"主库": 0, "Beta": 1, "官方": 2}
     recs.sort(key=lambda r: (order.get(r["category"], 9), r["name"], r["raw"]))
     return recs, errors
@@ -178,7 +181,7 @@ def parse_hey(path):
 
 
 JOBS = [
-    ("qingr", parse_qingr, "qingr.html"),
+    ("qingr", parse_qingr, "qingr.tar.gz"),
     ("son", parse_son, "son.json"),
     ("yfamily", parse_yfamily, "yfamily.html"),
     ("hey", parse_hey, "hey.tar.gz"),
