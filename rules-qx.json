@@ -528,6 +528,23 @@
  },
  {
   "id": "Q32",
+  "slug": "teld",
+  "name": "特来电签到",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "特来电小程序每日签到与 CK 自动刷新：漏签优先自动用免费补签卡补回；邀请任务先试免费补卡（当天无漏签日不可预补时，有免费卡则跳过当天并于次日自动补签，免费卡耗尽则通知手动助力）；视频广告任务自动模拟观看上报；电站评论任务自动筛选近 7 天可评订单发表评价；开会员/买券/充电等其他任务明确通知手动处理（先在特来电小程序「我的 → 签到」选择奖品并进入签到页一次捕获凭证）",
+  "tag": "特来电签到",
+  "file": "teld.js",
+  "stem": "teld",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/teld.snippet?v=1.2.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fteld.snippet%3Fv%3D1.2.0%2C%20tag%3D%E7%89%B9%E6%9D%A5%E7%94%B5%E7%AD%BE%E5%88%B0%22%5D%7D",
+  "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/teld.js?v=1.2.0, tag=特来电签到与CK刷新, enabled=true",
+  "schedule": "每天 08:25",
+  "update": "2026-12-29"
+ },
+ {
+  "id": "Q33",
   "slug": "weigang",
   "name": "卫岗牛奶签到",
   "cat": "sign",
@@ -544,7 +561,7 @@
   "update": "2026-12-27"
  },
  {
-  "id": "Q33",
+  "id": "Q34",
   "slug": "chenguang",
   "name": "晨光牛奶签到",
   "cat": "sign",
@@ -561,7 +578,7 @@
   "update": "2026-12-27"
  },
  {
-  "id": "Q34",
+  "id": "Q35",
   "slug": "baidi",
   "name": "白帝订奶签到",
   "cat": "sign",
@@ -578,7 +595,7 @@
   "update": "2026-12-27"
  },
  {
-  "id": "Q35",
+  "id": "Q36",
   "slug": "ncxs",
   "name": "奶茶先生",
   "cat": "sign",
@@ -595,7 +612,7 @@
   "update": "2026-12-25"
  },
  {
-  "id": "Q36",
+  "id": "Q37",
   "slug": "mlnb",
   "name": "茉莉奶白",
   "cat": "sign",
@@ -610,23 +627,6 @@
   "taskLine": "25 8,12,20 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mlnb.js?v=1.0.0, tag=茉莉奶白, enabled=true",
   "schedule": "每天 08:25、12:25、20:25",
   "update": "2026-12-25"
- },
- {
-  "id": "Q37",
-  "slug": "teld",
-  "name": "特来电签到",
-  "cat": "sign",
-  "section": "签到任务",
-  "kind": "script",
-  "desc": "特来电小程序每日签到，自动获取并刷新登录态（20 分钟访问令牌自动续期）；只签已在小程序开始打卡的奖品，未开始打卡时通知可选奖品（进入特来电小程序「我的 → 签到」一次即可捕获）",
-  "tag": "特来电签到",
-  "file": "teld.js",
-  "stem": "teld",
-  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/teld.snippet?v=1.0.0",
-  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fteld.snippet%3Fv%3D1.0.0%2C%20tag%3D%E7%89%B9%E6%9D%A5%E7%94%B5%E7%AD%BE%E5%88%B0%22%5D%7D",
-  "taskLine": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/teld.js?v=1.0.0, tag=特来电签到与CK刷新, enabled=true",
-  "schedule": "每天 08:25",
-  "update": "2026-12-24"
  },
  {
   "id": "Q38",
