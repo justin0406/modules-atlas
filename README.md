@@ -16,9 +16,9 @@
 | [Son](https://son.zhiaon.top)（Surge Modules 索引） | 1869 | Surge / Egern（广告拦截、网络工具、脚本增强等） |
 | [yfamily](https://yfamilys.com/surge) | 422 | Surge / Egern（模块与面板） |
 | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 13 | Surge / Egern（去广告） |
-| [XinG9](https://xingjiu29.github.io/XinG9/)（杏九の仓库） | 35 | Loon / Surge / QuanX（Loon 35、Surge 21、QuanX 16） |
+| [XinG9](https://xingjiu29.github.io/XinG9/)（杏九の仓库） | 37 | Loon / Surge / QuanX（Loon 37、Surge 23、QuanX 18） |
 
-合计 3917 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
+合计 3919 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
 <!-- AUTO:STATS:END -->
 
 ## 功能

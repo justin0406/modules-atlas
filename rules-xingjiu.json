@@ -342,6 +342,21 @@
  },
  {
   "id": "X25",
+  "slug": "CAR-Inc.",
+  "name": "神州租车去广告",
+  "stem": "CAR Inc",
+  "category": "去广告",
+  "desc": "移除开屏广告、弹窗广告 精简「首页」、「车生活」页、「我的」页",
+  "author": "杏九",
+  "updated": "2026-12-30",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/CAR-Inc./main/CAR%20Inc.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/CAR-Inc./main/CAR%20Inc.sgmodule",
+   "qx": "https://raw.githubusercontent.com/xingjiu29/CAR-Inc./main/CAR%20Inc.snippet"
+  }
+ },
+ {
+  "id": "X26",
   "slug": "BTG-Homeinns",
   "name": "首旅如家去广告",
   "stem": "BTG-Homeinns",
@@ -356,7 +371,7 @@
   }
  },
  {
-  "id": "X26",
+  "id": "X27",
   "slug": "Taobao",
   "name": "淘宝去广告",
   "stem": "Taobao",
@@ -370,7 +385,7 @@
   }
  },
  {
-  "id": "X27",
+  "id": "X28",
   "slug": "Tmall",
   "name": "天猫去广告",
   "stem": "Tmall",
@@ -383,7 +398,7 @@
   }
  },
  {
-  "id": "X28",
+  "id": "X29",
   "slug": "Meruki",
   "name": "挖煤姬去广告",
   "stem": "Meruki",
@@ -396,7 +411,7 @@
   }
  },
  {
-  "id": "X29",
+  "id": "X30",
   "slug": "Walmart",
   "name": "沃尔玛去广告",
   "stem": "Walmart",
@@ -409,7 +424,7 @@
   }
  },
  {
-  "id": "X30",
+  "id": "X31",
   "slug": "Hilton",
   "name": "希尔顿荣誉客会去广告",
   "stem": "Hilton",
@@ -424,7 +439,22 @@
   }
  },
  {
-  "id": "X31",
+  "id": "X32",
+  "slug": "Xiaoxiang-Supermarket",
+  "name": "小象超市去广告",
+  "stem": "Xiaoxiang Supermarket",
+  "category": "去广告",
+  "desc": "移除开屏广告、全量弹窗与福利中心浮标、底栏会员红球与活动底图、首页金刚位角标/年货节大横幅/限时秒杀/严选好物/信息流轮播广告卡、搜索框轮播词/搜索发现/热搜榜单、购物车与我的页你可能想买、我的页会员卡/资产行/运营推广/企业采购批发价角标/中部横幅",
+  "author": "杏九",
+  "updated": "2026-12-30",
+  "urls": {
+   "loon": "https://raw.githubusercontent.com/xingjiu29/Xiaoxiang-Supermarket/main/Xiaoxiang%20Supermarket.plugin",
+   "surge": "https://raw.githubusercontent.com/xingjiu29/Xiaoxiang-Supermarket/main/Xiaoxiang%20Supermarket.sgmodule",
+   "qx": "https://raw.githubusercontent.com/xingjiu29/Xiaoxiang-Supermarket/main/Xiaoxiang%20Supermarket.snippet"
+  }
+ },
+ {
+  "id": "X33",
   "slug": "Starbucks",
   "name": "星巴克中国去广告",
   "stem": "Starbucks",
@@ -437,7 +467,7 @@
   }
  },
  {
-  "id": "X32",
+  "id": "X34",
   "slug": "Atour",
   "name": "亚朵去广告",
   "stem": "Atour",
@@ -452,7 +482,7 @@
   }
  },
  {
-  "id": "X33",
+  "id": "X35",
   "slug": "Youku",
   "name": "优酷去广告",
   "stem": "Youku",
@@ -466,7 +496,7 @@
   }
  },
  {
-  "id": "X34",
+  "id": "X36",
   "slug": "Zhihu",
   "name": "知乎去广告",
   "stem": "Zhihu",
@@ -481,7 +511,7 @@
   }
  },
  {
-  "id": "X35",
+  "id": "X37",
   "slug": "3HK",
   "name": "3HK去广告",
   "stem": "3HK",
