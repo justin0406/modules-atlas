@@ -17703,8 +17703,8 @@
   "desc": "iOS 18 & macOS 15 & watchOS 11\\n1.解锁全部天气功能\\n2.修改空气质量数据\\n3.修改下一小时降水数据\\n4.修改天气数据\\n5.修改天气预警数据",
   "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
   "slug": "iringo-weatherkit",
-  "version": "4.0.1",
-  "updated": "2026-12-30",
+  "version": "4.1.1",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/iringo-weatherkit.sgmodule",
   "file": "iringo-weatherkit",
   "id": "S776",
@@ -17730,11 +17730,11 @@
   "siteKey": "son",
   "name": "天气 · 美标 AQI（iRingo）",
   "category": "Apple 服务",
-  "desc": "0.1.1 测试版。使用官方 WeatherKit v4.0.0 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI；保留上游天气、降水与预警设置。安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配。",
+  "desc": "0.1.1 测试版。使用官方 WeatherKit v4.1.1 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI；保留上游天气、降水与预警设置。安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配。",
   "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
   "slug": "iringo-weatherkit-us",
   "version": "0.1.1",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/iringo-weatherkit-us.sgmodule",
   "file": "iringo-weatherkit-us",
   "id": "S778",
@@ -18060,11 +18060,11 @@
   "siteKey": "son",
   "name": "Hey京东！",
   "category": "应用净化",
-  "desc": "支持京东 16.2.0、京东外卖 16.1.83。优化：启动时不再干等一个不存在的地址；编辑参数全部去掉，开关统一放进 App。自定义：京东「我的 → 设置 → 去广告设置」。",
+  "desc": "支持京东 16.2.0、京东外卖 16.1.83。优化：「我的」页去掉顶上的空白条和往上滑冒出的搜索框；收藏、关注页去掉悬浮广告和「种草」分栏。自定义：京东「我的 → 设置 → 去广告设置」。",
   "author": "Hey-sayiwanna",
   "slug": "jdpure",
-  "version": "23",
-  "updated": "2026-12-28",
+  "version": "30",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/jdpure.sgmodule",
   "file": "jdpure",
   "id": "S800",
@@ -21346,10 +21346,10 @@
   "name": "虎扑去广告",
   "category": "广告拦截",
   "desc": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab；首页赛程下方游戏运营位（球星卡/皮卡丘）与各频道游戏推广入口（电竞工坊/冠军经理/足球游戏/AI工坊/NBA游戏），并将「主队」调到「数据/积分榜」之前；以及搜索栏「大家都在搜」提示词、搜索页影视榜/游戏榜等榜单（保留「大家都在搜」热词与话题榜）、首页推荐流「AI工坊」游戏帖（如李赔光模拟器）。已剔除对界面无效的会员卡规则。",
-  "author": "LHC",
+  "author": "Lhc",
   "slug": "module-36",
   "version": "1.0.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/module-36.sgmodule",
   "file": "module-36",
   "id": "S1019",
@@ -21406,10 +21406,10 @@
   "name": "自用去广告合集",
   "category": "广告拦截",
   "desc": "去除开屏与信息流广告",
-  "author": "#!category=去广告",
+  "author": "Lhc",
   "slug": "module-40",
   "version": "1.0.0",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/module-40.sgmodule",
   "file": "module-40",
   "id": "S1023",
@@ -22428,8 +22428,8 @@
   "desc": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
   "author": "zhiaon",
   "slug": "nodeseek-checkin",
-  "version": "v2.0.1",
-  "updated": "2026-12-27",
+  "version": "v2.0.5",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/nodeseek-checkin.sgmodule",
   "file": "nodeseek-checkin",
   "id": "S1091",
@@ -27508,6 +27508,21 @@
  },
  {
   "siteKey": "son",
+  "name": "🍬❤️",
+  "category": "广告拦截",
+  "desc": "🍬❤️：重写请求与响应，覆盖 tangxinvlog.pro，引用 1 个脚本。",
+  "author": "neeko8",
+  "slug": "tangxin-vlog",
+  "version": "1.0.0",
+  "updated": "2026-12-31",
+  "raw": "https://son.zhiaon.top/m/tangxin-vlog.sgmodule",
+  "file": "tangxin-vlog",
+  "id": "S1430",
+  "site": "Son",
+  "badge": "SON"
+ },
+ {
+  "siteKey": "son",
   "name": "Tanwan (贪玩)",
   "category": "广告拦截",
   "desc": "Tanwan (贪玩)：模块内容见原始配置。",
@@ -27517,7 +27532,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tanwan.sgmodule",
   "file": "tanwan",
-  "id": "S1430",
+  "id": "S1431",
   "site": "Son",
   "badge": "SON"
  },
@@ -27532,7 +27547,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/taobao.sgmodule",
   "file": "taobao",
-  "id": "S1431",
+  "id": "S1432",
   "site": "Son",
   "badge": "SON"
  },
@@ -27547,7 +27562,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/taobao-2.sgmodule",
   "file": "taobao-2",
-  "id": "S1432",
+  "id": "S1433",
   "site": "Son",
   "badge": "SON"
  },
@@ -27562,7 +27577,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/taobao-remove-ads.sgmodule",
   "file": "taobao-remove-ads",
-  "id": "S1433",
+  "id": "S1434",
   "site": "Son",
   "badge": "SON"
  },
@@ -27577,7 +27592,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/taobao-simplify-url.sgmodule",
   "file": "taobao-simplify-url",
-  "id": "S1434",
+  "id": "S1435",
   "site": "Son",
   "badge": "SON"
  },
@@ -27585,14 +27600,14 @@
   "siteKey": "son",
   "name": "Hey淘宝闪购！",
   "category": "广告拦截",
-  "desc": "支持淘宝闪购（饿了么）12.11.68。主要功能：去除开屏广告及各类弹窗广告，精简首页、搜索页、订单页、爆品团和我的页面；淘宝里的「闪购」频道同样生效，并在顶部加「搜索」入口。自定义：淘宝闪购「我的 → 更多功能 / 全部功能 → 去广告设置」；淘宝里是「闪购 → 我的闪购 → 全部功能 → 去广告设置」。",
+  "desc": "支持淘宝闪购（饿了么）12.12.8。修复：下单后灵动岛和锁屏进度不出来。自定义：淘宝闪购「我的 → 更多功能 / 全部功能 → 去广告设置」；淘宝里是「闪购 → 我的闪购 → 全部功能 → 去广告设置」。",
   "author": "Hey-sayiwanna",
   "slug": "taobaoflashpure-2",
-  "version": "29",
-  "updated": "2026-12-17",
+  "version": "36",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/taobaoflashpure-2.sgmodule",
   "file": "taobaoflashpure-2",
-  "id": "S1435",
+  "id": "S1436",
   "site": "Son",
   "badge": "SON"
  },
@@ -27607,7 +27622,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/taobaoglobal.sgmodule",
   "file": "taobaoglobal",
-  "id": "S1436",
+  "id": "S1437",
   "site": "Son",
   "badge": "SON"
  },
@@ -27622,7 +27637,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/taobaotravel-remove-ads.sgmodule",
   "file": "taobaotravel-remove-ads",
-  "id": "S1437",
+  "id": "S1438",
   "site": "Son",
   "badge": "SON"
  },
@@ -27637,7 +27652,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/taopiaopiao.sgmodule",
   "file": "taopiaopiao",
-  "id": "S1438",
+  "id": "S1439",
   "site": "Son",
   "badge": "SON"
  },
@@ -27652,7 +27667,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/taopiaopiao-remove-ads.sgmodule",
   "file": "taopiaopiao-remove-ads",
-  "id": "S1439",
+  "id": "S1440",
   "site": "Son",
   "badge": "SON"
  },
@@ -27667,7 +27682,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/taotaoreading.sgmodule",
   "file": "taotaoreading",
-  "id": "S1440",
+  "id": "S1441",
   "site": "Son",
   "badge": "SON"
  },
@@ -27682,7 +27697,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/taotaosou.sgmodule",
   "file": "taotaosou",
-  "id": "S1441",
+  "id": "S1442",
   "site": "Son",
   "badge": "SON"
  },
@@ -27697,7 +27712,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/taptap.sgmodule",
   "file": "taptap",
-  "id": "S1442",
+  "id": "S1443",
   "site": "Son",
   "badge": "SON"
  },
@@ -27712,7 +27727,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/taqu-remove-ads.sgmodule",
   "file": "taqu-remove-ads",
-  "id": "S1443",
+  "id": "S1444",
   "site": "Son",
   "badge": "SON"
  },
@@ -27727,7 +27742,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/task-2.sgmodule",
   "file": "task-2",
-  "id": "S1444",
+  "id": "S1445",
   "site": "Son",
   "badge": "SON"
  },
@@ -27742,7 +27757,7 @@
   "updated": "2026-12-21",
   "raw": "https://son.zhiaon.top/m/task-3.sgmodule",
   "file": "task-3",
-  "id": "S1445",
+  "id": "S1446",
   "site": "Son",
   "badge": "SON"
  },
@@ -27757,7 +27772,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tb-price.sgmodule",
   "file": "tb-price",
-  "id": "S1446",
+  "id": "S1447",
   "site": "Son",
   "badge": "SON"
  },
@@ -27772,7 +27787,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/tbsearch.sgmodule",
   "file": "tbsearch",
-  "id": "S1447",
+  "id": "S1448",
   "site": "Son",
   "badge": "SON"
  },
@@ -27787,7 +27802,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tclnscreen-remove-ads.sgmodule",
   "file": "tclnscreen-remove-ads",
-  "id": "S1448",
+  "id": "S1449",
   "site": "Son",
   "badge": "SON"
  },
@@ -27802,7 +27817,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/telecom.sgmodule",
   "file": "telecom",
-  "id": "S1449",
+  "id": "S1450",
   "site": "Son",
   "badge": "SON"
  },
@@ -27817,7 +27832,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/telecom-tpl.sgmodule",
   "file": "telecom-tpl",
-  "id": "S1450",
+  "id": "S1451",
   "site": "Son",
   "badge": "SON"
  },
@@ -27832,7 +27847,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram.sgmodule",
   "file": "telegram",
-  "id": "S1451",
+  "id": "S1452",
   "site": "Son",
   "badge": "SON"
  },
@@ -27847,7 +27862,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-2.sgmodule",
   "file": "telegram-2",
-  "id": "S1452",
+  "id": "S1453",
   "site": "Son",
   "badge": "SON"
  },
@@ -27862,7 +27877,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-3.sgmodule",
   "file": "telegram-3",
-  "id": "S1453",
+  "id": "S1454",
   "site": "Son",
   "badge": "SON"
  },
@@ -27877,7 +27892,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-4.sgmodule",
   "file": "telegram-4",
-  "id": "S1454",
+  "id": "S1455",
   "site": "Son",
   "badge": "SON"
  },
@@ -27892,7 +27907,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-5.sgmodule",
   "file": "telegram-5",
-  "id": "S1455",
+  "id": "S1456",
   "site": "Son",
   "badge": "SON"
  },
@@ -27907,7 +27922,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-6.sgmodule",
   "file": "telegram-6",
-  "id": "S1456",
+  "id": "S1457",
   "site": "Son",
   "badge": "SON"
  },
@@ -27922,7 +27937,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/telegram-7.sgmodule",
   "file": "telegram-7",
-  "id": "S1457",
+  "id": "S1458",
   "site": "Son",
   "badge": "SON"
  },
@@ -27937,7 +27952,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-pro.sgmodule",
   "file": "telegram-pro",
-  "id": "S1458",
+  "id": "S1459",
   "site": "Son",
   "badge": "SON"
  },
@@ -27952,7 +27967,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-pro-2.sgmodule",
   "file": "telegram-pro-2",
-  "id": "S1459",
+  "id": "S1460",
   "site": "Son",
   "badge": "SON"
  },
@@ -27967,7 +27982,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/telegram-pro-v2.sgmodule",
   "file": "telegram-pro-v2",
-  "id": "S1460",
+  "id": "S1461",
   "site": "Son",
   "badge": "SON"
  },
@@ -27982,7 +27997,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/telegram302.sgmodule",
   "file": "telegram302",
-  "id": "S1461",
+  "id": "S1462",
   "site": "Son",
   "badge": "SON"
  },
@@ -27997,7 +28012,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/telegramredirect.sgmodule",
   "file": "telegramredirect",
-  "id": "S1462",
+  "id": "S1463",
   "site": "Son",
   "badge": "SON"
  },
@@ -28012,7 +28027,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencent.sgmodule",
   "file": "tencent",
-  "id": "S1463",
+  "id": "S1464",
   "site": "Son",
   "badge": "SON"
  },
@@ -28027,7 +28042,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/tencent-2.sgmodule",
   "file": "tencent-2",
-  "id": "S1464",
+  "id": "S1465",
   "site": "Son",
   "badge": "SON"
  },
@@ -28042,7 +28057,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tencent-tpl.sgmodule",
   "file": "tencent-tpl",
-  "id": "S1465",
+  "id": "S1466",
   "site": "Son",
   "badge": "SON"
  },
@@ -28057,7 +28072,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tencent-video-remove-ads.sgmodule",
   "file": "tencent-video-remove-ads",
-  "id": "S1466",
+  "id": "S1467",
   "site": "Son",
   "badge": "SON"
  },
@@ -28072,7 +28087,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentads.sgmodule",
   "file": "tencentads",
-  "id": "S1467",
+  "id": "S1468",
   "site": "Son",
   "badge": "SON"
  },
@@ -28087,7 +28102,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentgames.sgmodule",
   "file": "tencentgames",
-  "id": "S1468",
+  "id": "S1469",
   "site": "Son",
   "badge": "SON"
  },
@@ -28102,7 +28117,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentgamescommunity.sgmodule",
   "file": "tencentgamescommunity",
-  "id": "S1469",
+  "id": "S1470",
   "site": "Son",
   "badge": "SON"
  },
@@ -28117,7 +28132,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentmaps.sgmodule",
   "file": "tencentmaps",
-  "id": "S1470",
+  "id": "S1471",
   "site": "Son",
   "badge": "SON"
  },
@@ -28132,7 +28147,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentmobilemanager.sgmodule",
   "file": "tencentmobilemanager",
-  "id": "S1471",
+  "id": "S1472",
   "site": "Son",
   "badge": "SON"
  },
@@ -28147,7 +28162,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentnews.sgmodule",
   "file": "tencentnews",
-  "id": "S1472",
+  "id": "S1473",
   "site": "Son",
   "badge": "SON"
  },
@@ -28162,7 +28177,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentridecode.sgmodule",
   "file": "tencentridecode",
-  "id": "S1473",
+  "id": "S1474",
   "site": "Son",
   "badge": "SON"
  },
@@ -28177,7 +28192,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentsports.sgmodule",
   "file": "tencentsports",
-  "id": "S1474",
+  "id": "S1475",
   "site": "Son",
   "badge": "SON"
  },
@@ -28192,7 +28207,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentvideo.sgmodule",
   "file": "tencentvideo",
-  "id": "S1475",
+  "id": "S1476",
   "site": "Son",
   "badge": "SON"
  },
@@ -28207,7 +28222,7 @@
   "updated": "2026-12-20",
   "raw": "https://son.zhiaon.top/m/tencentvideoadblock.sgmodule",
   "file": "tencentvideoadblock",
-  "id": "S1476",
+  "id": "S1477",
   "site": "Son",
   "badge": "SON"
  },
@@ -28222,7 +28237,7 @@
   "updated": "2026-12-20",
   "raw": "https://son.zhiaon.top/m/tencentvideohd-ipad.sgmodule",
   "file": "tencentvideohd-ipad",
-  "id": "S1477",
+  "id": "S1478",
   "site": "Son",
   "badge": "SON"
  },
@@ -28237,7 +28252,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tencentwisdom.sgmodule",
   "file": "tencentwisdom",
-  "id": "S1478",
+  "id": "S1479",
   "site": "Son",
   "badge": "SON"
  },
@@ -28252,7 +28267,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/terabox-remove-ads.sgmodule",
   "file": "terabox-remove-ads",
-  "id": "S1479",
+  "id": "S1480",
   "site": "Son",
   "badge": "SON"
  },
@@ -28267,7 +28282,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/test.sgmodule",
   "file": "test",
-  "id": "S1480",
+  "id": "S1481",
   "site": "Son",
   "badge": "SON"
  },
@@ -28282,7 +28297,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/test-emby.sgmodule",
   "file": "test-emby",
-  "id": "S1481",
+  "id": "S1482",
   "site": "Son",
   "badge": "SON"
  },
@@ -28297,7 +28312,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/test-pixiv.sgmodule",
   "file": "test-pixiv",
-  "id": "S1482",
+  "id": "S1483",
   "site": "Son",
   "badge": "SON"
  },
@@ -28312,7 +28327,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/testflight.sgmodule",
   "file": "testflight",
-  "id": "S1483",
+  "id": "S1484",
   "site": "Son",
   "badge": "SON"
  },
@@ -28327,7 +28342,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/testflight-2.sgmodule",
   "file": "testflight-2",
-  "id": "S1484",
+  "id": "S1485",
   "site": "Son",
   "badge": "SON"
  },
@@ -28342,7 +28357,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/testflight-account.sgmodule",
   "file": "testflight-account",
-  "id": "S1485",
+  "id": "S1486",
   "site": "Son",
   "badge": "SON"
  },
@@ -28357,7 +28372,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/testflightaccount.sgmodule",
   "file": "testflightaccount",
-  "id": "S1486",
+  "id": "S1487",
   "site": "Son",
   "badge": "SON"
  },
@@ -28372,7 +28387,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/testflightaccount-2.sgmodule",
   "file": "testflightaccount-2",
-  "id": "S1487",
+  "id": "S1488",
   "site": "Son",
   "badge": "SON"
  },
@@ -28387,7 +28402,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/testflightdownload.sgmodule",
   "file": "testflightdownload",
-  "id": "S1488",
+  "id": "S1489",
   "site": "Son",
   "badge": "SON"
  },
@@ -28402,7 +28417,7 @@
   "updated": "2026-12-21",
   "raw": "https://son.zhiaon.top/m/testflightdownload-2.sgmodule",
   "file": "testflightdownload-2",
-  "id": "S1489",
+  "id": "S1490",
   "site": "Son",
   "badge": "SON"
  },
@@ -28417,7 +28432,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/testflightregionunlock.sgmodule",
   "file": "testflightregionunlock",
-  "id": "S1490",
+  "id": "S1491",
   "site": "Son",
   "badge": "SON"
  },
@@ -28432,7 +28447,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/tf-monitor.sgmodule",
   "file": "tf-monitor",
-  "id": "S1491",
+  "id": "S1492",
   "site": "Son",
   "badge": "SON"
  },
@@ -28447,7 +28462,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/tg.sgmodule",
   "file": "tg",
-  "id": "S1492",
+  "id": "S1493",
   "site": "Son",
   "badge": "SON"
  },
@@ -28462,7 +28477,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tg-client-jump.sgmodule",
   "file": "tg-client-jump",
-  "id": "S1493",
+  "id": "S1494",
   "site": "Son",
   "badge": "SON"
  },
@@ -28477,7 +28492,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/tgtwittercheck.sgmodule",
   "file": "tgtwittercheck",
-  "id": "S1494",
+  "id": "S1495",
   "site": "Son",
   "badge": "SON"
  },
@@ -28492,7 +28507,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/tgtwitternodepicker.sgmodule",
   "file": "tgtwitternodepicker",
-  "id": "S1495",
+  "id": "S1496",
   "site": "Son",
   "badge": "SON"
  },
@@ -28507,7 +28522,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/tgtwitternodespeedtest.sgmodule",
   "file": "tgtwitternodespeedtest",
-  "id": "S1496",
+  "id": "S1497",
   "site": "Son",
   "badge": "SON"
  },
@@ -28522,7 +28537,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/thepalacemuseum.sgmodule",
   "file": "thepalacemuseum",
-  "id": "S1497",
+  "id": "S1498",
   "site": "Son",
   "badge": "SON"
  },
@@ -28537,7 +28552,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/thepapernews.sgmodule",
   "file": "thepapernews",
-  "id": "S1498",
+  "id": "S1499",
   "site": "Son",
   "badge": "SON"
  },
@@ -28552,7 +28567,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/threads-image-fix.sgmodule",
   "file": "threads-image-fix",
-  "id": "S1499",
+  "id": "S1500",
   "site": "Son",
   "badge": "SON"
  },
@@ -28567,7 +28582,7 @@
   "updated": "2026-12-27",
   "raw": "https://son.zhiaon.top/m/thunder.sgmodule",
   "file": "thunder",
-  "id": "S1500",
+  "id": "S1501",
   "site": "Son",
   "badge": "SON"
  },
@@ -28582,7 +28597,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianfubankminiprogram.sgmodule",
   "file": "tianfubankminiprogram",
-  "id": "S1501",
+  "id": "S1502",
   "site": "Son",
   "badge": "SON"
  },
@@ -28597,7 +28612,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianfumobilebank.sgmodule",
   "file": "tianfumobilebank",
-  "id": "S1502",
+  "id": "S1503",
   "site": "Son",
   "badge": "SON"
  },
@@ -28612,7 +28627,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianfushiminyun.sgmodule",
   "file": "tianfushiminyun",
-  "id": "S1503",
+  "id": "S1504",
   "site": "Son",
   "badge": "SON"
  },
@@ -28627,7 +28642,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianfutong.sgmodule",
   "file": "tianfutong",
-  "id": "S1504",
+  "id": "S1505",
   "site": "Son",
   "badge": "SON"
  },
@@ -28642,7 +28657,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tianqitong-remove-ads.sgmodule",
   "file": "tianqitong-remove-ads",
-  "id": "S1505",
+  "id": "S1506",
   "site": "Son",
   "badge": "SON"
  },
@@ -28657,7 +28672,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianshanyuntv.sgmodule",
   "file": "tianshanyuntv",
-  "id": "S1506",
+  "id": "S1507",
   "site": "Son",
   "badge": "SON"
  },
@@ -28672,7 +28687,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianshen.sgmodule",
   "file": "tianshen",
-  "id": "S1507",
+  "id": "S1508",
   "site": "Son",
   "badge": "SON"
  },
@@ -28687,7 +28702,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tiantianfund.sgmodule",
   "file": "tiantianfund",
-  "id": "S1508",
+  "id": "S1509",
   "site": "Son",
   "badge": "SON"
  },
@@ -28702,7 +28717,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tiantiankankan.sgmodule",
   "file": "tiantiankankan",
-  "id": "S1509",
+  "id": "S1510",
   "site": "Son",
   "badge": "SON"
  },
@@ -28717,7 +28732,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianxingfinance.sgmodule",
   "file": "tianxingfinance",
-  "id": "S1510",
+  "id": "S1511",
   "site": "Son",
   "badge": "SON"
  },
@@ -28732,7 +28747,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tianyiclouddrive.sgmodule",
   "file": "tianyiclouddrive",
-  "id": "S1511",
+  "id": "S1512",
   "site": "Son",
   "badge": "SON"
  },
@@ -28747,7 +28762,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/tieba.sgmodule",
   "file": "tieba",
-  "id": "S1512",
+  "id": "S1513",
   "site": "Son",
   "badge": "SON"
  },
@@ -28762,7 +28777,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/tieba-2.sgmodule",
   "file": "tieba-2",
-  "id": "S1513",
+  "id": "S1514",
   "site": "Son",
   "badge": "SON"
  },
@@ -28777,7 +28792,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/tieba-3.sgmodule",
   "file": "tieba-3",
-  "id": "S1514",
+  "id": "S1515",
   "site": "Son",
   "badge": "SON"
  },
@@ -28792,7 +28807,7 @@
   "updated": "2026-11-25",
   "raw": "https://son.zhiaon.top/m/tieba-4.sgmodule",
   "file": "tieba-4",
-  "id": "S1515",
+  "id": "S1516",
   "site": "Son",
   "badge": "SON"
  },
@@ -28807,7 +28822,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tieba-5.sgmodule",
   "file": "tieba-5",
-  "id": "S1516",
+  "id": "S1517",
   "site": "Son",
   "badge": "SON"
  },
@@ -28822,7 +28837,7 @@
   "updated": "2026-12-23",
   "raw": "https://son.zhiaon.top/m/tieba-6.sgmodule",
   "file": "tieba-6",
-  "id": "S1517",
+  "id": "S1518",
   "site": "Son",
   "badge": "SON"
  },
@@ -28837,7 +28852,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/tieba-mini.sgmodule",
   "file": "tieba-mini",
-  "id": "S1518",
+  "id": "S1519",
   "site": "Son",
   "badge": "SON"
  },
@@ -28852,7 +28867,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiebadailybonus.sgmodule",
   "file": "tiebadailybonus",
-  "id": "S1519",
+  "id": "S1520",
   "site": "Son",
   "badge": "SON"
  },
@@ -28867,7 +28882,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tiktok-2.sgmodule",
   "file": "tiktok-2",
-  "id": "S1520",
+  "id": "S1521",
   "site": "Son",
   "badge": "SON"
  },
@@ -28882,7 +28897,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/tiktok-3.sgmodule",
   "file": "tiktok-3",
-  "id": "S1521",
+  "id": "S1522",
   "site": "Son",
   "badge": "SON"
  },
@@ -28897,7 +28912,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiktok-kr.sgmodule",
   "file": "tiktok-kr",
-  "id": "S1522",
+  "id": "S1523",
   "site": "Son",
   "badge": "SON"
  },
@@ -28912,7 +28927,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tiktok-unlocktw.sgmodule",
   "file": "tiktok-unlocktw",
-  "id": "S1523",
+  "id": "S1524",
   "site": "Son",
   "badge": "SON"
  },
@@ -28927,7 +28942,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/tiktok-us.sgmodule",
   "file": "tiktok-us",
-  "id": "S1524",
+  "id": "S1525",
   "site": "Son",
   "badge": "SON"
  },
@@ -28942,7 +28957,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiktokjp.sgmodule",
   "file": "tiktokjp",
-  "id": "S1525",
+  "id": "S1526",
   "site": "Son",
   "badge": "SON"
  },
@@ -28957,7 +28972,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiktokkr.sgmodule",
   "file": "tiktokkr",
-  "id": "S1526",
+  "id": "S1527",
   "site": "Son",
   "badge": "SON"
  },
@@ -28972,7 +28987,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiktoktw.sgmodule",
   "file": "tiktoktw",
-  "id": "S1527",
+  "id": "S1528",
   "site": "Son",
   "badge": "SON"
  },
@@ -28987,7 +29002,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiktokuk.sgmodule",
   "file": "tiktokuk",
-  "id": "S1528",
+  "id": "S1529",
   "site": "Son",
   "badge": "SON"
  },
@@ -29002,7 +29017,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tiktokus.sgmodule",
   "file": "tiktokus",
-  "id": "S1529",
+  "id": "S1530",
   "site": "Son",
   "badge": "SON"
  },
@@ -29017,7 +29032,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/timecard.sgmodule",
   "file": "timecard",
-  "id": "S1530",
+  "id": "S1531",
   "site": "Son",
   "badge": "SON"
  },
@@ -29032,7 +29047,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/timecard-2.sgmodule",
   "file": "timecard-2",
-  "id": "S1531",
+  "id": "S1532",
   "site": "Son",
   "badge": "SON"
  },
@@ -29047,7 +29062,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/timecard-3.sgmodule",
   "file": "timecard-3",
-  "id": "S1532",
+  "id": "S1533",
   "site": "Son",
   "badge": "SON"
  },
@@ -29062,7 +29077,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tmallautocare.sgmodule",
   "file": "tmallautocare",
-  "id": "S1533",
+  "id": "S1534",
   "site": "Son",
   "badge": "SON"
  },
@@ -29077,7 +29092,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tmallcampus-remove-ads.sgmodule",
   "file": "tmallcampus-remove-ads",
-  "id": "S1534",
+  "id": "S1535",
   "site": "Son",
   "badge": "SON"
  },
@@ -29092,7 +29107,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tmallgenie.sgmodule",
   "file": "tmallgenie",
-  "id": "S1535",
+  "id": "S1536",
   "site": "Son",
   "badge": "SON"
  },
@@ -29107,7 +29122,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/today-almanac.sgmodule",
   "file": "today-almanac",
-  "id": "S1536",
+  "id": "S1537",
   "site": "Son",
   "badge": "SON"
  },
@@ -29122,7 +29137,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tongchengtravel.sgmodule",
   "file": "tongchengtravel",
-  "id": "S1537",
+  "id": "S1538",
   "site": "Son",
   "badge": "SON"
  },
@@ -29137,7 +29152,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tongdun.sgmodule",
   "file": "tongdun",
-  "id": "S1538",
+  "id": "S1539",
   "site": "Son",
   "badge": "SON"
  },
@@ -29152,7 +29167,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/tonghuashun.sgmodule",
   "file": "tonghuashun",
-  "id": "S1539",
+  "id": "S1540",
   "site": "Son",
   "badge": "SON"
  },
@@ -29167,7 +29182,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/top-widget.sgmodule",
   "file": "top-widget",
-  "id": "S1540",
+  "id": "S1541",
   "site": "Son",
   "badge": "SON"
  },
@@ -29182,7 +29197,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/trafficstatistics.sgmodule",
   "file": "trafficstatistics",
-  "id": "S1541",
+  "id": "S1542",
   "site": "Son",
   "badge": "SON"
  },
@@ -29197,7 +29212,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/trakt-zh-redirect.sgmodule",
   "file": "trakt-zh-redirect",
-  "id": "S1542",
+  "id": "S1543",
   "site": "Son",
   "badge": "SON"
  },
@@ -29212,7 +29227,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/truthsocial.sgmodule",
   "file": "truthsocial",
-  "id": "S1543",
+  "id": "S1544",
   "site": "Son",
   "badge": "SON"
  },
@@ -29227,7 +29242,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/ttvoice.sgmodule",
   "file": "ttvoice",
-  "id": "S1544",
+  "id": "S1545",
   "site": "Son",
   "badge": "SON"
  },
@@ -29242,7 +29257,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tuanyou.sgmodule",
   "file": "tuanyou",
-  "id": "S1545",
+  "id": "S1546",
   "site": "Son",
   "badge": "SON"
  },
@@ -29257,7 +29272,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tubemax.sgmodule",
   "file": "tubemax",
-  "id": "S1546",
+  "id": "S1547",
   "site": "Son",
   "badge": "SON"
  },
@@ -29272,7 +29287,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tubemax-remove-ads.sgmodule",
   "file": "tubemax-remove-ads",
-  "id": "S1547",
+  "id": "S1548",
   "site": "Son",
   "badge": "SON"
  },
@@ -29287,7 +29302,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tuguaishou-remove-ads.sgmodule",
   "file": "tuguaishou-remove-ads",
-  "id": "S1548",
+  "id": "S1549",
   "site": "Son",
   "badge": "SON"
  },
@@ -29302,7 +29317,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/tuhu-2.sgmodule",
   "file": "tuhu-2",
-  "id": "S1549",
+  "id": "S1550",
   "site": "Son",
   "badge": "SON"
  },
@@ -29317,7 +29332,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tuhuautocare.sgmodule",
   "file": "tuhuautocare",
-  "id": "S1550",
+  "id": "S1551",
   "site": "Son",
   "badge": "SON"
  },
@@ -29332,7 +29347,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tuilan.sgmodule",
   "file": "tuilan",
-  "id": "S1551",
+  "id": "S1552",
   "site": "Son",
   "badge": "SON"
  },
@@ -29347,7 +29362,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tujiahomestay.sgmodule",
   "file": "tujiahomestay",
-  "id": "S1552",
+  "id": "S1553",
   "site": "Son",
   "badge": "SON"
  },
@@ -29362,7 +29377,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tumblr.sgmodule",
   "file": "tumblr",
-  "id": "S1553",
+  "id": "S1554",
   "site": "Son",
   "badge": "SON"
  },
@@ -29377,7 +29392,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tumblr-remove-ads.sgmodule",
   "file": "tumblr-remove-ads",
-  "id": "S1554",
+  "id": "S1555",
   "site": "Son",
   "badge": "SON"
  },
@@ -29392,7 +29407,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/tuniu.sgmodule",
   "file": "tuniu",
-  "id": "S1555",
+  "id": "S1556",
   "site": "Son",
   "badge": "SON"
  },
@@ -29407,7 +29422,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/tunonly.sgmodule",
   "file": "tunonly",
-  "id": "S1556",
+  "id": "S1557",
   "site": "Son",
   "badge": "SON"
  },
@@ -29422,7 +29437,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/turn.sgmodule",
   "file": "turn",
-  "id": "S1557",
+  "id": "S1558",
   "site": "Son",
   "badge": "SON"
  },
@@ -29437,7 +29452,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/tv-assistant-remove-ads.sgmodule",
   "file": "tv-assistant-remove-ads",
-  "id": "S1558",
+  "id": "S1559",
   "site": "Son",
   "badge": "SON"
  },
@@ -29452,7 +29467,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/twitch.sgmodule",
   "file": "twitch",
-  "id": "S1559",
+  "id": "S1560",
   "site": "Son",
   "badge": "SON"
  },
@@ -29467,7 +29482,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/twitter.sgmodule",
   "file": "twitter",
-  "id": "S1560",
+  "id": "S1561",
   "site": "Son",
   "badge": "SON"
  },
@@ -29482,7 +29497,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/twitter-2.sgmodule",
   "file": "twitter-2",
-  "id": "S1561",
+  "id": "S1562",
   "site": "Son",
   "badge": "SON"
  },
@@ -29497,7 +29512,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/twitter-3.sgmodule",
   "file": "twitter-3",
-  "id": "S1562",
+  "id": "S1563",
   "site": "Son",
   "badge": "SON"
  },
@@ -29512,7 +29527,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/twitter-image.sgmodule",
   "file": "twitter-image",
-  "id": "S1563",
+  "id": "S1564",
   "site": "Son",
   "badge": "SON"
  },
@@ -29527,7 +29542,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/txdocs-remove-ads.sgmodule",
   "file": "txdocs-remove-ads",
-  "id": "S1564",
+  "id": "S1565",
   "site": "Son",
   "badge": "SON"
  },
@@ -29542,7 +29557,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/txdwk.sgmodule",
   "file": "txdwk",
-  "id": "S1565",
+  "id": "S1566",
   "site": "Son",
   "badge": "SON"
  },
@@ -29557,7 +29572,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/u9game.sgmodule",
   "file": "u9game",
-  "id": "S1566",
+  "id": "S1567",
   "site": "Son",
   "badge": "SON"
  },
@@ -29572,7 +29587,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/ua4edge.sgmodule",
   "file": "ua4edge",
-  "id": "S1567",
+  "id": "S1568",
   "site": "Son",
   "badge": "SON"
  },
@@ -29587,7 +29602,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/ucbrowser.sgmodule",
   "file": "ucbrowser",
-  "id": "S1568",
+  "id": "S1569",
   "site": "Son",
   "badge": "SON"
  },
@@ -29602,7 +29617,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/udnnews.sgmodule",
   "file": "udnnews",
-  "id": "S1569",
+  "id": "S1570",
   "site": "Son",
   "badge": "SON"
  },
@@ -29617,7 +29632,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/ujing.sgmodule",
   "file": "ujing",
-  "id": "S1570",
+  "id": "S1571",
   "site": "Son",
   "badge": "SON"
  },
@@ -29632,7 +29647,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/uki-remove-ads.sgmodule",
   "file": "uki-remove-ads",
-  "id": "S1571",
+  "id": "S1572",
   "site": "Son",
   "badge": "SON"
  },
@@ -29647,7 +29662,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/umetrip-adblock-lite.sgmodule",
   "file": "umetrip-adblock-lite",
-  "id": "S1572",
+  "id": "S1573",
   "site": "Son",
   "badge": "SON"
  },
@@ -29662,7 +29677,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/umetrip-remove-ads.sgmodule",
   "file": "umetrip-remove-ads",
-  "id": "S1573",
+  "id": "S1574",
   "site": "Son",
   "badge": "SON"
  },
@@ -29677,7 +29692,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/unicom.sgmodule",
   "file": "unicom",
-  "id": "S1574",
+  "id": "S1575",
   "site": "Son",
   "badge": "SON"
  },
@@ -29692,7 +29707,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/unicom-2.sgmodule",
   "file": "unicom-2",
-  "id": "S1575",
+  "id": "S1576",
   "site": "Son",
   "badge": "SON"
  },
@@ -29707,7 +29722,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/unicom-adblock.sgmodule",
   "file": "unicom-adblock",
-  "id": "S1576",
+  "id": "S1577",
   "site": "Son",
   "badge": "SON"
  },
@@ -29722,7 +29737,7 @@
   "updated": "2026-12-23",
   "raw": "https://son.zhiaon.top/m/unicom-checkin.sgmodule",
   "file": "unicom-checkin",
-  "id": "S1577",
+  "id": "S1578",
   "site": "Son",
   "badge": "SON"
  },
@@ -29737,7 +29752,7 @@
   "updated": "2026-11-25",
   "raw": "https://son.zhiaon.top/m/unicom-panel.sgmodule",
   "file": "unicom-panel",
-  "id": "S1578",
+  "id": "S1579",
   "site": "Son",
   "badge": "SON"
  },
@@ -29752,7 +29767,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/unicom-tpl.sgmodule",
   "file": "unicom-tpl",
-  "id": "S1579",
+  "id": "S1580",
   "site": "Son",
   "badge": "SON"
  },
@@ -29767,7 +29782,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/unionpaycloudpay.sgmodule",
   "file": "unionpaycloudpay",
-  "id": "S1580",
+  "id": "S1581",
   "site": "Son",
   "badge": "SON"
  },
@@ -29782,7 +29797,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/unityads.sgmodule",
   "file": "unityads",
-  "id": "S1581",
+  "id": "S1582",
   "site": "Son",
   "badge": "SON"
  },
@@ -29797,7 +29812,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/unnooquan-remove-watermark.sgmodule",
   "file": "unnooquan-remove-watermark",
-  "id": "S1582",
+  "id": "S1583",
   "site": "Son",
   "badge": "SON"
  },
@@ -29812,7 +29827,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/urbanairship.sgmodule",
   "file": "urbanairship",
-  "id": "S1583",
+  "id": "S1584",
   "site": "Son",
   "badge": "SON"
  },
@@ -29827,7 +29842,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/uris-test.sgmodule",
   "file": "uris-test",
-  "id": "S1584",
+  "id": "S1585",
   "site": "Son",
   "badge": "SON"
  },
@@ -29842,7 +29857,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/url-locally-redirect-to-target.sgmodule",
   "file": "url-locally-redirect-to-target",
-  "id": "S1585",
+  "id": "S1586",
   "site": "Son",
   "badge": "SON"
  },
@@ -29857,7 +29872,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/url-rewrite-2.sgmodule",
   "file": "url-rewrite-2",
-  "id": "S1586",
+  "id": "S1587",
   "site": "Son",
   "badge": "SON"
  },
@@ -29872,7 +29887,7 @@
   "updated": "2026-11-09",
   "raw": "https://son.zhiaon.top/m/urlrewrite.sgmodule",
   "file": "urlrewrite",
-  "id": "S1587",
+  "id": "S1588",
   "site": "Son",
   "badge": "SON"
  },
@@ -29887,7 +29902,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/urlrewrite4ad.sgmodule",
   "file": "urlrewrite4ad",
-  "id": "S1588",
+  "id": "S1589",
   "site": "Son",
   "badge": "SON"
  },
@@ -29902,7 +29917,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/uusee.sgmodule",
   "file": "uusee",
-  "id": "S1589",
+  "id": "S1590",
   "site": "Son",
   "badge": "SON"
  },
@@ -29917,7 +29932,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/v2ex-surge.sgmodule",
   "file": "v2ex-surge",
-  "id": "S1590",
+  "id": "S1591",
   "site": "Son",
   "badge": "SON"
  },
@@ -29932,7 +29947,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/v2freecheckin.sgmodule",
   "file": "v2freecheckin",
-  "id": "S1591",
+  "id": "S1592",
   "site": "Son",
   "badge": "SON"
  },
@@ -29947,7 +29962,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/v2freecheckin-cookie.sgmodule",
   "file": "v2freecheckin-cookie",
-  "id": "S1592",
+  "id": "S1593",
   "site": "Son",
   "badge": "SON"
  },
@@ -29962,7 +29977,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/v3.sgmodule",
   "file": "v3",
-  "id": "S1593",
+  "id": "S1594",
   "site": "Son",
   "badge": "SON"
  },
@@ -29977,7 +29992,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/valorantbible-remove-ads.sgmodule",
   "file": "valorantbible-remove-ads",
-  "id": "S1594",
+  "id": "S1595",
   "site": "Son",
   "badge": "SON"
  },
@@ -29992,7 +30007,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/variflight.sgmodule",
   "file": "variflight",
-  "id": "S1595",
+  "id": "S1596",
   "site": "Son",
   "badge": "SON"
  },
@@ -30007,7 +30022,7 @@
   "updated": "2026-12-29",
   "raw": "https://son.zhiaon.top/m/verbose-log.sgmodule",
   "file": "verbose-log",
-  "id": "S1596",
+  "id": "S1597",
   "site": "Son",
   "badge": "SON"
  },
@@ -30022,7 +30037,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/vgtime.sgmodule",
   "file": "vgtime",
-  "id": "S1597",
+  "id": "S1598",
   "site": "Son",
   "badge": "SON"
  },
@@ -30037,7 +30052,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/vgtime-2.sgmodule",
   "file": "vgtime-2",
-  "id": "S1598",
+  "id": "S1599",
   "site": "Son",
   "badge": "SON"
  },
@@ -30052,7 +30067,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/videogo-remove-ads.sgmodule",
   "file": "videogo-remove-ads",
-  "id": "S1599",
+  "id": "S1600",
   "site": "Son",
   "badge": "SON"
  },
@@ -30067,7 +30082,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/vidhub-user-agent.sgmodule",
   "file": "vidhub-user-agent",
-  "id": "S1600",
+  "id": "S1601",
   "site": "Son",
   "badge": "SON"
  },
@@ -30082,7 +30097,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/vif.sgmodule",
   "file": "vif",
-  "id": "S1601",
+  "id": "S1602",
   "site": "Son",
   "badge": "SON"
  },
@@ -30097,7 +30112,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/vipshop.sgmodule",
   "file": "vipshop",
-  "id": "S1602",
+  "id": "S1603",
   "site": "Son",
   "badge": "SON"
  },
@@ -30112,7 +30127,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/vistakantianxia.sgmodule",
   "file": "vistakantianxia",
-  "id": "S1603",
+  "id": "S1604",
   "site": "Son",
   "badge": "SON"
  },
@@ -30127,7 +30142,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/vivo.sgmodule",
   "file": "vivo",
-  "id": "S1604",
+  "id": "S1605",
   "site": "Son",
   "badge": "SON"
  },
@@ -30142,7 +30157,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/vivomall.sgmodule",
   "file": "vivomall",
-  "id": "S1605",
+  "id": "S1606",
   "site": "Son",
   "badge": "SON"
  },
@@ -30157,7 +30172,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/vpn.sgmodule",
   "file": "vpn",
-  "id": "S1606",
+  "id": "S1607",
   "site": "Son",
   "badge": "SON"
  },
@@ -30165,14 +30180,14 @@
   "siteKey": "son",
   "name": "VPS流量监控",
   "category": "网络工具",
-  "desc": "显示VPS本月上下行流量, 数据每2分钟更新, LA01主/CN01备, 更新: 2026-12-23 13:01（token改参数填入）",
+  "desc": "显示VPS本月上下行流量, 数据每2分钟更新, 已去除BJ, 更新: 2026-12-31 20:13",
   "author": "Servant9527",
   "slug": "vps-traffic",
   "version": "1.0.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-31",
   "raw": "https://son.zhiaon.top/m/vps-traffic.sgmodule",
   "file": "vps-traffic",
-  "id": "S1607",
+  "id": "S1608",
   "site": "Son",
   "badge": "SON"
  },
@@ -30187,7 +30202,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/vscopro.sgmodule",
   "file": "vscopro",
-  "id": "S1608",
+  "id": "S1609",
   "site": "Son",
   "badge": "SON"
  },
@@ -30202,7 +30217,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/vvebo.sgmodule",
   "file": "vvebo",
-  "id": "S1609",
+  "id": "S1610",
   "site": "Son",
   "badge": "SON"
  },
@@ -30217,7 +30232,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/vvebo-2.sgmodule",
   "file": "vvebo-2",
-  "id": "S1610",
+  "id": "S1611",
   "site": "Son",
   "badge": "SON"
  },
@@ -30232,7 +30247,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/vvebo-gitlab.sgmodule",
   "file": "vvebo-gitlab",
-  "id": "S1611",
+  "id": "S1612",
   "site": "Son",
   "badge": "SON"
  },
@@ -30247,7 +30262,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/vvebo-repair.sgmodule",
   "file": "vvebo-repair",
-  "id": "S1612",
+  "id": "S1613",
   "site": "Son",
   "badge": "SON"
  },
@@ -30262,7 +30277,7 @@
   "updated": "2026-12-21",
   "raw": "https://son.zhiaon.top/m/vvebo-repair-2.sgmodule",
   "file": "vvebo-repair-2",
-  "id": "S1613",
+  "id": "S1614",
   "site": "Son",
   "badge": "SON"
  },
@@ -30277,7 +30292,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wacai-remove-ads.sgmodule",
   "file": "wacai-remove-ads",
-  "id": "S1614",
+  "id": "S1615",
   "site": "Son",
   "badge": "SON"
  },
@@ -30292,7 +30307,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wacaijizhang-remove-ads.sgmodule",
   "file": "wacaijizhang-remove-ads",
-  "id": "S1615",
+  "id": "S1616",
   "site": "Son",
   "badge": "SON"
  },
@@ -30307,7 +30322,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/waimaibawangcan.sgmodule",
   "file": "waimaibawangcan",
-  "id": "S1616",
+  "id": "S1617",
   "site": "Son",
   "badge": "SON"
  },
@@ -30322,7 +30337,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wakeupschedule-remove-ads.sgmodule",
   "file": "wakeupschedule-remove-ads",
-  "id": "S1617",
+  "id": "S1618",
   "site": "Son",
   "badge": "SON"
  },
@@ -30337,7 +30352,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wallstreetcn.sgmodule",
   "file": "wallstreetcn",
-  "id": "S1618",
+  "id": "S1619",
   "site": "Son",
   "badge": "SON"
  },
@@ -30352,7 +30367,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/walmart-remove-ads.sgmodule",
   "file": "walmart-remove-ads",
-  "id": "S1619",
+  "id": "S1620",
   "site": "Son",
   "badge": "SON"
  },
@@ -30367,7 +30382,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wanciwang.sgmodule",
   "file": "wanciwang",
-  "id": "S1620",
+  "id": "S1621",
   "site": "Son",
   "badge": "SON"
  },
@@ -30382,7 +30397,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/wanda.sgmodule",
   "file": "wanda",
-  "id": "S1621",
+  "id": "S1622",
   "site": "Son",
   "badge": "SON"
  },
@@ -30397,7 +30412,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wandacinema.sgmodule",
   "file": "wandacinema",
-  "id": "S1622",
+  "id": "S1623",
   "site": "Son",
   "badge": "SON"
  },
@@ -30412,7 +30427,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wandoujia.sgmodule",
   "file": "wandoujia",
-  "id": "S1623",
+  "id": "S1624",
   "site": "Son",
   "badge": "SON"
  },
@@ -30427,7 +30442,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wangshangguowang.sgmodule",
   "file": "wangshangguowang",
-  "id": "S1624",
+  "id": "S1625",
   "site": "Son",
   "badge": "SON"
  },
@@ -30442,7 +30457,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/waps.sgmodule",
   "file": "waps",
-  "id": "S1625",
+  "id": "S1626",
   "site": "Son",
   "badge": "SON"
  },
@@ -30457,7 +30472,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/warp-node-query.sgmodule",
   "file": "warp-node-query",
-  "id": "S1626",
+  "id": "S1627",
   "site": "Son",
   "badge": "SON"
  },
@@ -30472,7 +30487,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wasutv.sgmodule",
   "file": "wasutv",
-  "id": "S1627",
+  "id": "S1628",
   "site": "Son",
   "badge": "SON"
  },
@@ -30487,7 +30502,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/weather.sgmodule",
   "file": "weather",
-  "id": "S1628",
+  "id": "S1629",
   "site": "Son",
   "badge": "SON"
  },
@@ -30502,7 +30517,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/weather-2.sgmodule",
   "file": "weather-2",
-  "id": "S1629",
+  "id": "S1630",
   "site": "Son",
   "badge": "SON"
  },
@@ -30517,7 +30532,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/weatherchina-remove-ads.sgmodule",
   "file": "weatherchina-remove-ads",
-  "id": "S1630",
+  "id": "S1631",
   "site": "Son",
   "badge": "SON"
  },
@@ -30532,7 +30547,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/webadblock.sgmodule",
   "file": "webadblock",
-  "id": "S1631",
+  "id": "S1632",
   "site": "Son",
   "badge": "SON"
  },
@@ -30547,7 +30562,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wechat.sgmodule",
   "file": "wechat",
-  "id": "S1632",
+  "id": "S1633",
   "site": "Son",
   "badge": "SON"
  },
@@ -30562,7 +30577,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/wechat-2.sgmodule",
   "file": "wechat-2",
-  "id": "S1633",
+  "id": "S1634",
   "site": "Son",
   "badge": "SON"
  },
@@ -30577,7 +30592,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wechat-image-hotlink-fix.sgmodule",
   "file": "wechat-image-hotlink-fix",
-  "id": "S1634",
+  "id": "S1635",
   "site": "Son",
   "badge": "SON"
  },
@@ -30592,7 +30607,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/wechat-miniprograms-adblock-lite.sgmodule",
   "file": "wechat-miniprograms-adblock-lite",
-  "id": "S1635",
+  "id": "S1636",
   "site": "Son",
   "badge": "SON"
  },
@@ -30607,7 +30622,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/wechat-official-accounts-adblock-lite.sgmodule",
   "file": "wechat-official-accounts-adblock-lite",
-  "id": "S1636",
+  "id": "S1637",
   "site": "Son",
   "badge": "SON"
  },
@@ -30622,7 +30637,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wechat110.sgmodule",
   "file": "wechat110",
-  "id": "S1637",
+  "id": "S1638",
   "site": "Son",
   "badge": "SON"
  },
@@ -30637,7 +30652,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wechatadblock.sgmodule",
   "file": "wechatadblock",
-  "id": "S1638",
+  "id": "S1639",
   "site": "Son",
   "badge": "SON"
  },
@@ -30652,7 +30667,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/wechatantiad.sgmodule",
   "file": "wechatantiad",
-  "id": "S1639",
+  "id": "S1640",
   "site": "Son",
   "badge": "SON"
  },
@@ -30667,7 +30682,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wechatofficialaccount.sgmodule",
   "file": "wechatofficialaccount",
-  "id": "S1640",
+  "id": "S1641",
   "site": "Son",
   "badge": "SON"
  },
@@ -30682,7 +30697,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/wechatpay.sgmodule",
   "file": "wechatpay",
-  "id": "S1641",
+  "id": "S1642",
   "site": "Son",
   "badge": "SON"
  },
@@ -30697,7 +30712,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wechatunlocklinkrestrict.sgmodule",
   "file": "wechatunlocklinkrestrict",
-  "id": "S1642",
+  "id": "S1643",
   "site": "Son",
   "badge": "SON"
  },
@@ -30712,7 +30727,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/weibo-3.sgmodule",
   "file": "weibo-3",
-  "id": "S1643",
+  "id": "S1644",
   "site": "Son",
   "badge": "SON"
  },
@@ -30727,7 +30742,7 @@
   "updated": "2026-12-12",
   "raw": "https://son.zhiaon.top/m/weibo-4.sgmodule",
   "file": "weibo-4",
-  "id": "S1644",
+  "id": "S1645",
   "site": "Son",
   "badge": "SON"
  },
@@ -30742,7 +30757,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/weibo-intl-remove-ads.sgmodule",
   "file": "weibo-intl-remove-ads",
-  "id": "S1645",
+  "id": "S1646",
   "site": "Son",
   "badge": "SON"
  },
@@ -30757,7 +30772,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/weibo-remove-ads.sgmodule",
   "file": "weibo-remove-ads",
-  "id": "S1646",
+  "id": "S1647",
   "site": "Son",
   "badge": "SON"
  },
@@ -30772,7 +30787,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/weiboblock.sgmodule",
   "file": "weiboblock",
-  "id": "S1647",
+  "id": "S1648",
   "site": "Son",
   "badge": "SON"
  },
@@ -30787,7 +30802,7 @@
   "updated": "2026-12-15",
   "raw": "https://son.zhiaon.top/m/weibopure.sgmodule",
   "file": "weibopure",
-  "id": "S1648",
+  "id": "S1649",
   "site": "Son",
   "badge": "SON"
  },
@@ -30802,7 +30817,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/weico.sgmodule",
   "file": "weico",
-  "id": "S1649",
+  "id": "S1650",
   "site": "Son",
   "badge": "SON"
  },
@@ -30817,7 +30832,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/weidian.sgmodule",
   "file": "weidian",
-  "id": "S1650",
+  "id": "S1651",
   "site": "Son",
   "badge": "SON"
  },
@@ -30832,7 +30847,7 @@
   "updated": "2026-12-21",
   "raw": "https://son.zhiaon.top/m/weidian-remove-ads.sgmodule",
   "file": "weidian-remove-ads",
-  "id": "S1651",
+  "id": "S1652",
   "site": "Son",
   "badge": "SON"
  },
@@ -30847,7 +30862,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/weimai-remove-ads.sgmodule",
   "file": "weimai-remove-ads",
-  "id": "S1652",
+  "id": "S1653",
   "site": "Son",
   "badge": "SON"
  },
@@ -30862,7 +30877,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/weiphone.sgmodule",
   "file": "weiphone",
-  "id": "S1653",
+  "id": "S1654",
   "site": "Son",
   "badge": "SON"
  },
@@ -30877,7 +30892,7 @@
   "updated": "2026-12-23",
   "raw": "https://son.zhiaon.top/m/weixin.sgmodule",
   "file": "weixin",
-  "id": "S1654",
+  "id": "S1655",
   "site": "Son",
   "badge": "SON"
  },
@@ -30892,7 +30907,7 @@
   "updated": "2026-11-09",
   "raw": "https://son.zhiaon.top/m/weread.sgmodule",
   "file": "weread",
-  "id": "S1655",
+  "id": "S1656",
   "site": "Son",
   "badge": "SON"
  },
@@ -30907,7 +30922,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wetalk.sgmodule",
   "file": "wetalk",
-  "id": "S1656",
+  "id": "S1657",
   "site": "Son",
   "badge": "SON"
  },
@@ -30922,7 +30937,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/wetalk-auto.sgmodule",
   "file": "wetalk-auto",
-  "id": "S1657",
+  "id": "S1658",
   "site": "Son",
   "badge": "SON"
  },
@@ -30937,7 +30952,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wgttd-surge.sgmodule",
   "file": "wgttd-surge",
-  "id": "S1658",
+  "id": "S1659",
   "site": "Son",
   "badge": "SON"
  },
@@ -30952,7 +30967,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/whalecloud.sgmodule",
   "file": "whalecloud",
-  "id": "S1659",
+  "id": "S1660",
   "site": "Son",
   "badge": "SON"
  },
@@ -30967,7 +30982,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/whosis-sayings.sgmodule",
   "file": "whosis-sayings",
-  "id": "S1660",
+  "id": "S1661",
   "site": "Son",
   "badge": "SON"
  },
@@ -30982,7 +30997,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wifi.sgmodule",
   "file": "wifi",
-  "id": "S1661",
+  "id": "S1662",
   "site": "Son",
   "badge": "SON"
  },
@@ -30997,7 +31012,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wifimasterkey.sgmodule",
   "file": "wifimasterkey",
-  "id": "S1662",
+  "id": "S1663",
   "site": "Son",
   "badge": "SON"
  },
@@ -31012,7 +31027,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/winnipegstation.sgmodule",
   "file": "winnipegstation",
-  "id": "S1663",
+  "id": "S1664",
   "site": "Son",
   "badge": "SON"
  },
@@ -31027,7 +31042,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wncalendar.sgmodule",
   "file": "wncalendar",
-  "id": "S1664",
+  "id": "S1665",
   "site": "Son",
   "badge": "SON"
  },
@@ -31042,7 +31057,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/woaikacommunitymanager.sgmodule",
   "file": "woaikacommunitymanager",
-  "id": "S1665",
+  "id": "S1666",
   "site": "Son",
   "badge": "SON"
  },
@@ -31057,7 +31072,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/worldcup-surge.sgmodule",
   "file": "worldcup-surge",
-  "id": "S1666",
+  "id": "S1667",
   "site": "Son",
   "badge": "SON"
  },
@@ -31072,7 +31087,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wostore.sgmodule",
   "file": "wostore",
-  "id": "S1667",
+  "id": "S1668",
   "site": "Son",
   "badge": "SON"
  },
@@ -31087,7 +31102,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wpforum-remove-ads.sgmodule",
   "file": "wpforum-remove-ads",
-  "id": "S1668",
+  "id": "S1669",
   "site": "Son",
   "badge": "SON"
  },
@@ -31102,7 +31117,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wps-2.sgmodule",
   "file": "wps-2",
-  "id": "S1669",
+  "id": "S1670",
   "site": "Son",
   "badge": "SON"
  },
@@ -31117,7 +31132,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wps-3.sgmodule",
   "file": "wps-3",
-  "id": "S1670",
+  "id": "S1671",
   "site": "Son",
   "badge": "SON"
  },
@@ -31132,7 +31147,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/wps-4.sgmodule",
   "file": "wps-4",
-  "id": "S1671",
+  "id": "S1672",
   "site": "Son",
   "badge": "SON"
  },
@@ -31147,7 +31162,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wps-checkin.sgmodule",
   "file": "wps-checkin",
-  "id": "S1672",
+  "id": "S1673",
   "site": "Son",
   "badge": "SON"
  },
@@ -31162,7 +31177,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wps-documents-remove-ads.sgmodule",
   "file": "wps-documents-remove-ads",
-  "id": "S1673",
+  "id": "S1674",
   "site": "Son",
   "badge": "SON"
  },
@@ -31177,7 +31192,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wps-tpl.sgmodule",
   "file": "wps-tpl",
-  "id": "S1674",
+  "id": "S1675",
   "site": "Son",
   "badge": "SON"
  },
@@ -31192,7 +31207,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wukongremotecontrol.sgmodule",
   "file": "wukongremotecontrol",
-  "id": "S1675",
+  "id": "S1676",
   "site": "Son",
   "badge": "SON"
  },
@@ -31207,7 +31222,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/wutacamera.sgmodule",
   "file": "wutacamera",
-  "id": "S1676",
+  "id": "S1677",
   "site": "Son",
   "badge": "SON"
  },
@@ -31222,7 +31237,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/wutacamera-remove-ads.sgmodule",
   "file": "wutacamera-remove-ads",
-  "id": "S1677",
+  "id": "S1678",
   "site": "Son",
   "badge": "SON"
  },
@@ -31237,7 +31252,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/wyy-surge.sgmodule",
   "file": "wyy-surge",
-  "id": "S1678",
+  "id": "S1679",
   "site": "Son",
   "badge": "SON"
  },
@@ -31252,7 +31267,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xcarauto.sgmodule",
   "file": "xcarauto",
-  "id": "S1679",
+  "id": "S1680",
   "site": "Son",
   "badge": "SON"
  },
@@ -31267,7 +31282,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xfuse-remove-ads.sgmodule",
   "file": "xfuse-remove-ads",
-  "id": "S1680",
+  "id": "S1681",
   "site": "Son",
   "badge": "SON"
  },
@@ -31282,7 +31297,7 @@
   "updated": "2026-12-27",
   "raw": "https://son.zhiaon.top/m/xiachufang.sgmodule",
   "file": "xiachufang",
-  "id": "S1681",
+  "id": "S1682",
   "site": "Son",
   "badge": "SON"
  },
@@ -31297,7 +31312,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xiachufang-remove-ads.sgmodule",
   "file": "xiachufang-remove-ads",
-  "id": "S1682",
+  "id": "S1683",
   "site": "Son",
   "badge": "SON"
  },
@@ -31312,7 +31327,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiamenairlines.sgmodule",
   "file": "xiamenairlines",
-  "id": "S1683",
+  "id": "S1684",
   "site": "Son",
   "badge": "SON"
  },
@@ -31327,7 +31342,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiamimusic.sgmodule",
   "file": "xiamimusic",
-  "id": "S1684",
+  "id": "S1685",
   "site": "Son",
   "badge": "SON"
  },
@@ -31342,7 +31357,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xianyu.sgmodule",
   "file": "xianyu",
-  "id": "S1685",
+  "id": "S1686",
   "site": "Son",
   "badge": "SON"
  },
@@ -31357,7 +31372,7 @@
   "updated": "2026-12-26",
   "raw": "https://son.zhiaon.top/m/xianyupure.sgmodule",
   "file": "xianyupure",
-  "id": "S1686",
+  "id": "S1687",
   "site": "Son",
   "badge": "SON"
  },
@@ -31372,7 +31387,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoaispeaker.sgmodule",
   "file": "xiaoaispeaker",
-  "id": "S1687",
+  "id": "S1688",
   "site": "Son",
   "badge": "SON"
  },
@@ -31387,7 +31402,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xiaobaiprint-remove-ads.sgmodule",
   "file": "xiaobaiprint-remove-ads",
-  "id": "S1688",
+  "id": "S1689",
   "site": "Son",
   "badge": "SON"
  },
@@ -31402,7 +31417,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaobaistudyprinter.sgmodule",
   "file": "xiaobaistudyprinter",
-  "id": "S1689",
+  "id": "S1690",
   "site": "Son",
   "badge": "SON"
  },
@@ -31417,7 +31432,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaobiusmarthome.sgmodule",
   "file": "xiaobiusmarthome",
-  "id": "S1690",
+  "id": "S1691",
   "site": "Son",
   "badge": "SON"
  },
@@ -31432,7 +31447,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xiaocan-remove-ads.sgmodule",
   "file": "xiaocan-remove-ads",
-  "id": "S1691",
+  "id": "S1692",
   "site": "Son",
   "badge": "SON"
  },
@@ -31447,7 +31462,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaocanbawangcan.sgmodule",
   "file": "xiaocanbawangcan",
-  "id": "S1692",
+  "id": "S1693",
   "site": "Son",
   "badge": "SON"
  },
@@ -31462,7 +31477,7 @@
   "updated": "2026-12-26",
   "raw": "https://son.zhiaon.top/m/xiaocanpure.sgmodule",
   "file": "xiaocanpure",
-  "id": "S1693",
+  "id": "S1694",
   "site": "Son",
   "badge": "SON"
  },
@@ -31477,7 +31492,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaodianchongdian.sgmodule",
   "file": "xiaodianchongdian",
-  "id": "S1694",
+  "id": "S1695",
   "site": "Son",
   "badge": "SON"
  },
@@ -31492,7 +31507,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/xiaoheihe-checkin.sgmodule",
   "file": "xiaoheihe-checkin",
-  "id": "S1695",
+  "id": "S1696",
   "site": "Son",
   "badge": "SON"
  },
@@ -31507,7 +31522,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xiaoheihe-remove-ads.sgmodule",
   "file": "xiaoheihe-remove-ads",
-  "id": "S1696",
+  "id": "S1697",
   "site": "Son",
   "badge": "SON"
  },
@@ -31522,7 +31537,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaohetuozhan.sgmodule",
   "file": "xiaohetuozhan",
-  "id": "S1697",
+  "id": "S1698",
   "site": "Son",
   "badge": "SON"
  },
@@ -31537,7 +31552,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaohongshu.sgmodule",
   "file": "xiaohongshu",
-  "id": "S1698",
+  "id": "S1699",
   "site": "Son",
   "badge": "SON"
  },
@@ -31552,7 +31567,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/xiaohongshu-adblock.sgmodule",
   "file": "xiaohongshu-adblock",
-  "id": "S1699",
+  "id": "S1700",
   "site": "Son",
   "badge": "SON"
  },
@@ -31567,7 +31582,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xiaojukejicharge-remove-ads.sgmodule",
   "file": "xiaojukejicharge-remove-ads",
-  "id": "S1700",
+  "id": "S1701",
   "site": "Son",
   "badge": "SON"
  },
@@ -31582,7 +31597,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaojutechnology.sgmodule",
   "file": "xiaojutechnology",
-  "id": "S1701",
+  "id": "S1702",
   "site": "Son",
   "badge": "SON"
  },
@@ -31597,7 +31612,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaolishenghuo.sgmodule",
   "file": "xiaolishenghuo",
-  "id": "S1702",
+  "id": "S1703",
   "site": "Son",
   "badge": "SON"
  },
@@ -31612,7 +31627,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomang.sgmodule",
   "file": "xiaomang",
-  "id": "S1703",
+  "id": "S1704",
   "site": "Son",
   "badge": "SON"
  },
@@ -31627,7 +31642,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomi.sgmodule",
   "file": "xiaomi",
-  "id": "S1704",
+  "id": "S1705",
   "site": "Son",
   "badge": "SON"
  },
@@ -31642,7 +31657,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomifinance.sgmodule",
   "file": "xiaomifinance",
-  "id": "S1705",
+  "id": "S1706",
   "site": "Son",
   "badge": "SON"
  },
@@ -31657,7 +31672,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomimall.sgmodule",
   "file": "xiaomimall",
-  "id": "S1706",
+  "id": "S1707",
   "site": "Son",
   "badge": "SON"
  },
@@ -31672,7 +31687,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomiprint.sgmodule",
   "file": "xiaomiprint",
-  "id": "S1707",
+  "id": "S1708",
   "site": "Son",
   "badge": "SON"
  },
@@ -31687,7 +31702,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xiaomispeaker-remove-ads.sgmodule",
   "file": "xiaomispeaker-remove-ads",
-  "id": "S1708",
+  "id": "S1709",
   "site": "Son",
   "badge": "SON"
  },
@@ -31702,7 +31717,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomisports.sgmodule",
   "file": "xiaomisports",
-  "id": "S1709",
+  "id": "S1710",
   "site": "Son",
   "badge": "SON"
  },
@@ -31717,7 +31732,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaomiyoupin.sgmodule",
   "file": "xiaomiyoupin",
-  "id": "S1710",
+  "id": "S1711",
   "site": "Son",
   "badge": "SON"
  },
@@ -31732,7 +31747,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoniu.sgmodule",
   "file": "xiaoniu",
-  "id": "S1711",
+  "id": "S1712",
   "site": "Son",
   "badge": "SON"
  },
@@ -31747,7 +31762,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaopeipet.sgmodule",
   "file": "xiaopeipet",
-  "id": "S1712",
+  "id": "S1713",
   "site": "Son",
   "badge": "SON"
  },
@@ -31762,7 +31777,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaorongjia.sgmodule",
   "file": "xiaorongjia",
-  "id": "S1713",
+  "id": "S1714",
   "site": "Son",
   "badge": "SON"
  },
@@ -31777,7 +31792,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoshuimian.sgmodule",
   "file": "xiaoshuimian",
-  "id": "S1714",
+  "id": "S1715",
   "site": "Son",
   "badge": "SON"
  },
@@ -31792,7 +31807,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaote.sgmodule",
   "file": "xiaote",
-  "id": "S1715",
+  "id": "S1716",
   "site": "Son",
   "badge": "SON"
  },
@@ -31807,7 +31822,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaotuchongchong.sgmodule",
   "file": "xiaotuchongchong",
-  "id": "S1716",
+  "id": "S1717",
   "site": "Son",
   "badge": "SON"
  },
@@ -31822,7 +31837,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoxiangsupermarket.sgmodule",
   "file": "xiaoxiangsupermarket",
-  "id": "S1717",
+  "id": "S1718",
   "site": "Son",
   "badge": "SON"
  },
@@ -31837,7 +31852,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoxiaoyingshi.sgmodule",
   "file": "xiaoxiaoyingshi",
-  "id": "S1718",
+  "id": "S1719",
   "site": "Son",
   "badge": "SON"
  },
@@ -31852,7 +31867,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoxiaoyouxuan.sgmodule",
   "file": "xiaoxiaoyouxuan",
-  "id": "S1719",
+  "id": "S1720",
   "site": "Son",
   "badge": "SON"
  },
@@ -31867,7 +31882,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoxiongart.sgmodule",
   "file": "xiaoxiongart",
-  "id": "S1720",
+  "id": "S1721",
   "site": "Son",
   "badge": "SON"
  },
@@ -31882,7 +31897,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoxiongintercept.sgmodule",
   "file": "xiaoxiongintercept",
-  "id": "S1721",
+  "id": "S1722",
   "site": "Son",
   "badge": "SON"
  },
@@ -31897,7 +31912,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoyi.sgmodule",
   "file": "xiaoyi",
-  "id": "S1722",
+  "id": "S1723",
   "site": "Son",
   "badge": "SON"
  },
@@ -31912,7 +31927,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiaoyuzhou.sgmodule",
   "file": "xiaoyuzhou",
-  "id": "S1723",
+  "id": "S1724",
   "site": "Son",
   "badge": "SON"
  },
@@ -31927,7 +31942,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/xiaoyuzhou-splash-adblock.sgmodule",
   "file": "xiaoyuzhou-splash-adblock",
-  "id": "S1724",
+  "id": "S1725",
   "site": "Son",
   "badge": "SON"
  },
@@ -31942,7 +31957,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xichuangzhu.sgmodule",
   "file": "xichuangzhu",
-  "id": "S1725",
+  "id": "S1726",
   "site": "Son",
   "badge": "SON"
  },
@@ -31957,7 +31972,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xifananime.sgmodule",
   "file": "xifananime",
-  "id": "S1726",
+  "id": "S1727",
   "site": "Son",
   "badge": "SON"
  },
@@ -31972,7 +31987,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/ximalaya.sgmodule",
   "file": "ximalaya",
-  "id": "S1727",
+  "id": "S1728",
   "site": "Son",
   "badge": "SON"
  },
@@ -31987,7 +32002,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/ximalaya-2.sgmodule",
   "file": "ximalaya-2",
-  "id": "S1728",
+  "id": "S1729",
   "site": "Son",
   "badge": "SON"
  },
@@ -32002,7 +32017,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xingcaifu.sgmodule",
   "file": "xingcaifu",
-  "id": "S1729",
+  "id": "S1730",
   "site": "Son",
   "badge": "SON"
  },
@@ -32017,7 +32032,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xinghuoenglish.sgmodule",
   "file": "xinghuoenglish",
-  "id": "S1730",
+  "id": "S1731",
   "site": "Son",
   "badge": "SON"
  },
@@ -32032,7 +32047,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xingyesecurities.sgmodule",
   "file": "xingyesecurities",
-  "id": "S1731",
+  "id": "S1732",
   "site": "Son",
   "badge": "SON"
  },
@@ -32047,7 +32062,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xinhuanet.sgmodule",
   "file": "xinhuanet",
-  "id": "S1732",
+  "id": "S1733",
   "site": "Son",
   "badge": "SON"
  },
@@ -32062,7 +32077,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xinmin.sgmodule",
   "file": "xinmin",
-  "id": "S1733",
+  "id": "S1734",
   "site": "Son",
   "badge": "SON"
  },
@@ -32077,7 +32092,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xinpianchang.sgmodule",
   "file": "xinpianchang",
-  "id": "S1734",
+  "id": "S1735",
   "site": "Son",
   "badge": "SON"
  },
@@ -32092,7 +32107,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xinyueclub.sgmodule",
   "file": "xinyueclub",
-  "id": "S1735",
+  "id": "S1736",
   "site": "Son",
   "badge": "SON"
  },
@@ -32107,7 +32122,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xiongmaolive.sgmodule",
   "file": "xiongmaolive",
-  "id": "S1736",
+  "id": "S1737",
   "site": "Son",
   "badge": "SON"
  },
@@ -32122,7 +32137,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xishiyan.sgmodule",
   "file": "xishiyan",
-  "id": "S1737",
+  "id": "S1738",
   "site": "Son",
   "badge": "SON"
  },
@@ -32137,7 +32152,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/xpnc-surge.sgmodule",
   "file": "xpnc-surge",
-  "id": "S1738",
+  "id": "S1739",
   "site": "Son",
   "badge": "SON"
  },
@@ -32152,7 +32167,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xueqiu.sgmodule",
   "file": "xueqiu",
-  "id": "S1739",
+  "id": "S1740",
   "site": "Son",
   "badge": "SON"
  },
@@ -32167,7 +32182,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/xunlei.sgmodule",
   "file": "xunlei",
-  "id": "S1740",
+  "id": "S1741",
   "site": "Son",
   "badge": "SON"
  },
@@ -32182,7 +32197,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/xunlei-remove-ads.sgmodule",
   "file": "xunlei-remove-ads",
-  "id": "S1741",
+  "id": "S1742",
   "site": "Son",
   "badge": "SON"
  },
@@ -32197,7 +32212,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xunyiwenyao.sgmodule",
   "file": "xunyiwenyao",
-  "id": "S1742",
+  "id": "S1743",
   "site": "Son",
   "badge": "SON"
  },
@@ -32212,7 +32227,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/xunyouaccelerator.sgmodule",
   "file": "xunyouaccelerator",
-  "id": "S1743",
+  "id": "S1744",
   "site": "Son",
   "badge": "SON"
  },
@@ -32227,7 +32242,7 @@
   "updated": "2026-12-30",
   "raw": "https://son.zhiaon.top/m/xwebads.sgmodule",
   "file": "xwebads",
-  "id": "S1744",
+  "id": "S1745",
   "site": "Son",
   "badge": "SON"
  },
@@ -32242,7 +32257,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/xxyx.sgmodule",
   "file": "xxyx",
-  "id": "S1745",
+  "id": "S1746",
   "site": "Son",
   "badge": "SON"
  },
@@ -32257,7 +32272,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yahoo.sgmodule",
   "file": "yahoo",
-  "id": "S1746",
+  "id": "S1747",
   "site": "Son",
   "badge": "SON"
  },
@@ -32272,7 +32287,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yanaifei.sgmodule",
   "file": "yanaifei",
-  "id": "S1747",
+  "id": "S1748",
   "site": "Son",
   "badge": "SON"
  },
@@ -32287,7 +32302,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yaoyingmedical.sgmodule",
   "file": "yaoyingmedical",
-  "id": "S1748",
+  "id": "S1749",
   "site": "Son",
   "badge": "SON"
  },
@@ -32302,7 +32317,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yicha.sgmodule",
   "file": "yicha",
-  "id": "S1749",
+  "id": "S1750",
   "site": "Son",
   "badge": "SON"
  },
@@ -32317,7 +32332,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yiche.sgmodule",
   "file": "yiche",
-  "id": "S1750",
+  "id": "S1751",
   "site": "Son",
   "badge": "SON"
  },
@@ -32332,7 +32347,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yidiannews.sgmodule",
   "file": "yidiannews",
-  "id": "S1751",
+  "id": "S1752",
   "site": "Son",
   "badge": "SON"
  },
@@ -32347,7 +32362,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yihaodian.sgmodule",
   "file": "yihaodian",
-  "id": "S1752",
+  "id": "S1753",
   "site": "Son",
   "badge": "SON"
  },
@@ -32362,7 +32377,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yijiejiayou.sgmodule",
   "file": "yijiejiayou",
-  "id": "S1753",
+  "id": "S1754",
   "site": "Son",
   "badge": "SON"
  },
@@ -32377,7 +32392,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yikaobang.sgmodule",
   "file": "yikaobang",
-  "id": "S1754",
+  "id": "S1755",
   "site": "Son",
   "badge": "SON"
  },
@@ -32392,7 +32407,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yikaobang-remove-ads.sgmodule",
   "file": "yikaobang-remove-ads",
-  "id": "S1755",
+  "id": "S1756",
   "site": "Son",
   "badge": "SON"
  },
@@ -32407,7 +32422,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yikealbum.sgmodule",
   "file": "yikealbum",
-  "id": "S1756",
+  "id": "S1757",
   "site": "Son",
   "badge": "SON"
  },
@@ -32422,7 +32437,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yingbaosecurities.sgmodule",
   "file": "yingbaosecurities",
-  "id": "S1757",
+  "id": "S1758",
   "site": "Son",
   "badge": "SON"
  },
@@ -32437,7 +32452,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yinglizhitou.sgmodule",
   "file": "yinglizhitou",
-  "id": "S1758",
+  "id": "S1759",
   "site": "Son",
   "badge": "SON"
  },
@@ -32452,7 +32467,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yinshengtong.sgmodule",
   "file": "yinshengtong",
-  "id": "S1759",
+  "id": "S1760",
   "site": "Son",
   "badge": "SON"
  },
@@ -32467,7 +32482,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yinshengxiaoymanager.sgmodule",
   "file": "yinshengxiaoymanager",
-  "id": "S1760",
+  "id": "S1761",
   "site": "Son",
   "badge": "SON"
  },
@@ -32482,7 +32497,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yinyuetai.sgmodule",
   "file": "yinyuetai",
-  "id": "S1761",
+  "id": "S1762",
   "site": "Son",
   "badge": "SON"
  },
@@ -32497,7 +32512,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yiqikaojiaoshi.sgmodule",
   "file": "yiqikaojiaoshi",
-  "id": "S1762",
+  "id": "S1763",
   "site": "Son",
   "badge": "SON"
  },
@@ -32512,7 +32527,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yischool-remove-ads.sgmodule",
   "file": "yischool-remove-ads",
-  "id": "S1763",
+  "id": "S1764",
   "site": "Son",
   "badge": "SON"
  },
@@ -32527,7 +32542,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yitao.sgmodule",
   "file": "yitao",
-  "id": "S1764",
+  "id": "S1765",
   "site": "Son",
   "badge": "SON"
  },
@@ -32542,7 +32557,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yitian-remove-ads.sgmodule",
   "file": "yitian-remove-ads",
-  "id": "S1765",
+  "id": "S1766",
   "site": "Son",
   "badge": "SON"
  },
@@ -32557,7 +32572,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yixiaoyuan.sgmodule",
   "file": "yixiaoyuan",
-  "id": "S1766",
+  "id": "S1767",
   "site": "Son",
   "badge": "SON"
  },
@@ -32572,7 +32587,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yizhifu.sgmodule",
   "file": "yizhifu",
-  "id": "S1767",
+  "id": "S1768",
   "site": "Son",
   "badge": "SON"
  },
@@ -32587,7 +32602,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/yj-test.sgmodule",
   "file": "yj-test",
-  "id": "S1768",
+  "id": "S1769",
   "site": "Son",
   "badge": "SON"
  },
@@ -32602,7 +32617,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yonganxing.sgmodule",
   "file": "yonganxing",
-  "id": "S1769",
+  "id": "S1770",
   "site": "Son",
   "badge": "SON"
  },
@@ -32617,7 +32632,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yonghui.sgmodule",
   "file": "yonghui",
-  "id": "S1770",
+  "id": "S1771",
   "site": "Son",
   "badge": "SON"
  },
@@ -32632,7 +32647,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/youdaodict-remove-ads.sgmodule",
   "file": "youdaodict-remove-ads",
-  "id": "S1771",
+  "id": "S1772",
   "site": "Son",
   "badge": "SON"
  },
@@ -32647,7 +32662,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/youdaonote-remove-ads.sgmodule",
   "file": "youdaonote-remove-ads",
-  "id": "S1772",
+  "id": "S1773",
   "site": "Son",
   "badge": "SON"
  },
@@ -32662,7 +32677,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/youdaotrans-remove-ads.sgmodule",
   "file": "youdaotrans-remove-ads",
-  "id": "S1773",
+  "id": "S1774",
   "site": "Son",
   "badge": "SON"
  },
@@ -32677,7 +32692,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/youjia-tf.sgmodule",
   "file": "youjia-tf",
-  "id": "S1774",
+  "id": "S1775",
   "site": "Son",
   "badge": "SON"
  },
@@ -32692,7 +32707,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youku.sgmodule",
   "file": "youku",
-  "id": "S1775",
+  "id": "S1776",
   "site": "Son",
   "badge": "SON"
  },
@@ -32707,7 +32722,7 @@
   "updated": "2026-12-21",
   "raw": "https://son.zhiaon.top/m/youku-video-remove-ads.sgmodule",
   "file": "youku-video-remove-ads",
-  "id": "S1776",
+  "id": "S1777",
   "site": "Son",
   "badge": "SON"
  },
@@ -32722,7 +32737,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youlinyouke.sgmodule",
   "file": "youlinyouke",
-  "id": "S1777",
+  "id": "S1778",
   "site": "Son",
   "badge": "SON"
  },
@@ -32737,7 +32752,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youmi.sgmodule",
   "file": "youmi",
-  "id": "S1778",
+  "id": "S1779",
   "site": "Son",
   "badge": "SON"
  },
@@ -32752,7 +32767,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youshu.sgmodule",
   "file": "youshu",
-  "id": "S1779",
+  "id": "S1780",
   "site": "Son",
   "badge": "SON"
  },
@@ -32767,7 +32782,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/youtube.sgmodule",
   "file": "youtube",
-  "id": "S1780",
+  "id": "S1781",
   "site": "Son",
   "badge": "SON"
  },
@@ -32782,7 +32797,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youtube-3.sgmodule",
   "file": "youtube-3",
-  "id": "S1781",
+  "id": "S1782",
   "site": "Son",
   "badge": "SON"
  },
@@ -32797,7 +32812,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/youtube-4.sgmodule",
   "file": "youtube-4",
-  "id": "S1782",
+  "id": "S1783",
   "site": "Son",
   "badge": "SON"
  },
@@ -32812,7 +32827,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/youtube-5.sgmodule",
   "file": "youtube-5",
-  "id": "S1783",
+  "id": "S1784",
   "site": "Son",
   "badge": "SON"
  },
@@ -32827,7 +32842,7 @@
   "updated": "2026-12-25",
   "raw": "https://son.zhiaon.top/m/youtube-adblock.sgmodule",
   "file": "youtube-adblock",
-  "id": "S1784",
+  "id": "S1785",
   "site": "Son",
   "badge": "SON"
  },
@@ -32842,7 +32857,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/youtube-enhance.sgmodule",
   "file": "youtube-enhance",
-  "id": "S1785",
+  "id": "S1786",
   "site": "Son",
   "badge": "SON"
  },
@@ -32857,7 +32872,7 @@
   "updated": "2026-12-20",
   "raw": "https://son.zhiaon.top/m/youtube-enhance-2.sgmodule",
   "file": "youtube-enhance-2",
-  "id": "S1786",
+  "id": "S1787",
   "site": "Son",
   "badge": "SON"
  },
@@ -32872,7 +32887,7 @@
   "updated": "2026-12-23",
   "raw": "https://son.zhiaon.top/m/youtube-enhance-3.sgmodule",
   "file": "youtube-enhance-3",
-  "id": "S1787",
+  "id": "S1788",
   "site": "Son",
   "badge": "SON"
  },
@@ -32887,7 +32902,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/youtube-enhance-translate.sgmodule",
   "file": "youtube-enhance-translate",
-  "id": "S1788",
+  "id": "S1789",
   "site": "Son",
   "badge": "SON"
  },
@@ -32902,7 +32917,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/youtube-llm-captions.sgmodule",
   "file": "youtube-llm-captions",
-  "id": "S1789",
+  "id": "S1790",
   "site": "Son",
   "badge": "SON"
  },
@@ -32917,7 +32932,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/youtube-premium-panel.sgmodule",
   "file": "youtube-premium-panel",
-  "id": "S1790",
+  "id": "S1791",
   "site": "Son",
   "badge": "SON"
  },
@@ -32932,7 +32947,7 @@
   "updated": "2026-12-23",
   "raw": "https://son.zhiaon.top/m/youtube-remove-ads.sgmodule",
   "file": "youtube-remove-ads",
-  "id": "S1791",
+  "id": "S1792",
   "site": "Son",
   "badge": "SON"
  },
@@ -32947,7 +32962,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/youtube-shorts-cleanup.sgmodule",
   "file": "youtube-shorts-cleanup",
-  "id": "S1792",
+  "id": "S1793",
   "site": "Son",
   "badge": "SON"
  },
@@ -32962,7 +32977,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/youtube-shorts-cleanup-mobile.sgmodule",
   "file": "youtube-shorts-cleanup-mobile",
-  "id": "S1793",
+  "id": "S1794",
   "site": "Son",
   "badge": "SON"
  },
@@ -32977,7 +32992,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/youtubead.sgmodule",
   "file": "youtubead",
-  "id": "S1794",
+  "id": "S1795",
   "site": "Son",
   "badge": "SON"
  },
@@ -32992,7 +33007,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/youtubead-2.sgmodule",
   "file": "youtubead-2",
-  "id": "S1795",
+  "id": "S1796",
   "site": "Son",
   "badge": "SON"
  },
@@ -33007,7 +33022,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/youtubeads.sgmodule",
   "file": "youtubeads",
-  "id": "S1796",
+  "id": "S1797",
   "site": "Son",
   "badge": "SON"
  },
@@ -33022,7 +33037,7 @@
   "updated": "2026-11-12",
   "raw": "https://son.zhiaon.top/m/youtubeads-2.sgmodule",
   "file": "youtubeads-2",
-  "id": "S1797",
+  "id": "S1798",
   "site": "Son",
   "badge": "SON"
  },
@@ -33037,7 +33052,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/youtubesubtitlestranslation.sgmodule",
   "file": "youtubesubtitlestranslation",
-  "id": "S1798",
+  "id": "S1799",
   "site": "Son",
   "badge": "SON"
  },
@@ -33052,7 +33067,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youtureading.sgmodule",
   "file": "youtureading",
-  "id": "S1799",
+  "id": "S1800",
   "site": "Son",
   "badge": "SON"
  },
@@ -33067,7 +33082,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youxiapp.sgmodule",
   "file": "youxiapp",
-  "id": "S1800",
+  "id": "S1801",
   "site": "Son",
   "badge": "SON"
  },
@@ -33082,7 +33097,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/youxun.sgmodule",
   "file": "youxun",
-  "id": "S1801",
+  "id": "S1802",
   "site": "Son",
   "badge": "SON"
  },
@@ -33097,7 +33112,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yoyiinteractive.sgmodule",
   "file": "yoyiinteractive",
-  "id": "S1802",
+  "id": "S1803",
   "site": "Son",
   "badge": "SON"
  },
@@ -33112,7 +33127,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/ysd425.sgmodule",
   "file": "ysd425",
-  "id": "S1803",
+  "id": "S1804",
   "site": "Son",
   "badge": "SON"
  },
@@ -33127,7 +33142,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/ysd425-page.sgmodule",
   "file": "ysd425-page",
-  "id": "S1804",
+  "id": "S1805",
   "site": "Son",
   "badge": "SON"
  },
@@ -33142,7 +33157,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/ytnoproxy.sgmodule",
   "file": "ytnoproxy",
-  "id": "S1805",
+  "id": "S1806",
   "site": "Son",
   "badge": "SON"
  },
@@ -33157,7 +33172,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yuanfudao.sgmodule",
   "file": "yuanfudao",
-  "id": "S1806",
+  "id": "S1807",
   "site": "Son",
   "badge": "SON"
  },
@@ -33172,7 +33187,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yuanjunetwork.sgmodule",
   "file": "yuanjunetwork",
-  "id": "S1807",
+  "id": "S1808",
   "site": "Son",
   "badge": "SON"
  },
@@ -33187,7 +33202,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yuedanba-remove-ads.sgmodule",
   "file": "yuedanba-remove-ads",
-  "id": "S1808",
+  "id": "S1809",
   "site": "Son",
   "badge": "SON"
  },
@@ -33202,7 +33217,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yueyou-remove-ads.sgmodule",
   "file": "yueyou-remove-ads",
-  "id": "S1809",
+  "id": "S1810",
   "site": "Son",
   "badge": "SON"
  },
@@ -33217,7 +33232,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yunbaobaobigdata.sgmodule",
   "file": "yunbaobaobigdata",
-  "id": "S1810",
+  "id": "S1811",
   "site": "Son",
   "badge": "SON"
  },
@@ -33232,7 +33247,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yunkuaichong.sgmodule",
   "file": "yunkuaichong",
-  "id": "S1811",
+  "id": "S1812",
   "site": "Son",
   "badge": "SON"
  },
@@ -33247,7 +33262,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yunmai.sgmodule",
   "file": "yunmai",
-  "id": "S1812",
+  "id": "S1813",
   "site": "Son",
   "badge": "SON"
  },
@@ -33262,7 +33277,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yunmaiscale-remove-ads.sgmodule",
   "file": "yunmaiscale-remove-ads",
-  "id": "S1813",
+  "id": "S1814",
   "site": "Son",
   "badge": "SON"
  },
@@ -33277,7 +33292,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yunzhijia.sgmodule",
   "file": "yunzhijia",
-  "id": "S1814",
+  "id": "S1815",
   "site": "Son",
   "badge": "SON"
  },
@@ -33292,7 +33307,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yuxueyuan.sgmodule",
   "file": "yuxueyuan",
-  "id": "S1815",
+  "id": "S1816",
   "site": "Son",
   "badge": "SON"
  },
@@ -33307,7 +33322,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yy-voice-remove-ads.sgmodule",
   "file": "yy-voice-remove-ads",
-  "id": "S1816",
+  "id": "S1817",
   "site": "Son",
   "badge": "SON"
  },
@@ -33322,7 +33337,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/yyliveplatform.sgmodule",
   "file": "yyliveplatform",
-  "id": "S1817",
+  "id": "S1818",
   "site": "Son",
   "badge": "SON"
  },
@@ -33337,7 +33352,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/yyvoicetool-remove-ads.sgmodule",
   "file": "yyvoicetool-remove-ads",
-  "id": "S1818",
+  "id": "S1819",
   "site": "Son",
   "badge": "SON"
  },
@@ -33352,7 +33367,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/zaker-remove-ads.sgmodule",
   "file": "zaker-remove-ads",
-  "id": "S1819",
+  "id": "S1820",
   "site": "Son",
   "badge": "SON"
  },
@@ -33367,7 +33382,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zakernews.sgmodule",
   "file": "zakernews",
-  "id": "S1820",
+  "id": "S1821",
   "site": "Son",
   "badge": "SON"
  },
@@ -33382,7 +33397,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhanglecaifutong.sgmodule",
   "file": "zhanglecaifutong",
-  "id": "S1821",
+  "id": "S1822",
   "site": "Son",
   "badge": "SON"
  },
@@ -33397,7 +33412,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhangshangdaojucheng.sgmodule",
   "file": "zhangshangdaojucheng",
-  "id": "S1822",
+  "id": "S1823",
   "site": "Son",
   "badge": "SON"
  },
@@ -33412,7 +33427,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhangshanggongjiao.sgmodule",
   "file": "zhangshanggongjiao",
-  "id": "S1823",
+  "id": "S1824",
   "site": "Son",
   "badge": "SON"
  },
@@ -33427,7 +33442,7 @@
   "updated": "2026-12-27",
   "raw": "https://son.zhiaon.top/m/zhangshangjingcai.sgmodule",
   "file": "zhangshangjingcai",
-  "id": "S1824",
+  "id": "S1825",
   "site": "Son",
   "badge": "SON"
  },
@@ -33442,7 +33457,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhangshanglol.sgmodule",
   "file": "zhangshanglol",
-  "id": "S1825",
+  "id": "S1826",
   "site": "Son",
   "badge": "SON"
  },
@@ -33457,7 +33472,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhangshanglucheng.sgmodule",
   "file": "zhangshanglucheng",
-  "id": "S1826",
+  "id": "S1827",
   "site": "Son",
   "badge": "SON"
  },
@@ -33472,7 +33487,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhangshangshenghuo.sgmodule",
   "file": "zhangshangshenghuo",
-  "id": "S1827",
+  "id": "S1828",
   "site": "Son",
   "badge": "SON"
  },
@@ -33487,7 +33502,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhaocaimaozhipin.sgmodule",
   "file": "zhaocaimaozhipin",
-  "id": "S1828",
+  "id": "S1829",
   "site": "Son",
   "badge": "SON"
  },
@@ -33502,7 +33517,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zheliban.sgmodule",
   "file": "zheliban",
-  "id": "S1829",
+  "id": "S1830",
   "site": "Son",
   "badge": "SON"
  },
@@ -33517,7 +33532,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhenbuka.sgmodule",
   "file": "zhenbuka",
-  "id": "S1830",
+  "id": "S1831",
   "site": "Son",
   "badge": "SON"
  },
@@ -33532,7 +33547,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhenghaoban.sgmodule",
   "file": "zhenghaoban",
-  "id": "S1831",
+  "id": "S1832",
   "site": "Son",
   "badge": "SON"
  },
@@ -33547,7 +33562,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhengqizhushou.sgmodule",
   "file": "zhengqizhushou",
-  "id": "S1832",
+  "id": "S1833",
   "site": "Son",
   "badge": "SON"
  },
@@ -33562,7 +33577,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/zhibo8-adblock-lite.sgmodule",
   "file": "zhibo8-adblock-lite",
-  "id": "S1833",
+  "id": "S1834",
   "site": "Son",
   "badge": "SON"
  },
@@ -33577,7 +33592,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/zhibo8-remove-ads.sgmodule",
   "file": "zhibo8-remove-ads",
-  "id": "S1834",
+  "id": "S1835",
   "site": "Son",
   "badge": "SON"
  },
@@ -33592,7 +33607,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhidiantianxia.sgmodule",
   "file": "zhidiantianxia",
-  "id": "S1835",
+  "id": "S1836",
   "site": "Son",
   "badge": "SON"
  },
@@ -33607,7 +33622,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhigongpuhui.sgmodule",
   "file": "zhigongpuhui",
-  "id": "S1836",
+  "id": "S1837",
   "site": "Son",
   "badge": "SON"
  },
@@ -33622,7 +33637,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/zhihu.sgmodule",
   "file": "zhihu",
-  "id": "S1837",
+  "id": "S1838",
   "site": "Son",
   "badge": "SON"
  },
@@ -33637,7 +33652,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhihu-2.sgmodule",
   "file": "zhihu-2",
-  "id": "S1838",
+  "id": "S1839",
   "site": "Son",
   "badge": "SON"
  },
@@ -33652,7 +33667,7 @@
   "updated": "2026-11-11",
   "raw": "https://son.zhiaon.top/m/zhihu-3.sgmodule",
   "file": "zhihu-3",
-  "id": "S1839",
+  "id": "S1840",
   "site": "Son",
   "badge": "SON"
  },
@@ -33667,7 +33682,7 @@
   "updated": "2026-11-14",
   "raw": "https://son.zhiaon.top/m/zhihu-4.sgmodule",
   "file": "zhihu-4",
-  "id": "S1840",
+  "id": "S1841",
   "site": "Son",
   "badge": "SON"
  },
@@ -33682,7 +33697,7 @@
   "updated": "2026-11-17",
   "raw": "https://son.zhiaon.top/m/zhihu-5.sgmodule",
   "file": "zhihu-5",
-  "id": "S1841",
+  "id": "S1842",
   "site": "Son",
   "badge": "SON"
  },
@@ -33697,7 +33712,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/zhihu-desktop.sgmodule",
   "file": "zhihu-desktop",
-  "id": "S1842",
+  "id": "S1843",
   "site": "Son",
   "badge": "SON"
  },
@@ -33712,7 +33727,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/zhihu-lite.sgmodule",
   "file": "zhihu-lite",
-  "id": "S1843",
+  "id": "S1844",
   "site": "Son",
   "badge": "SON"
  },
@@ -33727,7 +33742,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/zhihublock-2.sgmodule",
   "file": "zhihublock-2",
-  "id": "S1844",
+  "id": "S1845",
   "site": "Son",
   "badge": "SON"
  },
@@ -33742,7 +33757,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/zhihuopt.sgmodule",
   "file": "zhihuopt",
-  "id": "S1845",
+  "id": "S1846",
   "site": "Son",
   "badge": "SON"
  },
@@ -33757,7 +33772,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/zhihuwangye.sgmodule",
   "file": "zhihuwangye",
-  "id": "S1846",
+  "id": "S1847",
   "site": "Son",
   "badge": "SON"
  },
@@ -33772,7 +33787,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/zhilianzhaopin-remove-ads.sgmodule",
   "file": "zhilianzhaopin-remove-ads",
-  "id": "S1847",
+  "id": "S1848",
   "site": "Son",
   "badge": "SON"
  },
@@ -33787,7 +33802,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhixingapp.sgmodule",
   "file": "zhixingapp",
-  "id": "S1848",
+  "id": "S1849",
   "site": "Son",
   "badge": "SON"
  },
@@ -33802,7 +33817,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhongbangbank.sgmodule",
   "file": "zhongbangbank",
-  "id": "S1849",
+  "id": "S1850",
   "site": "Son",
   "badge": "SON"
  },
@@ -33817,7 +33832,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhongguancun.sgmodule",
   "file": "zhongguancun",
-  "id": "S1850",
+  "id": "S1851",
   "site": "Son",
   "badge": "SON"
  },
@@ -33832,7 +33847,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhonghuawannianli.sgmodule",
   "file": "zhonghuawannianli",
-  "id": "S1851",
+  "id": "S1852",
   "site": "Son",
   "badge": "SON"
  },
@@ -33847,7 +33862,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhongtongexpress.sgmodule",
   "file": "zhongtongexpress",
-  "id": "S1852",
+  "id": "S1853",
   "site": "Son",
   "badge": "SON"
  },
@@ -33862,7 +33877,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhongyouhaokeestation.sgmodule",
   "file": "zhongyouhaokeestation",
-  "id": "S1853",
+  "id": "S1854",
   "site": "Son",
   "badge": "SON"
  },
@@ -33877,7 +33892,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhongyouyoutu.sgmodule",
   "file": "zhongyouyoutu",
-  "id": "S1854",
+  "id": "S1855",
   "site": "Son",
   "badge": "SON"
  },
@@ -33892,7 +33907,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhongyuonline.sgmodule",
   "file": "zhongyuonline",
-  "id": "S1855",
+  "id": "S1856",
   "site": "Son",
   "badge": "SON"
  },
@@ -33907,7 +33922,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhuanzhuan.sgmodule",
   "file": "zhuanzhuan",
-  "id": "S1856",
+  "id": "S1857",
   "site": "Son",
   "badge": "SON"
  },
@@ -33922,7 +33937,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/zhuanzhuan-remove-ads.sgmodule",
   "file": "zhuanzhuan-remove-ads",
-  "id": "S1857",
+  "id": "S1858",
   "site": "Son",
   "badge": "SON"
  },
@@ -33937,7 +33952,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhubajie.sgmodule",
   "file": "zhubajie",
-  "id": "S1858",
+  "id": "S1859",
   "site": "Son",
   "badge": "SON"
  },
@@ -33952,7 +33967,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhuijudaren.sgmodule",
   "file": "zhuijudaren",
-  "id": "S1859",
+  "id": "S1860",
   "site": "Son",
   "badge": "SON"
  },
@@ -33967,7 +33982,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhuishushenqi.sgmodule",
   "file": "zhuishushenqi",
-  "id": "S1860",
+  "id": "S1861",
   "site": "Son",
   "badge": "SON"
  },
@@ -33982,7 +33997,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zhuzheer.sgmodule",
   "file": "zhuzheer",
-  "id": "S1861",
+  "id": "S1862",
   "site": "Son",
   "badge": "SON"
  },
@@ -33997,7 +34012,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/ziru.sgmodule",
   "file": "ziru",
-  "id": "S1862",
+  "id": "S1863",
   "site": "Son",
   "badge": "SON"
  },
@@ -34012,7 +34027,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/ziwi-surge.sgmodule",
   "file": "ziwi-surge",
-  "id": "S1863",
+  "id": "S1864",
   "site": "Son",
   "badge": "SON"
  },
@@ -34027,7 +34042,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zol.sgmodule",
   "file": "zol",
-  "id": "S1864",
+  "id": "S1865",
   "site": "Son",
   "badge": "SON"
  },
@@ -34042,7 +34057,7 @@
   "updated": "2026-12-21",
   "raw": "https://son.zhiaon.top/m/zongheng-remove-ads.sgmodule",
   "file": "zongheng-remove-ads",
-  "id": "S1865",
+  "id": "S1866",
   "site": "Son",
   "badge": "SON"
  },
@@ -34057,7 +34072,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zuiyou.sgmodule",
   "file": "zuiyou",
-  "id": "S1866",
+  "id": "S1867",
   "site": "Son",
   "badge": "SON"
  },
@@ -34072,7 +34087,7 @@
   "updated": "2026-12-19",
   "raw": "https://son.zhiaon.top/m/zuiyou-remove-ads.sgmodule",
   "file": "zuiyou-remove-ads",
-  "id": "S1867",
+  "id": "S1868",
   "site": "Son",
   "badge": "SON"
  },
@@ -34087,7 +34102,7 @@
   "updated": "2026-11-10",
   "raw": "https://son.zhiaon.top/m/zuotangall.sgmodule",
   "file": "zuotangall",
-  "id": "S1868",
+  "id": "S1869",
   "site": "Son",
   "badge": "SON"
  },
@@ -34102,7 +34117,7 @@
   "updated": "2026-12-09",
   "raw": "https://son.zhiaon.top/m/zuoyebang.sgmodule",
   "file": "zuoyebang",
-  "id": "S1869",
+  "id": "S1870",
   "site": "Son",
   "badge": "SON"
  },
