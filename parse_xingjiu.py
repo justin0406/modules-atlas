@@ -69,7 +69,7 @@ def parse(data):
         desc = clean_text(it.get("desc"))
         updated_at = str(it.get("updatedAt") or "").strip()
         updated = updated_at[:10]
-        if not slug or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", slug):
+        if not slug or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", slug):
             errors.append(f"第 {i} 项 id 非法：{slug!r}")
             continue
         if slug in seen:

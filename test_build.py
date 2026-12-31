@@ -343,6 +343,19 @@ class ParseCommonTest(unittest.TestCase):
             parse_xingjiu.check_url("http://raw.githubusercontent.com/xingjiu29/r/main/a.plugin",
                                     "r", "main", "loon")
 
+    def test_xingjiu_slug_allows_dot(self):
+        items = []
+        for slug in ("A", "B", "C", "D", "CAR-Inc."):
+            items.append({
+                "id": slug, "repo": slug, "branch": "main", "name": slug,
+                "author": "a", "tag": "去广告", "updatedAt": "2026-12-30T00:00:00+00:00",
+                "clients": ["loon"],
+                "urls": {"loon": f"https://raw.githubusercontent.com/xingjiu29/{slug}/main/x.plugin"},
+            })
+        recs, errors = parse_xingjiu.parse({"owner": "xingjiu29", "plugins": items})
+        self.assertEqual(errors, [])
+        self.assertEqual(recs[-1]["slug"], "CAR-Inc.")
+
     def test_min_counts_single_source(self):
         for key in ("wool", "fk", "qx", "surge", "qingr", "son", "yfamily", "hey", "xingjiu", "packs"):
             self.assertIsInstance(common.MIN_COUNTS[key], int)
