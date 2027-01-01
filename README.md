@@ -11,14 +11,14 @@
 |---|---:|---|
 | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 735 | Loon / QuanX / Surge / Egern |
 | [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | 275 | Loon |
-| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 62 | QuanX（61 条 `.snippet` 重写规则 + 1 条纯定时任务） |
+| [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) | 63 | QuanX（62 条 `.snippet` 重写规则 + 1 条纯定时任务） |
 | [QingRex/LoonKissSurge](https://github.com/QingRex/LoonKissSurge) | 506 | Surge / Egern（主库 / Beta / 官方） |
-| [Son](https://son.zhiaon.top)（Surge Modules 索引） | 1870 | Surge / Egern（广告拦截、网络工具、脚本增强等） |
+| [Son](https://son.zhiaon.top)（Surge Modules 索引） | 1871 | Surge / Egern（广告拦截、网络工具、脚本增强等） |
 | [yfamily](https://yfamilys.com/surge) | 422 | Surge / Egern（模块与面板） |
 | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 13 | Surge / Egern（去广告） |
 | [XinG9](https://xingjiu29.github.io/XinG9/)（杏九の仓库） | 37 | Loon / Surge / QuanX（Loon 37、Surge 23、QuanX 18） |
 
-合计 3920 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
+合计 3922 条，另有 28 项整包 / 依赖（去广告合集、Cookie、BoxJS、Script-Hub 等）。
 <!-- AUTO:STATS:END -->
 
 ## 功能

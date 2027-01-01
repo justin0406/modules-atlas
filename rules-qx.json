@@ -528,6 +528,23 @@
  },
  {
   "id": "Q32",
+  "slug": "wuyouxing",
+  "name": "无忧行签到与每日任务",
+  "cat": "sign",
+  "section": "签到任务",
+  "kind": "script",
+  "desc": "无忧行 App 每日签到、浏览/点赞/评论任务与待领气泡奖励领取，自动获取 CK，支持密码登录凭据自动重登与 autoLogin 保活（开启重写和 MitM 后打开无忧行 App「我的」或任务中心一次即可捕获）。任务 URL 参数：#comment=0 关闭自动评论，scope=daily,weal,special 扩展任务范围，maxPraise=3 限制单日点赞次数。",
+  "tag": "无忧行签到与每日任务",
+  "file": "wuyouxing.js",
+  "stem": "wuyouxing",
+  "raw": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/docs/qx/wuyouxing.snippet?v=1.0.0",
+  "install": "https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FZenmoFeiShi%2FQx%2Fmain%2Fdocs%2Fqx%2Fwuyouxing.snippet%3Fv%3D1.0.0%2C%20tag%3D%E6%97%A0%E5%BF%A7%E8%A1%8C%E7%AD%BE%E5%88%B0%E4%B8%8E%E6%AF%8F%E6%97%A5%E4%BB%BB%E5%8A%A1%22%5D%7D",
+  "taskLine": "37 7 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wuyouxing.js?v=1.0.0, tag=无忧行, enabled=true",
+  "schedule": "每天 07:37",
+  "update": "2027-01-01"
+ },
+ {
+  "id": "Q33",
   "slug": "teld",
   "name": "特来电签到",
   "cat": "sign",
@@ -544,7 +561,7 @@
   "update": "2026-12-29"
  },
  {
-  "id": "Q33",
+  "id": "Q34",
   "slug": "ncxs",
   "name": "奶茶先生",
   "cat": "sign",
@@ -561,7 +578,7 @@
   "update": "2026-12-29"
  },
  {
-  "id": "Q34",
+  "id": "Q35",
   "slug": "hlyl",
   "name": "活力伊利签到",
   "cat": "sign",
@@ -578,7 +595,7 @@
   "update": "2026-12-29"
  },
  {
-  "id": "Q35",
+  "id": "Q36",
   "slug": "chenguang",
   "name": "晨光牛奶签到",
   "cat": "sign",
@@ -595,7 +612,7 @@
   "update": "2026-12-29"
  },
  {
-  "id": "Q36",
+  "id": "Q37",
   "slug": "alittle",
   "name": "一点点奶茶签到",
   "cat": "sign",
@@ -612,7 +629,7 @@
   "update": "2026-12-29"
  },
  {
-  "id": "Q37",
+  "id": "Q38",
   "slug": "weigang",
   "name": "卫岗牛奶签到",
   "cat": "sign",
@@ -629,7 +646,7 @@
   "update": "2026-12-27"
  },
  {
-  "id": "Q38",
+  "id": "Q39",
   "slug": "baidi",
   "name": "白帝订奶签到",
   "cat": "sign",
@@ -646,7 +663,7 @@
   "update": "2026-12-27"
  },
  {
-  "id": "Q39",
+  "id": "Q40",
   "slug": "mlnb",
   "name": "茉莉奶白",
   "cat": "sign",
@@ -663,7 +680,7 @@
   "update": "2026-12-25"
  },
  {
-  "id": "Q40",
+  "id": "Q41",
   "slug": "cmcc-sign",
   "name": "中国移动签到",
   "cat": "sign",
@@ -680,7 +697,7 @@
   "update": "2026-12-23"
  },
  {
-  "id": "Q41",
+  "id": "Q42",
   "slug": "wetalk",
   "name": "WeTalk 签到与视频奖励",
   "cat": "sign",
@@ -697,7 +714,7 @@
   "update": "2026-12-22"
  },
  {
-  "id": "Q42",
+  "id": "Q43",
   "slug": "t3cx",
   "name": "T3打车 签到与福气任务",
   "cat": "sign",
@@ -714,7 +731,7 @@
   "update": "2026-12-22"
  },
  {
-  "id": "Q43",
+  "id": "Q44",
   "slug": "pingme",
   "name": "PingMe 签到+视频奖励",
   "cat": "sign",
@@ -731,7 +748,7 @@
   "update": "2026-12-22"
  },
  {
-  "id": "Q44",
+  "id": "Q45",
   "slug": "midea",
   "name": "美的服务签到",
   "cat": "sign",
@@ -748,7 +765,7 @@
   "update": "2026-12-22"
  },
  {
-  "id": "Q45",
+  "id": "Q46",
   "slug": "ymxk",
   "name": "悦马星空 签到",
   "cat": "sign",
@@ -765,7 +782,7 @@
   "update": "2026-12-21"
  },
  {
-  "id": "Q46",
+  "id": "Q47",
   "slug": "pdddk",
   "name": "拼多多打卡（自动获取 CK）",
   "cat": "sign",
@@ -782,7 +799,7 @@
   "update": "2026-12-21"
  },
  {
-  "id": "Q47",
+  "id": "Q48",
   "slug": "qqmusic",
   "name": "QQ音乐 签到与金币领奖",
   "cat": "sign",
@@ -799,7 +816,7 @@
   "update": "2026-12-19"
  },
  {
-  "id": "Q48",
+  "id": "Q49",
   "slug": "wxnwhchd",
   "name": "皖小能/芜湖充换电 签到",
   "cat": "sign",
@@ -816,7 +833,7 @@
   "update": "2026-12-18"
  },
  {
-  "id": "Q49",
+  "id": "Q50",
   "slug": "wytc",
   "name": "芜优停车 签到与积分任务",
   "cat": "sign",
@@ -833,7 +850,7 @@
   "update": "2026-12-17"
  },
  {
-  "id": "Q50",
+  "id": "Q51",
   "slug": "laoniangjiu",
   "name": "老娘舅中式快餐 签到与积分商城",
   "cat": "sign",
@@ -850,7 +867,7 @@
   "update": "2026-12-17"
  },
  {
-  "id": "Q51",
+  "id": "Q52",
   "slug": "guoquan",
   "name": "锅圈食汇 签到与积分任务",
   "cat": "sign",
@@ -867,7 +884,7 @@
   "update": "2026-12-17"
  },
  {
-  "id": "Q52",
+  "id": "Q53",
   "slug": "xxcd",
   "name": "星星充电 签到与任务",
   "cat": "sign",
@@ -884,7 +901,7 @@
   "update": "2026-12-16"
  },
  {
-  "id": "Q53",
+  "id": "Q54",
   "slug": "laichong",
   "name": "莱充 签到与视频任务",
   "cat": "sign",
@@ -901,7 +918,7 @@
   "update": "2026-12-15"
  },
  {
-  "id": "Q54",
+  "id": "Q55",
   "slug": "nio",
   "name": "蔚来 签到与惊喜商城",
   "cat": "sign",
@@ -918,7 +935,7 @@
   "update": "2026-12-14"
  },
  {
-  "id": "Q55",
+  "id": "Q56",
   "slug": "hongze",
   "name": "洪泽论坛 签到（多账号）",
   "cat": "sign",
@@ -935,7 +952,7 @@
   "update": "2026-07-06"
  },
  {
-  "id": "Q56",
+  "id": "Q57",
   "slug": "calshot",
   "name": "CalShot 每日打卡",
   "cat": "sign",
@@ -952,7 +969,7 @@
   "update": "2026-07-04"
  },
  {
-  "id": "Q57",
+  "id": "Q58",
   "slug": "mixc",
   "name": "一点万象 签到",
   "cat": "sign",
@@ -969,7 +986,7 @@
   "update": "2026-06-13"
  },
  {
-  "id": "Q58",
+  "id": "Q59",
   "slug": "nodeseek",
   "name": "NS论坛 签到",
   "cat": "sign",
@@ -986,7 +1003,7 @@
   "update": "2026-04-08"
  },
  {
-  "id": "Q59",
+  "id": "Q60",
   "slug": "lbx",
   "name": "老百姓大药房 签到",
   "cat": "sign",
@@ -1003,7 +1020,7 @@
   "update": "2025-07-26"
  },
  {
-  "id": "Q60",
+  "id": "Q61",
   "slug": "suileyoo",
   "name": "随乐游 签到",
   "cat": "sign",
@@ -1020,7 +1037,7 @@
   "update": "2025-07-04"
  },
  {
-  "id": "Q61",
+  "id": "Q62",
   "slug": "youtube",
   "name": "YouTube 自动增强",
   "cat": "tool",
@@ -1037,7 +1054,7 @@
   "update": "2026-12-16"
  },
  {
-  "id": "Q62",
+  "id": "Q63",
   "slug": "bilibili-rank",
   "name": "B站星榜热播通知",
   "cat": "tool",
